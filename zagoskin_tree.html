@@ -286,6 +286,8 @@
     <path d="M 1480.0 750.0 C 1480.0 822.5, 1280.0 822.5, 1280.0 895.0" stroke="#9aa5b1" stroke-width="1.7"/>
     <path d="M 1480.0 750.0 C 1480.0 822.5, 1580.0 822.5, 1580.0 895.0" stroke="#24476e" stroke-width="2.8"/>
     <path d="M 2037.5 750.0 C 2037.5 822.5, 1840.0 822.5, 1840.0 895.0" stroke="#9aa5b1" stroke-width="1.7"/>
+    <path d="M 515.0 973.0 C 515.0 1029.0, 173.0 1029.0, 173.0 1085.0" stroke="#9aa5b1" stroke-width="1.7"/>
+    <path d="M 515.0 973.0 C 515.0 1029.0, 383.0 1029.0, 383.0 1085.0" stroke="#9aa5b1" stroke-width="1.7"/>
     <path d="M 835.0 973.0 C 835.0 1029.0, 600.0 1029.0, 600.0 1085.0" stroke="#9aa5b1" stroke-width="1.7"/>
     <path d="M 835.0 973.0 C 835.0 1029.0, 810.0 1029.0, 810.0 1085.0" stroke="#9aa5b1" stroke-width="1.7"/>
     <path d="M 1280.0 973.0 C 1280.0 1029.0, 1020.0 1029.0, 1020.0 1085.0" stroke="#9aa5b1" stroke-width="1.7"/>
@@ -538,6 +540,20 @@
       <text x="1840.0" y="930.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">(Крыжанова)</text>
       <text x="1840.0" y="948.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">род. 1939</text>
       <text x="1840.0" y="963.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">супруга</text>
+    </g>
+    <g class="tree-node" data-id="elena_n" style="cursor:pointer;">
+      <rect x="80.0" y="1085.0" width="186" height="78" rx="10" fill="#ffffff" stroke="#8e9aa6" stroke-width="1.5" filter="url(#cardShadow)"/>
+      <text x="173.0" y="1105.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Елена Николаевна</text>
+      <text x="173.0" y="1120.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Загоскина</text>
+      <text x="173.0" y="1138.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">род. 1965</text>
+      <text x="173.0" y="1153.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">дочь Николая К.</text>
+    </g>
+    <g class="tree-node" data-id="andrey_n" style="cursor:pointer;">
+      <rect x="290.0" y="1085.0" width="186" height="78" rx="10" fill="#ffffff" stroke="#8e9aa6" stroke-width="1.5" filter="url(#cardShadow)"/>
+      <text x="383.0" y="1105.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Андрей Николаевич</text>
+      <text x="383.0" y="1120.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Загоскин</text>
+      <text x="383.0" y="1138.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">род. 1968</text>
+      <text x="383.0" y="1153.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">сын Николая К.</text>
     </g>
     <g class="tree-node" data-id="valery_d" style="cursor:pointer;">
       <rect x="507.0" y="1085.0" width="186" height="78" rx="10" fill="#ffffff" stroke="#8e9aa6" stroke-width="1.5" filter="url(#cardShadow)"/>
@@ -971,7 +987,7 @@ const NODE_DETAILS = {
     type: "side",
     typeLabel: "Боковая ветка",
     role: "Сын Константина Петровича и Анны Андреевны · Курск",
-    details: "По автобиографии отца 1951 г., к 1951 г. жил с родителями в Курске и осваивал специальность фотографа."
+    details: "По автобиографии отца 1951 г., к 1951 г. жил с родителями в Курске и осваивал специальность фотографа. Дети — Елена (род. 1965) и Андрей (род. 1968)."
   },
   dim_b: {
     name: "Дим Борисович Загоскин",
@@ -981,6 +997,24 @@ const NODE_DETAILS = {
     typeLabel: "Боковая ветка",
     role: "Сын Бориса Петровича Загоскина",
     details: "Двоюродный брат Виктора и Алексея Михайловичей Загоскиных. Сыновья — Валерий и Борис."
+  },
+  elena_n: {
+    name: "Елена Николаевна Загоскина",
+    dates: "род. 1965",
+    gen: "Поколение VI",
+    type: "side",
+    typeLabel: "Боковая ветка",
+    role: "Дочь Николая Константиновича Загоскина",
+    details: "Внучка Константина Петровича и Анны Андреевны Загоскиных, сестра Андрея Николаевича."
+  },
+  andrey_n: {
+    name: "Андрей Николаевич Загоскин",
+    dates: "род. 1968",
+    gen: "Поколение VI",
+    type: "side",
+    typeLabel: "Боковая ветка",
+    role: "Сын Николая Константиновича Загоскина",
+    details: "Внук Константина Петровича и Анны Андреевны Загоскиных, брат Елены Николаевны."
   },
   valery_d: {
     name: "Валерий Димович Загоскин",
