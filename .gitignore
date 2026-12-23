@@ -1,0 +1,7 @@
+.DS_Store
+.$*.bkp
+*.bkp
+nginx.conf
+docker-compose.yml
+*.drawio
+*.mmd

@@ -1,0 +1,2909 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Хронология семьи Загоскиных (1811–2026)</title>
+<style>
+  :root {
+    --bg: #f8f5ef;
+    --surface: #ffffff;
+    --surface-warm: #f2ece1;
+    --ink: #1e2328;
+    --muted: #5c636a;
+    --border: #dfd6c7;
+    --accent: #8b3a2b;
+    --accent-soft: #f7eae6;
+    --navy: #24476e;
+    --navy-soft: #e9f0f8;
+    --gold: #a67c2e;
+    --gold-soft: #fbf4e4;
+    --green: #2c6648;
+    --green-soft: #e7f3ec;
+    --shadow: 0 8px 28px rgba(30, 35, 40, 0.06);
+    --radius: 14px;
+  }
+
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, .serif {
+    font-family: Georgia, "Times New Roman", "PT Serif", serif;
+    letter-spacing: -0.01em;
+  }
+
+  /* Hero Header */
+  .hero {
+    background: linear-gradient(135deg, #1d2b3a 0%, #2b3f54 55%, #4a2a24 100%);
+    color: #faf7f2;
+    padding: 44px 24px 36px;
+    border-bottom: 4px solid var(--gold);
+  }
+  .hero-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+  }
+  .hero-kicker {
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    font-size: 12px;
+    color: #e4c995;
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+  .hero h1 {
+    margin: 0 0 10px;
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 700;
+    line-height: 1.15;
+  }
+  .hero-sub {
+    max-width: 780px;
+    color: #dce3ea;
+    font-size: 16px;
+    margin: 0 0 26px;
+  }
+  .stats-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    max-width: 920px;
+  }
+  .stat-card {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 10px;
+    padding: 12px 16px;
+    backdrop-filter: blur(4px);
+  }
+  .stat-val {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #f4dca8;
+  }
+  .stat-lbl {
+    font-size: 12px;
+    color: #d0dae4;
+    margin-top: 2px;
+  }
+
+  /* Sticky Navigation */
+  .nav-wrap {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: rgba(248, 245, 239, 0.94);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 10px 24px;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .tabs {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .tab-btn {
+    border: 1px solid transparent;
+    background: transparent;
+    color: var(--muted);
+    padding: 8px 14px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.18s ease;
+  }
+  .tab-btn:hover {
+    color: var(--ink);
+    background: var(--surface-warm);
+  }
+  .tab-btn.active {
+    background: var(--navy);
+    color: #fff;
+    box-shadow: 0 2px 8px rgba(36, 71, 110, 0.25);
+  }
+  .search-box {
+    display: flex;
+    align-items: center;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 5px 14px;
+    min-width: 230px;
+  }
+  .search-box input {
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 14px;
+    width: 100%;
+    color: var(--ink);
+  }
+
+  /* Main Container */
+  main {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 28px 24px 64px;
+  }
+  .view { display: none; }
+  .view.active { display: block; animation: fadeIn 0.22s ease; }
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .section-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 16px;
+    margin-bottom: 22px;
+  }
+  .section-head h2 {
+    margin: 0 0 4px;
+    font-size: 26px;
+    color: var(--ink);
+  }
+  .section-head p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 14px;
+  }
+
+  /* Filter Pills */
+  .filters {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .pill {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    padding: 6px 13px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .pill:hover { border-color: var(--navy); }
+  .pill.active {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+  }
+
+  /* Badges */
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 3px 9px;
+    border-radius: 999px;
+  }
+  .badge-confirmed { background: var(--green-soft); color: var(--green); }
+  .badge-hypothesis { background: var(--gold-soft); color: #8a6116; }
+  .badge-task { background: var(--accent-soft); color: var(--accent); }
+  .badge-era { background: var(--navy-soft); color: var(--navy); }
+
+  /* Timeline Roadmap */
+  .timeline {
+    position: relative;
+    padding-left: 34px;
+  }
+  .timeline::before {
+    content: "";
+    position: absolute;
+    left: 11px;
+    top: 8px;
+    bottom: 8px;
+    width: 3px;
+    background: linear-gradient(180deg, var(--accent), var(--navy), var(--gold));
+    border-radius: 2px;
+  }
+  .era-divider {
+    position: relative;
+    margin: 30px 0 16px;
+    padding: 10px 18px;
+    background: var(--surface-warm);
+    border-left: 4px solid var(--navy);
+    border-radius: 0 10px 10px 0;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--navy);
+  }
+  .era-divider:first-child { margin-top: 0; }
+  .milestone {
+    position: relative;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 22px;
+    margin-bottom: 16px;
+    box-shadow: var(--shadow);
+    transition: transform 0.15s ease, border-color 0.15s ease;
+  }
+  .milestone:hover {
+    border-color: #c5b69e;
+    transform: translateY(-1px);
+  }
+  .milestone::before {
+    content: "";
+    position: absolute;
+    left: -30px;
+    top: 22px;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background: var(--surface);
+    border: 3px solid var(--navy);
+    box-shadow: 0 0 0 3px var(--bg);
+  }
+  .milestone.status-hypothesis::before { border-color: var(--gold); }
+  .milestone.status-task::before { border-color: var(--accent); }
+  .milestone-top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+  }
+  .milestone-year {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--accent);
+  }
+  .milestone h3 {
+    margin: 0 0 6px;
+    font-size: 18px;
+  }
+  .milestone p {
+    margin: 0 0 10px;
+    color: #32383e;
+    font-size: 14.5px;
+  }
+  .milestone-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .doc-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 10px;
+    border-radius: 8px;
+    background: var(--navy-soft);
+    color: var(--navy);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 12.5px;
+    cursor: pointer;
+    border: none;
+  }
+  .doc-chip:hover { background: #d6e4f3; }
+  .doc-chip.pdf-chip {
+    background: var(--accent-soft);
+    color: var(--accent);
+  }
+  .doc-chip.pdf-chip:hover { background: #efd7d0; }
+
+  /* Interactive Tree by Generations */
+  .gen-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  .gen-row {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 20px;
+    box-shadow: var(--shadow);
+  }
+  .gen-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 1px dashed var(--border);
+  }
+  .gen-title {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--navy);
+  }
+  .gen-years {
+    font-size: 12.5px;
+    color: var(--muted);
+    font-weight: 600;
+  }
+  .person-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 12px;
+  }
+  .person-card {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px 14px;
+    background: #fcfaf6;
+    cursor: pointer;
+    transition: all 0.16s ease;
+    position: relative;
+  }
+  .person-card:hover {
+    border-color: var(--navy);
+    background: #fff;
+    box-shadow: 0 4px 14px rgba(36, 71, 110, 0.1);
+  }
+  .person-card.direct {
+    border-left: 4px solid var(--navy);
+    background: #f5f9fd;
+  }
+  .person-card.hypothesis {
+    border-left: 4px dashed var(--gold);
+    background: #fdf9ef;
+  }
+  .person-name {
+    font-weight: 700;
+    font-size: 14.5px;
+    color: var(--ink);
+    margin-bottom: 3px;
+  }
+  .person-dates {
+    font-size: 12.5px;
+    color: var(--accent);
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+  .person-role {
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  /* Geography Route Map */
+  .geo-layout {
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    gap: 20px;
+    align-items: start;
+  }
+  @media (max-width: 900px) {
+    .geo-layout { grid-template-columns: 1fr; }
+  }
+  .map-panel {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px;
+    box-shadow: var(--shadow);
+  }
+  .map-svg {
+    width: 100%;
+    height: auto;
+    display: block;
+    background: radial-gradient(circle at 50% 45%, #fbf8f1 0%, #efe7d8 100%);
+    border-radius: 10px;
+    border: 1px solid var(--border);
+  }
+  .city-node { cursor: pointer; }
+  .city-node circle { transition: r 0.18s ease, fill 0.18s ease; }
+  .city-node:hover circle { r: 12; }
+  .city-detail {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 22px;
+    box-shadow: var(--shadow);
+  }
+  .city-list-btns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 16px;
+  }
+
+  /* Archive Gallery */
+  .archive-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+  }
+  .archive-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.16s ease;
+  }
+  .archive-card:hover { transform: translateY(-2px); }
+  .archive-thumb {
+    height: 170px;
+    background: #23272c;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+  }
+  .archive-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.92;
+    transition: transform 0.25s ease, opacity 0.2s;
+  }
+  .archive-thumb:hover img { transform: scale(1.04); opacity: 1; }
+  .archive-thumb-pdf {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    background: linear-gradient(135deg, #273749 0%, #4b2d26 100%);
+    color: #faf7f2;
+    text-decoration: none;
+    padding: 18px;
+    text-align: center;
+  }
+  .archive-thumb-pdf:hover {
+    background: linear-gradient(135deg, #2e4359 0%, #5e362d 100%);
+  }
+  .pdf-badge {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 6px;
+    background: rgba(244, 220, 168, 0.18);
+    border: 1px solid rgba(244, 220, 168, 0.45);
+    color: #f4dca8;
+  }
+  .pdf-folder-label {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #fff;
+    margin-top: 4px;
+  }
+  .pdf-pages-label {
+    font-size: 12px;
+    color: #d6dfe8;
+  }
+  .archive-year-tag {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: rgba(29, 43, 58, 0.88);
+    color: #f4dca8;
+    font-family: Georgia, serif;
+    font-weight: 700;
+    font-size: 13px;
+    padding: 3px 10px;
+    border-radius: 6px;
+  }
+  .archive-body {
+    padding: 14px 16px 16px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+  .archive-title {
+    font-weight: 700;
+    font-size: 15px;
+    margin: 0 0 6px;
+  }
+  .archive-desc {
+    font-size: 13px;
+    color: var(--muted);
+    margin: 0 0 12px;
+    flex: 1;
+  }
+  .archive-cipher {
+    font-size: 12px;
+    color: var(--navy);
+    background: var(--navy-soft);
+    padding: 4px 8px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  /* Research Roadmap Checklist */
+  .progress-wrap {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 22px;
+    margin-bottom: 20px;
+    box-shadow: var(--shadow);
+  }
+  .progress-bar-bg {
+    height: 10px;
+    background: var(--surface-warm);
+    border-radius: 999px;
+    overflow: hidden;
+    margin-top: 10px;
+  }
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--navy), var(--green));
+    width: 0%;
+    transition: width 0.25s ease;
+  }
+  .task-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px 20px;
+    margin-bottom: 12px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    box-shadow: var(--shadow);
+  }
+  .task-card.done {
+    opacity: 0.72;
+    background: #f5f9f6;
+  }
+  .task-card input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    margin-top: 2px;
+    accent-color: var(--green);
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .task-content h3 {
+    margin: 0 0 4px;
+    font-size: 16px;
+  }
+  .task-card.done h3 { text-decoration: line-through; }
+  .task-content p {
+    margin: 0 0 8px;
+    font-size: 14px;
+    color: var(--muted);
+  }
+
+  /* Modal & Lightbox */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 22, 30, 0.78);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 100;
+    padding: 20px;
+  }
+  .modal-backdrop.open { display: flex; }
+  .modal-box {
+    background: var(--surface);
+    border-radius: 16px;
+    max-width: 640px;
+    width: 100%;
+    max-height: 88vh;
+    overflow-y: auto;
+    padding: 26px;
+    position: relative;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+  }
+  .lightbox-box {
+    background: #14181d;
+    color: #f4f1ea;
+    border-radius: 14px;
+    max-width: 94vw;
+    max-height: 92vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55);
+  }
+  .lightbox-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 18px;
+    background: #1d232a;
+    border-bottom: 1px solid #303942;
+  }
+  .lightbox-img-wrap {
+    overflow: auto;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 16px;
+    max-height: calc(92vh - 58px);
+  }
+  .lightbox-img-wrap img {
+    max-width: 100%;
+    height: auto;
+    transition: transform 0.2s ease;
+    transform-origin: top center;
+  }
+  .close-btn {
+    border: none;
+    background: var(--surface-warm);
+    color: var(--ink);
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    font-size: 18px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .lightbox-bar .close-btn {
+    background: #303942;
+    color: #fff;
+  }
+  .empty-state {
+    text-align: center;
+    padding: 40px 20px;
+    color: var(--muted);
+    background: var(--surface);
+    border: 1px dashed var(--border);
+    border-radius: var(--radius);
+  }
+  footer {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 20px 24px 40px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 13px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  /* Voices of the Era (Quotes in Timeline & Geo) */
+  .voice-quote {
+    margin: 12px 0 12px;
+    padding: 11px 15px;
+    background: #fbf7ee;
+    border-left: 3px solid var(--gold);
+    border-radius: 0 10px 10px 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-style: italic;
+    font-size: 14px;
+    color: #2f2a24;
+  }
+  .voice-quote-src {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-top: 6px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-style: normal;
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  /* Letters Live Dialogue View */
+  .chapter-banner {
+    margin: 26px 0 14px;
+    padding: 12px 18px;
+    background: var(--surface-warm);
+    border-left: 4px solid var(--accent);
+    border-radius: 0 12px 12px 0;
+  }
+  .chapter-banner:first-child { margin-top: 0; }
+  .chapter-banner h3 {
+    margin: 0 0 2px;
+    font-size: 18px;
+    color: var(--ink);
+  }
+  .chapter-banner p {
+    margin: 0;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .letters-feed {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 12px;
+  }
+  .letter-card {
+    max-width: 82%;
+    background: #fffdf8;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px 20px;
+    box-shadow: var(--shadow);
+    position: relative;
+  }
+  @media (max-width: 720px) {
+    .letter-card { max-width: 100%; }
+  }
+  .letter-card.from-mikhail {
+    align-self: flex-start;
+    border-left: 4px solid var(--navy);
+    background: #f7fafd;
+  }
+  .letter-card.from-panya {
+    align-self: flex-end;
+    border-right: 4px solid var(--accent);
+    background: #fdf8f5;
+  }
+  .letter-card.from-family {
+    align-self: center;
+    border-left: 4px solid var(--gold);
+    background: #fdfaf2;
+    max-width: 88%;
+  }
+  .letter-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+  .letter-sender {
+    font-weight: 700;
+    font-size: 14px;
+    color: var(--navy);
+  }
+  .letter-card.from-panya .letter-sender { color: var(--accent); }
+  .letter-card.from-family .letter-sender { color: #8a6116; }
+  .letter-stamp {
+    font-size: 12px;
+    color: var(--muted);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    background: rgba(30, 35, 40, 0.05);
+    padding: 2px 8px;
+    border-radius: 6px;
+  }
+  .letter-excerpt {
+    font-family: Georgia, "Times New Roman", serif;
+    font-style: italic;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #26221e;
+    margin: 8px 0 10px;
+    padding-left: 12px;
+    border-left: 2px solid #d9cbb6;
+  }
+  .letter-context {
+    font-size: 13.5px;
+    color: var(--muted);
+    margin: 0 0 12px;
+  }
+  .letter-foot {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+  .diary-note-box {
+    margin: 20px 0 28px;
+    padding: 15px 20px;
+    background: #fbf4e4;
+    border: 1px solid #e6d3a7;
+    border-radius: var(--radius);
+    font-size: 14px;
+    color: #3b3120;
+  }
+  .letter-catalog {
+    margin-top: 28px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 22px;
+    box-shadow: var(--shadow);
+  }
+  .letter-catalog summary {
+    cursor: pointer;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--navy);
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .letter-catalog summary::-webkit-details-marker { display: none; }
+  .letter-catalog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(185px, 1fr));
+    gap: 10px;
+    margin-top: 16px;
+  }
+  .letter-file-link {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    padding: 10px 12px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: #fcfaf6;
+    text-decoration: none;
+    color: var(--ink);
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 0.15s ease;
+  }
+  .letter-file-link:hover {
+    border-color: var(--accent);
+    background: #fff;
+    transform: translateY(-1px);
+  }
+  .letter-file-link.featured {
+    border-left: 3px solid var(--accent);
+    background: #fdf8f5;
+  }
+  .letter-file-sub {
+    font-size: 11.5px;
+    font-weight: 500;
+    color: var(--muted);
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-kicker">Семейная история и исследовательская хронология</div>
+    <h1>Хронология семьи Загоскиных</h1>
+    <p class="hero-sub">
+      Путь рода через восемь поколений и 215 лет — от села Ряполово Владимирской губернии и уездного Бугуруслана через Ленинград, Великий Устюг и Котлас до Челябинска и Санкт-Петербурга.
+    </p>
+    <div class="stats-row">
+      <div class="stat-card">
+        <div class="stat-val">1811–2026</div>
+        <div class="stat-lbl">Охват хронологии</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-val">8 поколений</div>
+        <div class="stat-lbl">От Петра Агаповича до наших дней</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-val">46 дел + 50 писем</div>
+        <div class="stat-lbl">Сканы, ОГАЧО, ЦАМО и письма</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-val">6 городов</div>
+        <div class="stat-lbl">География перемещений</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="nav-wrap">
+  <div class="nav-inner">
+    <nav class="tabs" role="tablist">
+      <button class="tab-btn active" data-view="roadmap">Хронология</button>
+      <button class="tab-btn" data-view="tree">Древо Загоскиных</button>
+      <button class="tab-btn" data-view="geo">География рода</button>
+      <button class="tab-btn" data-view="archive">Архив документов</button>
+      <button class="tab-btn" data-view="letters">Письма 1928–1954</button>
+      <button class="tab-btn" data-view="plan">План поисков</button>
+    </nav>
+    <div class="search-box">
+      <input type="search" id="globalSearch" placeholder="Поиск по имени, году, городу...">
+    </div>
+  </div>
+</div>
+
+<main>
+  <!-- VIEW 1: ROADMAP TIMELINE -->
+  <section id="view-roadmap" class="view active">
+    <div class="section-head">
+      <div>
+        <h2>Хронология рода (1811–2026)</h2>
+        <p>Подтверждённые архивные вехи, рабочие гипотезы и ключевые семейные события.</p>
+      </div>
+      <div class="filters" id="roadmapFilters">
+        <button class="pill active" data-filter="all">Все вехи</button>
+        <button class="pill" data-filter="confirmed">Подтверждено</button>
+        <button class="pill" data-filter="hypothesis">Гипотеза</button>
+        <button class="pill" data-filter="task">Открытый вопрос</button>
+      </div>
+    </div>
+    <div class="timeline" id="timelineContainer"></div>
+  </section>
+
+  <!-- VIEW 2: INTERACTIVE TREE -->
+  <section id="view-tree" class="view">
+    <div class="section-head">
+      <div>
+        <h2>Поколения рода Загоскиных</h2>
+        <p>Нажмите на любую карточку, чтобы открыть биографические детали и архивные примечания. Синей полосой выделена прямая ветка.</p>
+      </div>
+      <div class="filters" id="treeFilters">
+        <button class="pill active" data-branch="all">Вся ветка Загоскиных</button>
+        <button class="pill" data-branch="direct">Только прямая линия</button>
+        <a class="doc-chip" href="zagoskin_tree.html" target="_blank" rel="noopener">Открыть графическую схему (SVG)</a>
+      </div>
+    </div>
+    <div class="gen-list" id="treeContainer"></div>
+  </section>
+
+  <!-- VIEW 3: GEOGRAPHY -->
+  <section id="view-geo" class="view">
+    <div class="section-head">
+      <div>
+        <h2>Географический маршрут семьи</h2>
+        <p>Выберите точку на карте или в списке, чтобы увидеть историю Загоскиных в этом городе.</p>
+      </div>
+    </div>
+    <div class="geo-layout">
+      <div class="map-panel">
+        <svg class="map-svg" viewBox="0 0 760 440" xmlns="http://www.w3.org/2000/svg" aria-label="Схема маршрута рода Загоскиных">
+          <defs>
+            <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#8b3a2b" />
+            </marker>
+            <marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#24476e" />
+            </marker>
+            <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#2c6648" />
+            </marker>
+          </defs>
+          <g stroke="#dfd6c7" stroke-width="1" stroke-dasharray="4 6">
+            <line x1="0" y1="110" x2="760" y2="110"/>
+            <line x1="0" y1="220" x2="760" y2="220"/>
+            <line x1="0" y1="330" x2="760" y2="330"/>
+            <line x1="190" y1="0" x2="190" y2="440"/>
+            <line x1="380" y1="0" x2="380" y2="440"/>
+            <line x1="570" y1="0" x2="570" y2="440"/>
+          </g>
+          <!-- Regions subtle labels -->
+          <text x="36" y="36" fill="#9b8f7c" font-size="11" letter-spacing="2">СЕВЕРО-ЗАПАД И РУССКИЙ СЕВЕР</text>
+          <text x="235" y="418" fill="#9b8f7c" font-size="11" letter-spacing="2">ПОВОЛЖЬЕ И ОРЕНБУРЖЬЕ</text>
+          <text x="585" y="418" fill="#9b8f7c" font-size="11" letter-spacing="2">ЮЖНЫЙ УРАЛ</text>
+
+          <!-- Route paths -->
+          <!-- 1. Ряполово -> Бугуруслан -->
+          <path d="M 225 235 Q 320 295 412 325" fill="none" stroke="#8b3a2b" stroke-width="3" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+          <!-- 2. Бугуруслан -> Ленинград (1924) -->
+          <path d="M 412 325 Q 195 275 118 125" fill="none" stroke="#24476e" stroke-width="2.5" stroke-dasharray="5 4" marker-end="url(#arrow-navy)"/>
+          <!-- 3. Ленинград -> Великий Устюг (1928) -->
+          <path d="M 118 112 Q 235 88 338 122" fill="none" stroke="#24476e" stroke-width="2.5" stroke-dasharray="5 4" marker-end="url(#arrow-navy)"/>
+          <!-- 4. Великий Устюг -> Котлас (1928) -->
+          <path d="M 352 122 Q 402 104 446 94" fill="none" stroke="#24476e" stroke-width="2.5" marker-end="url(#arrow-navy)"/>
+          <!-- 5. Котлас -> Челябинск (1930) -->
+          <path d="M 462 96 Q 570 140 632 254" fill="none" stroke="#24476e" stroke-width="3" marker-end="url(#arrow-navy)"/>
+          <!-- 6. Челябинск -> Санкт-Петербург (2020-е - 2026) -->
+          <path d="M 632 266 Q 405 18 128 102" fill="none" stroke="#2c6648" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arrow-green)"/>
+
+          <!-- Cities -->
+          <g class="city-node" data-city="ryapolovo" transform="translate(225, 235)">
+            <circle r="10" fill="#8b3a2b" stroke="#fff" stroke-width="3"/>
+            <text x="-15" y="-18" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#1e2328">1. с. Ряполово</text>
+            <text x="-15" y="-3" font-size="11" fill="#5c636a">Владимирская губ. (ок. 1811)</text>
+          </g>
+
+          <g class="city-node" data-city="buguruslan" transform="translate(422, 328)">
+            <circle r="11" fill="#8b3a2b" stroke="#fff" stroke-width="3"/>
+            <text x="-38" y="28" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#1e2328">2. Бугуруслан</text>
+            <text x="-38" y="43" font-size="11" fill="#5c636a">1836–1924 (почти 90 лет)</text>
+          </g>
+
+          <g class="city-node" data-city="spb" transform="translate(115, 112)">
+            <circle r="11" fill="#2c6648" stroke="#fff" stroke-width="3"/>
+            <text x="-76" y="-22" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#1e2328">3 &amp; 7. Ленинград / СПб</text>
+            <text x="-76" y="-7" font-size="11" fill="#5c636a">1924–1928 и 2020-е–2026</text>
+          </g>
+
+          <g class="city-node" data-city="veliky_ustyug" transform="translate(348, 124)">
+            <circle r="9" fill="#24476e" stroke="#fff" stroke-width="3"/>
+            <text x="-52" y="24" font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#1e2328">4. Великий Устюг</text>
+            <text x="-52" y="38" font-size="11" fill="#5c636a">1928 / брак 26.10.1929</text>
+          </g>
+
+          <g class="city-node" data-city="kotlas" transform="translate(458, 92)">
+            <circle r="9" fill="#24476e" stroke="#fff" stroke-width="3"/>
+            <text x="14" y="-4" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#1e2328">5. Котлас</text>
+            <text x="14" y="11" font-size="11" fill="#5c636a">1928–1930 (зав. электростанцией)</text>
+          </g>
+
+          <g class="city-node" data-city="chelyabinsk" transform="translate(638, 266)">
+            <circle r="11" fill="#24476e" stroke="#fff" stroke-width="3"/>
+            <text x="-38" y="28" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#1e2328">6. Челябинск</text>
+            <text x="-38" y="43" font-size="11" fill="#5c636a">с 24.06.1930 по н.в.</text>
+          </g>
+        </svg>
+      </div>
+      <div class="city-detail">
+        <div class="city-list-btns" id="cityButtons"></div>
+        <div id="cityDetailBody"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW 4: ARCHIVE GALLERY -->
+  <section id="view-archive" class="view">
+    <div class="section-head">
+      <div>
+        <h2>Архив документов</h2>
+        <p>Реальные сканы и многостраничные личные дела (PDF) из папки <code>Архив</code>. Нажмите на документ, чтобы открыть его.</p>
+      </div>
+      <div class="filters" id="archiveFilters">
+        <button class="pill active" data-cat="all">Все (46)</button>
+        <button class="pill" data-cat="revision">Ревизия 1858</button>
+        <button class="pill" data-cat="metrics">Метрики 1836–1887</button>
+        <button class="pill" data-cat="senate">Сенатские ведомости</button>
+        <button class="pill" data-cat="mp_cases">Личные дела М.П. (5)</button>
+        <button class="pill" data-cat="kp_case">Дело К.П. Загоскина (17)</button>
+        <button class="pill" data-cat="vm_case">Дело В.М. Крыжанова (6)</button>
+        <button class="pill" data-cat="am_case">Дело А.М. Загоскина (1)</button>
+      </div>
+    </div>
+    <div class="archive-grid" id="archiveContainer"></div>
+  </section>
+
+  <!-- VIEW 4.5: LETTERS 1928-1954 -->
+  <section id="view-letters" class="view">
+    <div class="section-head">
+      <div>
+        <h2>Письма 1928–1954: Избранная хроника</h2>
+        <p>Живой диалог Михаила Петровича и Параскевы Ивановны — от первых писем на «вы» в Котлас до переезда на ЧТЗ и весточек 1950-х. Нажмите на кнопку в любой карточке, чтобы открыть оригинальный PDF.</p>
+      </div>
+      <div class="filters" id="letterFilters">
+        <button class="pill active" data-ch="all">Все главы (4)</button>
+        <button class="pill" data-ch="ch1">1. Котлас ↔ Устюг (1928–1929)</button>
+        <button class="pill" data-ch="ch2">2. Дорога на ЧТЗ (1930)</button>
+        <button class="pill" data-ch="ch3">3. Будни ЧТЗ (1932–1935)</button>
+        <button class="pill" data-ch="ch4">4. Вести 1950-х</button>
+      </div>
+    </div>
+    <div id="lettersContainer"></div>
+    <div class="diary-note-box">
+      <strong>О «Страницах дневника» Параскевы Ивановны (1925–1934):</strong> семейно-исторические вехи из дневника — точная дата переезда в Челябинск (<strong>5 ноября 1930 г.</strong>), первые слова маленького Вити в 1932–1933 гг. (<em>«около 9 м-цев начал говорить папа, мама и баба»</em>) и старые адреса — бережно учтены в хронике, а сугубо личные страницы хранятся отдельно в закрытом семейном архиве.
+    </div>
+    <details class="letter-catalog" open>
+      <summary>
+        <span>Полный каталог писем из папки <code>Letter</code> (50 PDF-файлов)</span>
+        <span style="font-size:13px;font-weight:500;color:var(--muted);">нажмите, чтобы свернуть / развернуть</span>
+      </summary>
+      <div class="letter-catalog-grid" id="letterCatalogContainer"></div>
+    </details>
+  </section>
+
+  <!-- VIEW 5: RESEARCH PLAN -->
+  <section id="view-plan" class="view">
+    <div class="section-head">
+      <div>
+        <h2>План дальнейших поисков</h2>
+        <p>Интерактивный чек-лист архивных задач — отметки автоматически сохраняются в вашем браузере.</p>
+      </div>
+    </div>
+    <div class="progress-wrap">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <strong class="serif" style="font-size:16px;">Прогресс исследования</strong>
+        <span id="progressText" style="font-size:14px;font-weight:700;color:var(--navy);">0 из 0 выполнено</span>
+      </div>
+      <div class="progress-bar-bg">
+        <div class="progress-bar-fill" id="progressBar"></div>
+      </div>
+    </div>
+    <div id="planContainer"></div>
+  </section>
+</main>
+
+<footer>
+  <div>Хронология семьи Загоскиных · Обновлено 22 декабря 2026 г.</div>
+  <div>Источники: <code>vaz_27_11_2026.ged</code>, ЦГАСО ф. 150, ОГАОО ф. 173 / ф. 389, ГИА ЧР ф. 225, Сенатские ведомости, ОГАЧО ф. 1492 / ф. 288 / ф. 1613, ИЦ ГУ МВД по Челяб. обл. (ф. 3, д. 94846)</div>
+</footer>
+
+<!-- PERSON MODAL -->
+<div class="modal-backdrop" id="personModal">
+  <div class="modal-box">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;">
+      <div>
+        <div id="pmBadge" style="margin-bottom:6px;"></div>
+        <h2 id="pmName" style="margin:0 0 4px;font-size:24px;"></h2>
+        <div id="pmDates" style="color:var(--accent);font-weight:700;font-size:14px;"></div>
+      </div>
+      <button class="close-btn" id="pmClose" aria-label="Закрыть">&times;</button>
+    </div>
+    <div id="pmBody" style="margin-top:16px;font-size:14.5px;color:#2c3238;"></div>
+  </div>
+</div>
+
+<!-- DOCUMENT LIGHTBOX -->
+<div class="modal-backdrop" id="docLightbox">
+  <div class="lightbox-box">
+    <div class="lightbox-bar">
+      <div>
+        <strong id="lbTitle" class="serif" style="font-size:16px;"></strong>
+        <div id="lbMeta" style="font-size:12px;color:#b8c2cc;"></div>
+      </div>
+      <div style="display:flex;gap:8px;align-items:center;">
+        <button class="pill" id="lbZoomOut" style="padding:4px 10px;">−</button>
+        <button class="pill" id="lbZoomReset" style="padding:4px 10px;">100%</button>
+        <button class="pill" id="lbZoomIn" style="padding:4px 10px;">+</button>
+        <a id="lbOpenRaw" class="doc-chip" href="#" target="_blank" rel="noopener">Открыть файл</a>
+        <button class="close-btn" id="lbClose" aria-label="Закрыть">&times;</button>
+      </div>
+    </div>
+    <div class="lightbox-img-wrap">
+      <img id="lbImg" src="" alt="Архивный скан">
+    </div>
+  </div>
+</div>
+
+<script>
+const ARCHIVE_DOCS = [
+  {
+    id: "rev1858",
+    year: "1858",
+    cat: "revision",
+    type: "image",
+    title: "Ревизская сказка 10-й ревизии (31 мая 1858 г.)",
+    cipher: "ЦГАСО, ф. 150, оп. 1, д. 186, лл. 203 об. – 204 · семья № 298/265",
+    file: "Ревизская сказа 1858.jpg",
+    desc: "Ключевая находка: Пётр Агапов Загоскин (46 лет), жена Анна Иванова (44 года), сыновья Павел (11 лет, род. ок. 1846–1847) и Василий (9 лет). Единственная семья Загоскиных в Бугуруслане."
+  },
+  {
+    id: "m1836",
+    year: "1836",
+    cat: "metrics",
+    type: "image",
+    title: "Метрическая книга г. Бугуруслана за 1836 г.",
+    cipher: "ОГАОО, ф. 173 · скан 64",
+    file: "Церкви О Жителях Города Бугуруслана Бугурусланского Уезда За 1836 Г. - скан 64.jpeg",
+    desc: "Первое выявленное упоминание Петра Агаповича Загоскина в Бугуруслане (выходец из с. Ряполово Ковровского уезда Владимирской губернии, крестьянин г-на Засецкого)."
+  },
+  {
+    id: "m1838",
+    year: "1838",
+    cat: "metrics",
+    type: "image",
+    title: "Метрическая книга г. Бугуруслана за 1838 г.",
+    cipher: "ОГАОО, ф. 173 · скан 80",
+    file: "Церквей О Жителях Бугурусланского Уезда Города Бугуруслан; Слободы Кинель-черкасская За 1838 Г. - скан 80.jpeg",
+    desc: "Рождение сына Ивана у Петра Агаповича и Анны Ивановны Загоскиных."
+  },
+  {
+    id: "m1839",
+    year: "1839",
+    cat: "metrics",
+    type: "image",
+    title: "Метрическая книга за 1839 г. (рождение Николая)",
+    cipher: "ГИА ЧР, ф. 225 · скан 127",
+    file: "О Рождении, Браке И Смерти Казанского, Лаишевского И Чебоксарского Уездов За 1839 Г. - скан 127.jpeg",
+    desc: "Запись о рождении 1 декабря 1839 г. сына Николая у Петра Агаповича и Анны Ивановны."
+  },
+  {
+    id: "m1841",
+    year: "1841",
+    cat: "metrics",
+    type: "image",
+    title: "Метрическая книга г. Бугуруслана за 1841 г.",
+    cipher: "ОГАОО, ф. 173 · скан 141",
+    file: "Церкви О Жителях Бугурусланского Уезда Города Бугуруслан За 1841 Г. - скан 141.jpeg",
+    desc: "Смерть сына Ивана (15 декабря 1841 г.); Пётр Агапович записан как торгующий крестьянин."
+  },
+  {
+    id: "m1848",
+    year: "1848",
+    cat: "metrics",
+    type: "image",
+    title: "Метрическая книга г. Бугуруслана за 1848 г.",
+    cipher: "ОГАОО, ф. 173 · скан 18",
+    file: "Церкви О Жителях Бугурусланского Уезда Города Бугуруслан За 1848 Г. - скан 18.jpeg",
+    desc: "Рождение 1 марта 1848 г. сына Василия; Пётр Агапович указан уже как бугурусланский купец."
+  },
+  {
+    id: "m1857",
+    year: "1857",
+    cat: "metrics",
+    type: "image",
+    title: "Метрическая книга г. Бугуруслана за 1857 г.",
+    cipher: "ОГАОО, ф. 173 · скан 128",
+    file: "Церкви О Жителях Города Бугуруслана Бугурусланского Уезда За 1857 Г. - скан 128.jpeg",
+    desc: "Бракосочетание дочери Натальи Петровны Загоскиной с Афиногеном Иосифовым Соколовым; Пётр Агапович — бугурусланский мещанин."
+  },
+  {
+    id: "m1862",
+    year: "1862",
+    cat: "metrics",
+    type: "image",
+    title: "Метрическая книга г. Бугуруслана за 1862 г.",
+    cipher: "ОГАОО, ф. 173 · скан 17",
+    file: "Церкви О Жителях Города Бугуруслан Бугурусланского Уезда За 1862 Г. - скан 17.jpeg",
+    desc: "Рождение 1 марта 1862 г. Капитона Соколова (внука Петра Агаповича). Восприемником (крёстным) записан бугурусланский мещанин Павел Петров."
+  },
+  {
+    id: "m1865",
+    year: "1865",
+    cat: "metrics",
+    type: "image",
+    title: "Спасо-Вознесенский собор г. Бугуруслана, 1865 г.",
+    cipher: "ОГАОО, ф. 173, оп. 14, д. 31 · скан 184",
+    file: "Спасо-вознесенского Собора О Жителях Города Бугуруслана За 1865 Г. - скан 184.jpeg",
+    desc: "Метрическая запись прихода Спасо-Вознесенского собора г. Бугуруслана за 1865 год."
+  },
+  {
+    id: "m1869_155",
+    year: "1869",
+    cat: "metrics",
+    type: "image",
+    title: "Метрическая книга г. Бугуруслана, 1869 г. (скан 155)",
+    cipher: "ОГАОО, ф. 173, оп. 15, д. 1882 · скан 155",
+    file: "Церкви О Рождении, Бракосочетании И Смерти Жителей Бугурусланского Уезда Города Бугуруслан За 1869 Г. - скан 155.jpeg",
+    desc: "Упоминание семьи Загоскиных в метрической книге г. Бугуруслана за 1869 год."
+  },
+  {
+    id: "m1869_171",
+    year: "1869",
+    cat: "metrics",
+    type: "image",
+    title: "Метрическая книга г. Бугуруслана, 1869 г. (скан 171)",
+    cipher: "ОГАОО, ф. 173, оп. 15, д. 1882 · скан 171",
+    file: "Церкви О Рождении, Бракосочетании И Смерти Жителей Бугурусланского Уезда Города Бугуруслан За 1869 Г. - скан 171.jpeg",
+    desc: "Метрическая запись по семье Загоскиных за 1869 год."
+  },
+  {
+    id: "m1869_252",
+    year: "1869",
+    cat: "metrics",
+    type: "image",
+    title: "Метрическая книга г. Бугуруслана, 1869 г. (скан 252)",
+    cipher: "ОГАОО, ф. 173, оп. 15, д. 1882 · скан 252",
+    file: "Церкви О Рождении, Бракосочетании И Смерти Жителей Бугурусланского Уезда Города Бугуруслан За 1869 Г. - скан 252.jpeg",
+    desc: "Смерть Василия Петровича Загоскина (21 год) в 1869 году — последнее известное упоминание Петра Агаповича."
+  },
+  {
+    id: "m1884",
+    year: "1884–1887",
+    cat: "metrics",
+    type: "image",
+    title: "Николаевская церковь г. Бузулука, 1884–1887 гг.",
+    cipher: "ОГАОО · скан 115",
+    file: "Записей О Рождении, Бракосочетании И Смерти Жителей Города Бузулука Николаевской Церкви За 1884–1887 Гг. - скан 115.jpeg",
+    desc: "Метрическая запись по соседнему уездному городу Бузулуку за 1884–1887 гг."
+  },
+  {
+    id: "sen1909_1",
+    year: "1909",
+    cat: "senate",
+    type: "image",
+    title: "Сенатские ведомости (1909 г., фрагмент 1)",
+    cipher: "Высочайший приказ по гражданскому ведомству",
+    file: "Сенатские ведомости 1909_1.png",
+    desc: "Производство канцелярского служителя Бугурусланского уездного съезда Петра Павловича Загоскина в чин коллежского регистратора со старшинством с 5 октября 1906 года."
+  },
+  {
+    id: "sen1909_2",
+    year: "1909",
+    cat: "senate",
+    type: "image",
+    title: "Сенатские ведомости (1909 г., фрагмент 2)",
+    cipher: "Высочайший приказ по гражданскому ведомству",
+    file: "Сенатские ведомости 1909_2.png",
+    desc: "Продолжение публикации о производстве Петра Павловича Загоскина."
+  },
+  {
+    id: "sen1911_1",
+    year: "1911",
+    cat: "senate",
+    type: "image",
+    title: "Сенатские ведомости (1911 г., фрагмент 1)",
+    cipher: "Высочайший приказ по гражданскому ведомству",
+    file: "Сенатские ведомости 1911_1.png",
+    desc: "Производство Петра Павловича Загоскина в чин губернского секретаря со старшинством с 5 октября 1909 года."
+  },
+  {
+    id: "sen1911_2",
+    year: "1911",
+    cat: "senate",
+    type: "image",
+    title: "Сенатские ведомости (1911 г., фрагмент 2)",
+    cipher: "Высочайший приказ по гражданскому ведомству",
+    file: "Сенатские ведомости 1911_2.png",
+    desc: "Продолжение публикации о чине губернского секретаря Петра Павловича Загоскина."
+  },
+  {
+    id: "mp_zachetka",
+    year: "1924–1931",
+    cat: "mp_cases",
+    type: "pdf",
+    pages: "11 стр.",
+    shortLabel: "Зачётка (1924–1928)",
+    title: "Зачётная книжка 1-го Ленинградского электротехникума (М.П. Загоскин)",
+    cipher: "Книжка № 1346 / № 646 · Ленинград, В.О., 10-я линия, д. 3",
+    file: "ZagoskinMP/Загоскин МП Зачетка.pdf",
+    desc: "Учёба Михаила Петровича на отделении генерирования и распределения электроэнергии (1924–1928), свидетельство техника-электрика от 26.09.1929 № 2817 и присвоение квалификации инженера 28.06.1931."
+  },
+  {
+    id: "mp_chtz",
+    year: "1930–1950",
+    cat: "mp_cases",
+    type: "pdf",
+    pages: "38 стр.",
+    shortLabel: "Личное дело ЧТЗ",
+    title: "Личное дело М.П. Загоскина на ЧТЗ / Кировском заводе",
+    cipher: "ОГАЧО, ф. 1492, оп. 24/2, д. 1606",
+    file: "ZagoskinMP/Личное дело ЧТЗ.pdf",
+    desc: "Собственноручная автобиография от 29.08.1940 (семья из 10 чел., сословие мещане, смерть отца в 1921 г.), аттестация директора И. М. Зальцмана, назначение Главным энергетиком ЧТЗ (1947–1950), награды ВОВ, данные о родителях жены и адрес ул. Ленина, д. 8, кв. 100."
+  },
+  {
+    id: "mp_190",
+    year: "1950–1955",
+    cat: "mp_cases",
+    type: "pdf",
+    pages: "19 стр.",
+    shortLabel: "Личное дело 190",
+    title: "Номенклатурное дело М.П. Загоскина (обком ВКП(б) / КПСС)",
+    cipher: "ОГАЧО, ф. 288, оп. 190",
+    file: "ZagoskinMP/Личное дело 190.pdf",
+    desc: "Утверждение председателем завкома профсоюза Кировского завода (бюро Челябинского обкома ВКП(б), 27.02.1950), анкеты и автобиографии 1950 и 1955 гг. с подтверждением сословия «мещане» и смерти отца в 1921 г. от туберкулёза лёгких."
+  },
+  {
+    id: "mp_462",
+    year: "1952–1964",
+    cat: "mp_cases",
+    type: "pdf",
+    pages: "13 стр.",
+    shortLabel: "Личное дело 462",
+    title: "Личное дело директора заводов в Челябинске (М.П. Загоскин)",
+    cipher: "ОГАЧО, ф. 288, оп. 160, д. 462",
+    file: "ZagoskinMP/Личное дело 462.pdf",
+    desc: "Назначение директором Челябинского завода электромонтажных механизмов (09.01.1952) и Челябинского автомеханического завода (28.08.1959), автобиография 1964 г., депутатство в Челябинском горсовете, адрес ул. Свободы, д. 66, кв. 47."
+  },
+  {
+    id: "mp_518",
+    year: "1959–1965",
+    cat: "mp_cases",
+    type: "pdf",
+    pages: "12 стр.",
+    shortLabel: "Личное дело 518",
+    title: "Личное дело директора Челябинского автомеханического завода",
+    cipher: "ОГАЧО, ф. 1613, оп. 22, д. 1093",
+    file: "ZagoskinMP/Личное дело 518.pdf",
+    desc: "Работа директором ЧАМЗ до декабря 1965 г. (освобождён по состоянию здоровья), автобиография 1963 г., копии удостоверения инженера (26.07.1931 № 3884) и свидетельства техника-электрика (26.09.1929 № 2817)."
+  },
+  {
+    id: "kp_posl1",
+    year: "1946",
+    cat: "kp_case",
+    type: "pdf",
+    pages: "6 стр.",
+    shortLabel: "Послужной список (экз. 1)",
+    title: "Послужной список подполковника К.П. Загоскина (экз. 1, 128-й ск)",
+    cipher: "Личное дело ЦАМО · 128-й ск (Брест) · 30.09.1946",
+    file: "ZagoskinKP/Послужной список (экз. 1, 1946).pdf",
+    desc: "Полный послужной список (л. 1–6): звание подполковника с 15.07.1944, образование 9 кл., партбилет № 4406381, ордена и медали, ранение 1931 г., работа на ЧЭМК, 13 этапов службы в РККА (1930–1946), жена Анна Андреевна, сын Николай (1929), адрес в Бресте (ул. Куйбышева, 10)."
+  },
+  {
+    id: "kp_posl",
+    year: "1944–1946",
+    cat: "kp_case",
+    type: "pdf",
+    pages: "3 стр.",
+    shortLabel: "Послужной список (экз. 2)",
+    title: "Послужной список подполковника К.П. Загоскина (экз. 2)",
+    cipher: "Личное дело ЦАМО · папка ZagoskinKP",
+    file: "ZagoskinKP/Послужной список (экз. 2, 1944-1946).pdf",
+    desc: "Второй экземпляр послужного списка (л. 1, 3, 4): род. декабрь 1908 г. в Бугуруслане, отец — счетовод потребкооперации, мать живёт с дочерью в Куйбышеве; партийность, награды и бои в Локайской долине (1–20 мая 1931 г.)."
+  },
+  {
+    id: "kp_char",
+    year: "1943",
+    cat: "kp_case",
+    type: "pdf",
+    pages: "1 стр.",
+    shortLabel: "Характеристика (авг. 1943)",
+    title: "Боевая характеристика капитана К.П. Загоскина (август 1943 г.)",
+    cipher: "35-й ск 63-й армии · подписи: Никитин, В. Г. Жолудев",
+    file: "ZagoskinKP/Боевая характеристика (август 1943).pdf",
+    desc: "Характеристика на начальника отдела кадров 35-го стрелкового корпуса 63-й армии капитана К.П. Загоскина; отмечены служба в ГУК НКО СССР (Москва), звание капитана с 21.10.1941 и ранение в 1931 г."
+  },
+  {
+    id: "kp_char_nov1943",
+    year: "1943",
+    cat: "kp_case",
+    type: "pdf",
+    pages: "1 стр.",
+    shortLabel: "Характеристика (нояб. 1943)",
+    title: "Боевая характеристика майора К.П. Загоскина (ноябрь 1943 г.)",
+    cipher: "35-й ск 63-й армии · подписи: Никитин, В. Г. Жолудев",
+    file: "ZagoskinKP/Боевая характеристика (ноябрь 1943).pdf",
+    desc: "Характеристика после присвоения звания майора (27.09.1943, пр. Брянского фронта № 0687): отмечены добросовестность, усидчивость и слабое здоровье."
+  },
+  {
+    id: "kp_nagr",
+    year: "1944",
+    cat: "kp_case",
+    type: "pdf",
+    pages: "1 стр.",
+    shortLabel: "Наградной лист (1944)",
+    title: "Наградной лист К.П. Загоскина к ордену Красной Звезды",
+    cipher: "Приказ 3-й армии № 20/н от 03.03.1944 г.",
+    file: "ZagoskinKP/Наградной лист - Красная Звезда (1944).pdf",
+    desc: "Представление майора К.П. Загоскина к первому боевому ордену; указан московский адрес семьи: г. Москва, ул. Щукина, д. 26, корп. 13, кв. 576."
+  },
+  {
+    id: "kp_char_may1944",
+    year: "1944",
+    cat: "kp_case",
+    type: "pdf",
+    pages: "1 стр.",
+    shortLabel: "Характеристика (май 1944)",
+    title: "Боевая характеристика майора К.П. Загоскина (май 1944 г.)",
+    cipher: "35-й ск · 24–28.05.1944 · Вязниковцев, В. Г. Жолудев",
+    file: "ZagoskinKP/Боевая характеристика (май 1944).pdf",
+    desc: "Отмечено улучшение учёта личного состава и боевых потерь в дивизиях корпуса, своевременное представление к наградам раненых бойцов и офицеров."
+  },
+  {
+    id: "kp_att_1944",
+    year: "1944",
+    cat: "kp_case",
+    type: "pdf",
+    pages: "1 стр.",
+    shortLabel: "Аттестация на подполк. (1944)",
+    title: "Аттестационный лист на присвоение звания «подполковник»",
+    cipher: "35-й стрелковый корпус · 1944 г.",
+    file: "ZagoskinKP/Аттестационный лист на подполковника (1944).pdf",
+    desc: "Представление майора К.П. Загоскина (в должности с 27.06.1943, пр. НКО № 0304 от 13.06.1943) к очередному воинскому званию «подполковник»."
+  },
+  {
+    id: "kp_char_aug1944",
+    year: "1944",
+    cat: "kp_case",
+    type: "pdf",
+    pages: "1 стр.",
+    shortLabel: "Характеристика (авг. 1944)",
+    title: "Боевая характеристика подполковника К.П. Загоскина (август 1944 г.)",
+    cipher: "35-й ск · 26.08.1944 · Вязниковцев, Чуваков",
+    file: "ZagoskinKP/Боевая характеристика (август 1944).pdf",
+    desc: "Оценка работы в период летнего наступления 1944 г., контроль высылки извещений и наград семьям погибших; утверждена командиром 35-го ск Героем Советского Союза ген.-майором Чуваковым."
+  },
+  {
+    id: "kp_att_1945",
+    year: "1945",
+    cat: "kp_case",
+    type: "pdf",
+    pages: "1 стр.",
+    shortLabel: "Аттестация (1943–1945)",
+    title: "Аттестация подполковника К.П. Загоскина (июнь 1943 – июнь 1945)",
+    cipher: "35-й ск · 08.06.1945 · гв. ген.-майор Никитин",
+    file: "ZagoskinKP/Аттестация за 1943-1945 гг. (08.06.1945).pdf",
+    desc: "Итоговая военная аттестация за 2 года службы в 35-м ск: отмечена большая работа по укомплектованию стрелковых рот за счёт сокращения тылов и представление к Высшей штабной школе."
+  },
+  {
+    id: "kp_char_1946",
+    year: "1946",
+    cat: "kp_case",
+    type: "pdf",
+    pages: "2 стр.",
+    shortLabel: "Характеристика и ВС (1946)",
+    title: "Служебная характеристика 35-го ск и заключение Военного Совета 3-й армии",
+    cipher: "35-й ск / 3-я армия · 06–07.06.1946 · Юдкевич, Белоногов, Пигурнов",
+    file: "ZagoskinKP/Служебная характеристика и заключение ВС 3-й армии (июнь 1946).pdf",
+    desc: "Оценка послевоенной работы по проведению демобилизации 1–3 очередей, ведению личных дел офицеров и заключение Военного Совета 3-й армии о соответствии должности."
+  },
+  {
+    id: "kp_bio1946",
+    year: "1946",
+    cat: "kp_case",
+    type: "pdf",
+    pages: "1 стр.",
+    shortLabel: "Автобиография (1946)",
+    title: "Автобиография подполковника К.П. Загоскина (11 октября 1946 г.)",
+    cipher: "Личное дело ЦАМО · 11.10.1946",
+    file: "ZagoskinKP/Автобиография (11.10.1946).pdf",
+    desc: "Рассказ о семье (брат-инженер на ЧТЗ, сестра с мужем и матерью в Куйбышеве, жена Анна Андреевна Захарова), работе на ЧЭМК и Бакалстальстрое, службе на 1-м, 2-м и 3-м Белорусских фронтах и в Германии."
+  },
+  {
+    id: "kp_expl_1947",
+    year: "1947",
+    cat: "kp_case",
+    type: "pdf",
+    pages: "1 стр.",
+    shortLabel: "Пояснение (03.02.1947)",
+    title: "Пояснение к личному делу подполковника К.П. Загоскина (3 февраля 1947 г.)",
+    cipher: "Личное дело ЦАМО · 03.02.1947",
+    file: "ZagoskinKP/Пояснение к личному делу (03.02.1947).pdf",
+    desc: "Личное пояснение о вступлении в ВКП(б) в феврале 1942 г. в штабе Карельского фронта во время длительной командировки от 2-го управления ГУК НКО СССР (14.10.1941 – 01.05.1942)."
+  },
+  {
+    id: "kp_char_1947",
+    year: "1947",
+    cat: "kp_case",
+    type: "pdf",
+    pages: "2 стр.",
+    shortLabel: "Характеристика БелВО (1947)",
+    title: "Служебная характеристика 128-го ск и заключение БелВО (март–апрель 1947 г.)",
+    cipher: "128-й ск / 28-я армия / БелВО · 05.03–03.04.1947 · Журин, Румянцев, Трофименко",
+    file: "ZagoskinKP/Служебная характеристика 128-го ск и заключение БелВО (1947).pdf",
+    desc: "Характеристика по службе в 128-м ск (г. Брест) и решение командования 28-й армии и БелВО о переводе в местные органы военного управления (облвоенкомат)."
+  },
+  {
+    id: "kp_bio1947",
+    year: "1947",
+    cat: "kp_case",
+    type: "pdf",
+    pages: "1 стр.",
+    shortLabel: "Автобиография (1947, стр. 2)",
+    title: "Автобиография К.П. Загоскина (15 сентября 1947 г., стр. 2)",
+    cipher: "Курский облвоенкомат · 15.09.1947",
+    file: "ZagoskinKP/Автобиография (15.09.1947, стр. 2).pdf",
+    desc: "Окончание автобиографии: работа с командирами корпусов Жолудевым, Никитиным, Румянцевым и Чуваковым, переход в июне 1947 г. начальником 3-го отдела Курского облвоенкомата."
+  },
+  {
+    id: "kp_att_krav1949",
+    year: "1949",
+    cat: "kp_case",
+    type: "pdf",
+    pages: "1 стр.",
+    shortLabel: "Аттестация за подписью (1949)",
+    title: "Аттестация за подписью подполковника К.П. Загоскина (20 декабря 1949 г.)",
+    cipher: "Курский облвоенкомат · 20.12.1949",
+    file: "ZagoskinKP/Аттестация за подписью К.П. Загоскина (20.12.1949).pdf",
+    desc: "Служебный документ Курского ОВК, составленный и подписанный К.П. Загоскиным в должности начальника 3-го отдела (аттестация подчинённого майора и/с Г.А. Кравченко за 1947–1949 гг.)."
+  },
+  {
+    id: "kp_bio1950",
+    year: "1950",
+    cat: "kp_case",
+    type: "pdf",
+    pages: "4 стр.",
+    shortLabel: "Автобиография (05.05.1950)",
+    title: "Автобиография К.П. Загоскина от 5 мая 1950 г.",
+    cipher: "Личное дело ЦАМО · 05.05.1950",
+    file: "ZagoskinKP/Автобиография (05.05.1950).pdf",
+    desc: "Полная 4-страничная автобиография: Бугуруслан, Губаха, Локайская долина, Челябинск (ЧЭМК, Бакалстальстрой), 13 мест службы (1935–1947+), награды, депутатство, жена А.А. Захарова и тёща Прокудина в Челябинске, сын Николай (1929) в Курске, брат М.П. Загоскин на Кировском заводе."
+  },
+  {
+    id: "kp_bio1951",
+    year: "1951",
+    cat: "kp_case",
+    type: "pdf",
+    pages: "3 стр.",
+    shortLabel: "Автобиография (31.07.1951)",
+    title: "Автобиография К.П. Загоскина от 31 июля 1951 г. (стр. 1, 3, 4)",
+    cipher: "Личное дело ЦАМО · 31.07.1951",
+    file: "ZagoskinKP/Автобиография (31.07.1951).pdf",
+    desc: "Точная дата рождения 31 декабря 1908 г., подтверждение проживания матери Елены Ивановны у дочери Валентины Петровны в г. Куйбышеве, брак с А.А. Захаровой (1932), учёба сына Николая на фотографа в Курске и боевой путь от Локайской долины до Берлина."
+  },
+  {
+    id: "vm_spravka",
+    year: "1943",
+    cat: "vm_case",
+    type: "image",
+    title: "Архивная справка о ранении старшины В.М. Крыжанова",
+    cipher: "Филиал ЦАМО (ВМД, СПб) · ИБ № 229 ЭГ 3550",
+    file: "KryzhanovVM/Крыжанов ВМ справка.jpg",
+    desc: "Старшина 94-го гв. сп 30-й гв. сд В.М. Крыжанов (1903 г.р.) 21.03.1943 получил сквозное пулевое ранение левого предплечья; лечился в ПМП, 29 ОМСБ, ППГ 179 и ЭГ 3550 (г. Стерлитамак, 12.04–15.06.1943). Адрес родных: пос. Мелеуз, ул. Центральная, 60."
+  },
+  {
+    id: "vm_1941",
+    year: "1941",
+    cat: "vm_case",
+    type: "pdf",
+    pages: "5 стр.",
+    shortLabel: "Призыв Мелеуз 1941",
+    title: "Список призванных Мелеузовского РВК (29 августа 1941 г.)",
+    cipher: "Память народа · Отдел ВК по г. Мелеуз, д. 11006546",
+    file: "KryzhanovVM/КрыжановВМ-1941.pdf",
+    desc: "Рядовой В.М. Крыжанов (1903 г.р., б/п, ВУС № 1, пос. Мелеуз) призван 29.08.1941 и направлен в 6-ю запасную стрелковую бригаду (6 збс)."
+  },
+  {
+    id: "vm_1942",
+    year: "1942",
+    cat: "vm_case",
+    type: "pdf",
+    pages: "5 стр.",
+    shortLabel: "Призыв Ишимбай 1942",
+    title: "Список Ишимбайского горвоенкомата (24 марта 1942 г.)",
+    cipher: "Память народа · Отдел ВК по г. Ишимбай, д. 11007137",
+    file: "KryzhanovVM/КрыжановВМ-1942.pdf",
+    desc: "Запись № 159: В.М. Крыжанов (1903 г.р., ВУС № 1, звание МНС — младший начсостав, образование 9 классов) направлен 24.03.1942 в 27-й запасной полк."
+  },
+  {
+    id: "vm_1944",
+    year: "1944",
+    cat: "vm_case",
+    type: "pdf",
+    pages: "5 стр.",
+    shortLabel: "Направление 1944",
+    title: "Книга Стерлитамакского ВК (15 февраля 1944 г.)",
+    cipher: "Память народа · Отдел ВК по г. Стерлитамак, д. 11007221",
+    file: "KryzhanovVM/КрыжановВМ-1944.pdf",
+    desc: "Запись № 6: В.М. Крыжанов (1903 г.р.), прибывший «из госпиталя», 15.02.1944 призван и направлен в Уфимский ВПП ЮУВО."
+  },
+  {
+    id: "vm_ran",
+    year: "1943",
+    cat: "vm_case",
+    type: "pdf",
+    pages: "4 стр.",
+    shortLabel: "Картотека ВМД",
+    title: "Карточка учёта военно-медицинских документов (В.М. Крыжанов)",
+    cipher: "Филиал ЦАМО (ВМД) · Шкаф 166-06",
+    file: "KryzhanovVM/КрыжановВМ-справка о ранении.pdf",
+    desc: "Учётная карточка из картотеки общего учёта: старшина 30-й гв. дивизии В.М. Крыжанов, 1903 г.р."
+  },
+  {
+    id: "vm_tk",
+    year: "1938–1963",
+    cat: "vm_case",
+    type: "pdf",
+    pages: "14 стр.",
+    shortLabel: "Трудовая книжка",
+    title: "Трудовая книжка Владимира Михайловича Крыжанова",
+    cipher: "Заполнена 14.01.1939 · папка KryzhanovVM",
+    file: "KryzhanovVM/Трудовая книжка Крыжанова В.М..pdf",
+    desc: "Стаж с 1920 г. (включая службу в РККА 1925–1928), работа лаборантом в Мелеузе и Бухаре, уход в РККА 27.08.1940, послевоенная работа в Мелеузе и с 1947 г. в Челябинске (нач. сбыта молкомбината, управдом, и.о. директора вагона-ресторана до 1963 г.)."
+  },
+  {
+    id: "am_mvd",
+    year: "1974–1994",
+    cat: "am_case",
+    type: "pdf",
+    pages: "9 стр.",
+    shortLabel: "Дело А.М. Загоскина (МВД)",
+    title: "Архивные справки, автобиография и анкета Алексея Михайловича Загоскина",
+    cipher: "ИЦ ГУ МВД по Челяб. обл., ф. 1, 2, 3, д. 94846 · справки от 17–18.12.2026 · папка ZagoskinAM",
+    file: "ZagoskinAM/ЗагоскинАМ архивная справка.pdf",
+    desc: "Послужной список в ОВД (ГАИ г. Челябинска и Челябинской обл., 1974–1994 гг.), звания до майора милиции, награды («Отличник милиции», медали «За безупречную службу» I–III ст.), выслуга 26 лет 1 мес. 29 дней. Приложены автобиография и анкета от 17.01.1974 с данными о семье, работе на ЧТЗ, образовании и адресах."
+  }
+];
+
+const ROADMAP_ERAS = [
+  {
+    era: "Эпоха I · Владимирские корни и переезд в Бугуруслан (1811–1869)",
+    items: [
+      {
+        year: "ок. 1811–1812",
+        title: "Рождение Петра Агаповича Загоскина",
+        status: "confirmed",
+        place: "с. Ряполово, Ковровский уезд, Владимирская губ.",
+        text: "Возраст вычислен по 9-й и 10-й ревизиям (39 лет в 1850 г., 46 лет в 1858 г.). Происходил из крепостных крестьян помещика Засецкого; жена Анна Ивановна родилась ок. 1813–1814 гг.",
+        docs: ["rev1858", "m1836"]
+      },
+      {
+        year: "1836–1848",
+        title: "Социальный рост в Бугуруслане: от крестьянина до купца",
+        status: "confirmed",
+        place: "г. Бугуруслан, Оренбургская (с 1851 г. Самарская) губ.",
+        text: "За двенадцать лет Пётр Агапович прошёл путь от крепостного (1836) к торгующему крестьянину (1841) и бугурусланскому купцу (1848). В эти годы родились дети: Иван (1838–1841), Наталья (ок. 1838), Николай (01.12.1839), Павел (ок. 1846–1847) и Василий (01.03.1848).",
+        docs: ["m1836", "m1838", "m1839", "m1841", "m1848"]
+      },
+      {
+        year: "31 мая 1858",
+        title: "Ревизская сказка 10-й ревизии г. Бугуруслана",
+        status: "confirmed",
+        place: "г. Бугуруслан · ЦГАСО, ф. 150, оп. 1, д. 186, лл. 203 об. – 204",
+        text: "Семья записана под № 298 (9-я рев.) / № 265 (10-я рев.): Пётр Агапов Загоскин (46), жена Анна Иванова (44), сыновья Павел (11) и Василий (9). Доказано, что в мещане семья перешла ещё до 1850 года и была единственной семьёй Загоскиных в городе.",
+        docs: ["rev1858"]
+      },
+      {
+        year: "1857–1869",
+        title: "Брак Натальи, взросление Павла и смерть Василия",
+        status: "confirmed",
+        place: "г. Бугуруслан",
+        text: "В 1857 г. Наталья вышла замуж за Афиногена Соколова; в 1862 г. Павел Петрович (ок. 15–16 лет) стал крёстным её сына Капитона. В 1869 г. умер Василий (21 год) — последнее известное упоминание Петра Агаповича.",
+        docs: ["m1857", "m1862", "m1869_252"]
+      }
+    ]
+  },
+  {
+    era: "Эпоха II · Бугурусланская династия и гражданская служба (1865–1921)",
+    items: [
+      {
+        year: "1865–1885",
+        title: "Связка поколений: Павел Петрович → Пётр Павлович",
+        status: "hypothesis",
+        place: "г. Бугуруслан (требуется проверка ОГАОО, ф. 389)",
+        text: "Павел Петрович Загоскин (род. ок. 1846–1847) — единственный документально известный Павел Загоскин в Бугуруслане. Личные дела Михаила Петровича дополнительно укрепили эту гипотезу: в них прямо указано дореволюционное сословие семьи — мещане. Для окончательного доказательства нужна метрика брака Павла или рождения Петра Павловича.",
+        docs: ["rev1858", "m1862", "mp_190"]
+      },
+      {
+        year: "1870–1911",
+        title: "Большая семья Петра Павловича и Елены Ивановны (10 человек)",
+        status: "confirmed",
+        place: "г. Бугуруслан",
+        text: "Елена Ивановна родилась в 1870 г. (умерла в 1952 г.). По автобиографии Михаила Петровича от 29.08.1940, «семья состояла из 10 человек: отца, матери, бабушки, 2-х сестёр и 5-ти братьев». Установлены четверо из семи детей: Михаил (06.06.1906), Константин (31.12.1908 — уточнено по его личному делу вместо 1911 г.), Борис и Валентина (позже жила с мужем в г. Куйбышеве, где вместе с ней проживала мать Елена Ивановна).",
+        docs: ["mp_chtz", "kp_bio1951"]
+      },
+      {
+        year: "1906–1912",
+        title: "Служба в Бугурусланском уездном съезде и рождение Михаила",
+        status: "confirmed",
+        place: "г. Бугуруслан · Спасо-Вознесенский собор",
+        text: "23 мая (5/6 июня н.ст.) 1906 г. родился и крещён Михаил Петрович. Пётр Павлович, делопроизводитель-секретарь (канцелярский служитель) Бугурусланского уездного съезда, произведён в коллежские регистраторы с 05.10.1906 и в губернские секретари с 05.10.1909.",
+        docs: ["sen1909_1", "sen1911_1", "mp_chtz"]
+      },
+      {
+        year: "1921",
+        title: "Смерть Петра Павловича Загоскина от туберкулёза лёгких",
+        status: "confirmed",
+        place: "г. Бугуруслан",
+        text: "Подтверждено по четырём собственноручным автобиографиям и анкетам Михаила Петровича (1940, 1950/1955, 1963, 1964 гг.) и личному делу Константина Петровича: Пётр Павлович умер в 1921 году от скоротечной чахотки (туберкулёза лёгких). После революции работал счетоводом потребкооперации г. Бугуруслана. Мать Елена Ивановна осталась с несовершеннолетними детьми на пенсии за отца, позже жила у дочери Валентины Петровны в г. Куйбышеве.",
+        docs: ["mp_chtz", "mp_190", "mp_462", "mp_518", "kp_bio1951"]
+      }
+    ]
+  },
+  {
+    era: "Эпоха III · Учёба, Русский Север и заводской путь в Челябинске (1913–1975)",
+    items: [
+      {
+        year: "1913–1924",
+        title: "Школа и первая работа Михаила Петровича в Бугуруслане",
+        status: "confirmed",
+        place: "г. Бугуруслан",
+        text: "1913–1916 — приходское начальное училище; 1916–1918 — Бугурусланское городское реальное училище; 1918–1924 — школа II ступени (окончил 21.06.1924). После смерти отца в 1921 г. совмещал учёбу с работой помощником электромонтёра Бугурусланской городской электростанции и городского театра, вступил в профсоюз РАБИС.",
+        docs: ["mp_chtz", "mp_190"]
+      },
+      {
+        year: "1924–1928 / 1931",
+        title: "Первый Ленинградский электротехникум и квалификация инженера",
+        status: "confirmed",
+        place: "г. Ленинград, Васильевский остров, 10-я линия, д. 3",
+        text: "В сентябре 1924 г. командирован профсоюзом на учёбу в Ленинград; подрабатывал в артели «Красный студент» и на электромонтаже. Окончил отделение генерирования и распределения электроэнергии (свидетельство техника-электрика от 26.09.1929 № 2817). 28 июня 1931 г. (удостоверение от 26.07.1931 № 3884) присуждена квалификация инженера по проектированию и оборудованию трансформаторных подстанций.",
+        docs: ["mp_zachetka", "mp_462", "mp_518"]
+      },
+      {
+        year: "1928–1930",
+        title: "Великий Устюг, Котлас и брак с Параскевой Денисовой",
+        status: "confirmed",
+        place: "г. Великий Устюг (ул. Красная, д. 20) → г. Котлас",
+        text: "В сентябре–ноябре 1928 г. — помощник губернского электротехника в Великом Устюге; с ноября 1928 по июнь 1930 г. — заведующий Котласской городской электростанцией. В это время развернулась их переписка (от первых писем на «вы» в ноябре 1928 г. к тёплому «ты» весной 1929 г.). 26 октября 1929 г. в Великом Устюге женился на Параскеве Ивановне Денисовой (10.11.1905–1982; отец — крестьянин Иван Александрович Денисов, ум. 1910; мать — крестьянка Александра Яковлевна Денисова, ум. 1934; Параскева воспитывалась в семье родной тёти Анастасии Яковлевны Беляевой, 1869–1953, и её мужа Алексея Ивановича Беляева — позже Анастасия Яковлевна жила с Загоскиными в Челябинске и в учётных документах 1948–1950 гг. записывалась как «мать жены»).",
+        quote: "«А как мне не хотелось уезжать из Устюга, с каким бы удовольствием я остался в нём, лишь потому чтобы не расставаться с Вами...»",
+        quoteSource: "Из письма Михаила к Пане, 3 марта 1929 г. (Котлас)",
+        letterFile: "Letter/Письмо 5.pdf",
+        docs: ["mp_chtz", "mp_190"]
+      },
+      {
+        year: "1930–1952",
+        title: "Строитель ЧТЗ, Танкоград и Главный энергетик Кировского завода",
+        status: "confirmed",
+        place: "г. Челябинск · ЧТЗ (Кировский завод) · ул. Ленина, д. 8, кв. 100",
+        text: "24 июня 1930 г. прибыл на Челябтракторострой; 5 ноября 1930 г. в Челябинск переехала Параскева Ивановна. Прошёл путь от техника-электрика и прораба до начальника электротехнического бюро ОГЭ в годы войны (1939–1945), начальника Особого электромонтажного управления (1945–1947), Главного энергетика Кировского завода (июнь 1947 – январь 1950, сохранилась личная аттестация директора И. М. Зальцмана) и председателя завкома профсоюза ЧТЗ (1950–1952). Награды: значок «Отличник соцсоревнования Наркомтанкопрома СССР» (1943), именной радиоприёмник (24.04.1945), медаль «За доблестный труд в ВОВ» (1945). В Челябинске родились сыновья Виктор (15.07.1932) и Алексей (24.08.1940).",
+        quote: "«Вот уже 3 дня, как я в Челябинске... Живу сейчас в общежитии „Тракторостроя“, где нас грешных до 50 человек... Обещают квартиру предоставить в рубленом доме в районе строительства.»",
+        quoteSource: "Из письма Михаила к Пане, 4 июля 1930 г. (Челябинск)",
+        letterFile: "Letter/Письмо 30.pdf",
+        docs: ["mp_chtz", "mp_190"]
+      },
+      {
+        year: "1952–1965",
+        title: "Директор заводов в Челябинске и депутат горсовета",
+        status: "confirmed",
+        place: "г. Челябинск · ЧАМЗ · ул. Свободы, д. 66, кв. 47",
+        text: "9 января 1952 г. назначен директором Челябинского завода электромонтажных механизмов треста «Электромонтажконструкция». 28 августа 1959 г. после объединения предприятий возглавил Челябинский автомеханический завод (ЧАМЗ), где проработал до декабря 1965 г. (освобождён по состоянию здоровья). Избирался депутатом Челябинского городского Совета (с 1947/1948 по 1960-е гг.), членом Тракторозаводского РК КПСС.",
+        docs: ["mp_462", "mp_518"]
+      },
+      {
+        year: "1930–1951",
+        title: "Фронтовой и служебный путь подполковника Константина Петровича Загоскина",
+        status: "confirmed",
+        place: "Коканд / Таджикистан → Челябинск → Москва → 1–3 Белорусские фронты → Брест → Курск",
+        text: "Младший брат Михаила Петровича (род. 31.12.1908 в Бугуруслане). В 1931 г. участвовал в ликвидации басмачества в Локайской долине (Таджикистан, легко ранен в шею), в 1931–1935 гг. работал в Челябинске (ЧЭМК, Бакалстальстрой). С 14.04.1935 — кадровый офицер РККА: служил в ГУК НКО СССР (Москва), выезжал в командировку на Карельский фронт (1941–1942), а с июня 1943 по июнь 1946 г. возглавлял отдел кадров 35-го стрелкового корпуса на Брянском и 1-м, 2-м, 3-м Белорусских фронтах (Кёнигсберг, Берлин, служба в Германии; подполковник с 15.07.1944). После войны служил в Бресте и с июня 1947 г. — начальником 3-го отдела Курского облвоенкомата (депутат Сталинского райсовета г. Курска). Награждён орденами Отечественной войны I и II ст., двумя орденами Красной Звезды и 6 боевыми медалями. Жена — Анна Андреевна Захарова (род. 1911), сын — Николай (род. 1929, учился в Курске на фотографа).",
+        docs: ["kp_posl", "kp_char", "kp_nagr", "kp_bio1946", "kp_bio1951"]
+      },
+      {
+        year: "1903–1976",
+        title: "Фронтовой и трудовой путь Владимира Михайловича Крыжанова (отец Т. В. Загоскиной)",
+        status: "confirmed",
+        place: "пос. Мелеуз (ул. Центральная, 60) / Бухара → Западный фронт / Стерлитамак → Челябинск",
+        text: "Родился в 1903 г., образование 9 классов, лаборант, срочная служба в РККА (1925–1928). В 1938–1940 гг. работал в Мелеузе и Бухаре («Заготзерно»); 27.08.1940 освобождён от работы в связи с уходом в РККА (вероятно, учебные сборы МНС запаса). В ВОВ: призван Мелеузовским РВК 29.08.1941 (6 збс) и Ишимбайским ГВК 24.03.1942 (27 зп). Старшина 94-го гв. сп 30-й гв. сд; 21.03.1943 получил сквозное пулевое ранение левого предплечья (ЭГ 3550, Стерлитамак; 15.02.1944 направлен из госпиталя в Уфимский ВПП). С марта 1947 г. в Челябинске: зав. складами, начальник сбыта молкомбината (1952–1953), управдом, зав. магазинами, и.о. директора вагона-ресторана (1963), после 60 лет вышел на пенсию. Умер 13.11.1976 в Челябинске.",
+        docs: ["vm_spravka", "vm_1941", "vm_1942", "vm_1944", "vm_ran", "vm_tk"]
+      },
+      {
+        year: "1940–1994",
+        title: "Инженерный и служебный путь Алексея Михайловича Загоскина (ЧТЗ → ГАИ)",
+        status: "confirmed",
+        place: "г. Челябинск (ул. Манакова, 4-5)",
+        text: "Родился 24.08.1940 в Челябинске. Окончил 7 классов школы (1955), Челябинский машиностроительный техникум (1960) и Челябинский политехнический институт по специальности «инженер-механик» (1971). Трудился лаборантом ЧИМЭСХ (1960–1961), технологом, инженером-конструктором и инженером-технологом ЧТЗ (1961–1974), служил в Советской Армии (1961–1964, младший техник-лейтенант запаса). В 1974–1994 гг. — служба в ГАИ г. Челябинска и Челябинской области: от госавтоинспектора до начальника организационно-аналитического отделения УГАИ и зам. командира по техчасти отдельного батальона ДПС. Майор милиции (1982), выслуга на 31.12.1994 — 26 лет 1 мес. 29 дней. Награды: знак «Отличник милиции» (1977), медали «За безупречную службу» III (1981), II (1987) и I (1991) степени.",
+        docs: ["am_mvd"]
+      },
+      {
+        year: "1940–1975",
+        title: "Боковые ветки детей Петра Павловича (7 братьев и сестёр)",
+        status: "task",
+        place: "Бугуруслан / Куйбышев / Курск / уточнение географии",
+        text: "По автобиографии 1940 г. у Петра Павловича было 5 сыновей и 2 дочери. Установлены Михаил (1906, Челябинск), Константин (31.12.1908, Курск, сын Николай 1929), Борис (сын Дим) и Валентина (г. Куйбышев, дочери Галина и Таисия). Имена и судьбы ещё троих детей (2 братьев и 1 сестры) — открытая задача для поиска.",
+        docs: ["mp_chtz", "kp_bio1951"]
+      }
+    ]
+  },
+  {
+    era: "Эпоха IV · Современные поколения (1961–2026)",
+    items: [
+      {
+        year: "1961–1968",
+        title: "Семья Алексея Михайловича и Татьяны Владимировны (Крыжановой)",
+        status: "confirmed",
+        place: "г. Челябинск",
+        text: "В браке Алексея Загоскина (1940–2023) и Татьяны Крыжановой (род. 14.12.1939, г. Мелеуз) родились трое сыновей: Александр (1961) и близнецы Виктор и Сергей (1968).",
+        docs: []
+      },
+      {
+        year: "1980–2000",
+        title: "Седьмое поколение Загоскиных (дети Александра, Виктора и Сергея)",
+        status: "confirmed",
+        place: "г. Челябинск",
+        text: "Родились Екатерина (1980) и Ольга (1984) у Александра; Анастасия (1991) и Артём (2000) у Виктора; близнецы Евгений и Ярослав (1995) у Сергея.",
+        docs: []
+      },
+      {
+        year: "2013–2025",
+        title: "Восьмое поколение (правнуки Алексея Михайловича)",
+        status: "confirmed",
+        place: "г. Челябинск",
+        text: "Иван (2013) и Арина (2015) Батура; Дарья Башкатова (2015); Мирон и Вероника Ерахтины (2020); Анна (2022) и Варвара (2025) Загоскины.",
+        docs: []
+      },
+      {
+        year: "15 июля 2026",
+        title: "Свадьба Артёма Загоскина и Маргариты Санниковой",
+        status: "confirmed",
+        place: "г. Санкт-Петербург",
+        text: "Спустя ровно сто лет после учёбы прадеда Михаила Петровича на Васильевском острове (1924–1928) история семьи снова связана с Петербургом: 15 июля 2026 г. здесь состоялась свадьба Артёма Викторовича Загоскина и Маргариты Санниковой.",
+        docs: []
+      }
+    ]
+  }
+];
+
+const GENERATIONS = [
+  {
+    num: "Поколение I",
+    years: "ок. 1811–1869",
+    people: [
+      {
+        name: "Пётр Агапович Загоскин",
+        dates: "ок. 1811–1812 — после 1869",
+        role: "Родоначальник бугурусланской ветки · из с. Ряполово",
+        direct: true,
+        status: "confirmed",
+        details: "Крепостной крестьянин г-на Засецкого из с. Ряполово Ковровского уезда Владимирской губ. В Бугуруслане упоминается с 1836 г.; торгующий крестьянин (1841), купец (1848), мещанин (к 1850–1869). В ревизской сказке 31.05.1858 г. указан возраст 46 лет. Супруга — Анна Ивановна (род. ок. 1813–1814)."
+      }
+    ]
+  },
+  {
+    num: "Поколение II",
+    years: "1838–1883+",
+    people: [
+      {
+        name: "Павел Петрович Загоскин",
+        dates: "ок. 1846–1847 — ?",
+        role: "Бугурусланский мещанин · вероятный отец Петра Павловича",
+        direct: true,
+        status: "hypothesis",
+        details: "Сын Петра Агаповича и Анны Ивановны. По ревизской сказке 1858 г.: 4 года в 1850 г., 11 лет в 1858 г. В 1862 г. — крёстный племянника Капитона Соколова. Сословное совпадение («мещане» в анкетах Михаила Петровича) усиливает гипотезу, что именно Павел — отец Петра Павловича (нужна метрика из ОГАОО ф. 389)."
+      },
+      {
+        name: "Иван Петрович Загоскин",
+        dates: "1838 — 15.12.1841",
+        role: "Старший сын Петра Агаповича",
+        direct: false,
+        status: "confirmed",
+        details: "Родился в 1838 г. в Бугуруслане, умер в детстве 15 декабря 1841 г."
+      },
+      {
+        name: "Наталья Петровна Загоскина (Соколова)",
+        dates: "ок. 1838 — после 1883",
+        role: "Дочь Петра Агаповича",
+        direct: false,
+        status: "confirmed",
+        details: "В 1857 г. вышла замуж за Афиногена Иосифова Соколова. Сын Капитон (род. 01.03.1862). Упоминается в метриках Бугуруслана до 1883 г."
+      },
+      {
+        name: "Николай Петрович Загоскин",
+        dates: "01.12.1839 — до 1850",
+        role: "Сын Петра Агаповича",
+        direct: false,
+        status: "confirmed",
+        details: "Запись о рождении 1 декабря 1839 г. найдена в ГИА ЧР (ф. 225). В ревизии 1850/1858 гг. уже не значится."
+      },
+      {
+        name: "Василий Петрович Загоскин",
+        dates: "01.03.1848 — 1869",
+        role: "Младший сын Петра Агаповича",
+        direct: false,
+        status: "confirmed",
+        details: "Родился 1 марта 1848 г. в Бугуруслане (2 года в 1850 г., 9 лет в 1858 г.). Умер в 1869 г. в возрасте 21 года."
+      }
+    ]
+  },
+  {
+    num: "Поколение III",
+    years: "ок. 1870–1952",
+    people: [
+      {
+        name: "Пётр Павлович Загоскин",
+        dates: "? — 1921",
+        role: "Губернский секретарь · Бугурусланский уездный съезд · мещанин",
+        direct: true,
+        status: "confirmed",
+        details: "Делопроизводитель-секретарь (канцелярский служитель) Бугурусланского уездного съезда, после 1917 г. — счетовод потребкооперации г. Бугуруслана. Из сословия мещан (подтверждено анкетами сына 1940–1955 гг.). Коллежский регистратор с 05.10.1906, губернский секретарь с 05.10.1909 (Сенатские ведомости 1909, 1911). Умер в 1921 г. от туберкулёза лёгких (подтверждено личными делами Михаила и Константина Петровичей). Супруга — Елена Ивановна (1870–1952); в семье было 10 человек (отец, мать, бабушка, 2 сестры и 5 братьев)."
+      }
+    ]
+  },
+  {
+    num: "Поколение IV",
+    years: "1906–1975",
+    people: [
+      {
+        name: "Михаил Петрович Загоскин",
+        dates: "23.05 (06.06) 1906 — 1975",
+        role: "Главный энергетик ЧТЗ (1947–1950) · Директор ЧАМЗ (1959–1965)",
+        direct: true,
+        status: "confirmed",
+        details: "Крещён в Спасо-Вознесенском соборе г. Бугуруслана. Окончил 1-й Ленинградский электротехникум (1924–1928; инженер с 28.06.1931). Работал в Великом Устюге и заведующим Котласской электростанцией (1928–1930). 26.10.1929 в Великом Устюге женился на Параскеве Ивановне Денисовой (1905–1982; отец Иван Александрович Денисов ум. 1910, мать Александра Яковлевна Денисова ум. 1934; воспитывалась в семье родной тёти Анастасии Яковлевны Беляевой, 1869–1953, и Алексея Ивановича Беляева — тётя жила с ними в Челябинске и в делах 1948–1950 гг. числилась как «мать жены»). С 24.06.1930 на ЧТЗ (Кировский завод): начальник электробюро ОГЭ в годы ВОВ, Главный энергетик ЧТЗ (1947–1950, аттестация И. М. Зальцмана), председатель завкома (1950–1952). В 1952–1959 гг. директор Челябинского завода электромонтажных механизмов, в 1959–1965 гг. директор ЧАМЗ. Награждён значком «Отличник соцсоревнования Наркомтанкопрома СССР» (1943), именным радиоприёмником (1945) и медалью «За доблестный труд в ВОВ» (1945). Депутат Челябинского горсовета. Адреса в Челябинске: ул. Ленина, д. 8, кв. 100 (1940–1955) → ул. Свободы, д. 66, кв. 47 (1963–1964)."
+      },
+      {
+        name: "Константин Петрович Загоскин",
+        dates: "31.12.1908 — ?",
+        role: "Подполковник · Нач. отдела кадров 35-го ск · Курский облвоенкомат",
+        direct: false,
+        status: "confirmed",
+        details: "Младший брат Михаила Петровича (дата рождения уточнена по личному делу ЦАМО — 31.12.1908, г. Бугуруслан). Участник борьбы с басмачеством в Локайской долине (май 1931, ранен в шею). В 1931–1935 гг. работал в Челябинске (ЧЭМК, Бакалстальстрой). С 1935 г. кадровый офицер РККА: ГУК НКО СССР (Москва), Карельский фронт (1941–1942), начальник отдела кадров 35-го стрелкового корпуса (1943–1946, 1–3 Белорусские фронты, Кёнигсберг, Берлин; подполковник с 15.07.1944), 128-й ск (Брест), с 1947 г. — нач. 3-го отдела Курского облвоенкомата. Награды: ордена Отечественной войны I ст. (24.04.1945) и II ст. (16.08.1944), два ордена Красной Звезды (первый 03.03.1944), медали «За боевые заслуги», «За оборону Советского Заполярья», «За взятие Кёнигсберга», «За взятие Берлина», «За победу над Германией», «30 лет Советской Армии». Жена — Анна Андреевна (урожд. Захарова, род. 1911, Чистопольский р-н Татарской АССР), сын — Николай Константинович (род. 1929)."
+      },
+      {
+        name: "Борис Петрович Загоскин",
+        dates: "даты уточняются",
+        role: "Сын Петра Павловича",
+        direct: false,
+        status: "confirmed",
+        details: "Брат Михаила Петровича. Сын — Дим Борисович Загоскин."
+      },
+      {
+        name: "Валентина Петровна Загоскина",
+        dates: "даты уточняются",
+        role: "Дочь Петра Павловича · г. Куйбышев",
+        direct: false,
+        status: "confirmed",
+        details: "Сестра Михаила и Константина Петровичей. Проживала с мужем в г. Куйбышеве; вместе с ней жила мать Елена Ивановна (подтверждено автобиографиями Константина Петровича 1946 и 1951 гг.). Дочери — Галина и Таисия."
+      },
+      {
+        name: "Владимир Михайлович Крыжанов",
+        dates: "1903 — 13.11.1976",
+        role: "Отец Татьяны Владимировны · старшина 30-й гв. сд · Мелеуз → Челябинск",
+        direct: false,
+        status: "confirmed",
+        details: "Уроженец с. Быков Отрог Саратовской обл. (в 1974 г. жил в Челябинске, ул. Образцова, 3-1). Лаборант, образование 9 классов (среднее), беспартийный. Трудовой стаж с 1920 г., срочная служба в РККА 1925–1928 гг. В 1938–1940 гг. работал в Мелеузе и Бухарской обл. конторе «Заготзерно»; 27.08.1940 ушёл на сборы/службу в РККА. В ВОВ призван 29.08.1941 (Мелеуз, 6 збс) и 24.03.1942 (Ишимбай, МНС, 27 зп). Старшина 94-го гв. сп 30-й гв. сд; 21.03.1943 ранен пулей в левое предплечье (лечился в ЭГ 3550 в Стерлитамаке; 15.02.1944 направлен из госпиталя в Уфимский ВПП). С марта 1947 г. в Челябинске: зав. складом, нач. сбыта Челябинского молкомбината (1952–1953), управдом, зав. магазинами, и.о. директора вагона-ресторана (1963). Супруга — Мария Емельяновна (1907–2000)."
+      }
+    ]
+  },
+  {
+    num: "Поколение V",
+    years: "1932–2023",
+    people: [
+      {
+        name: "Алексей Михайлович Загоскин",
+        dates: "24.08.1940 — 06.05.2023",
+        role: "Инженер-механик ЧТЗ · майор милиции (ГАИ) · Челябинск",
+        direct: true,
+        status: "confirmed",
+        details: "Младший сын Михаила Петровича и Параскевы Ивановны. Окончил Челябинский машиностроительный техникум (1960) и ЧПИ (1971, инженер-механик). Служил в СА (1961–1964), работал лаборантом ЧИМЭСХ и инженером-конструктором/технологом ЧТЗ (1961–1974). В 1974–1994 гг. служил в ГАИ г. Челябинска и Челябинской обл. (госавтоинспектор, нач. орг.-аналит. отделения УГАИ, зам. ком. батальона ДПС); майор милиции (1982), выслуга 26 лет 1 мес. 29 дней. Награды: знак «Отличник милиции» (1977), медали «За безупречную службу» III–I ст. В 1974 г. жил на ул. Манакова, 4-5. Супруга — Татьяна Владимировна Крыжанова (род. 1939, инженер-конструктор завода «Полёт»); сыновья Александр (1961), Виктор (1968) и Сергей (1968)."
+      },
+      {
+        name: "Виктор Михайлович Загоскин",
+        dates: "15.07.1932 — 2014",
+        role: "Старший сын Михаила Петровича · Челябинск",
+        direct: false,
+        status: "confirmed",
+        details: "Дочь — Ирина Викторовна Чеча (Загоскина, 1956–2004), внучки Юлия (1976) и Анна (1981)."
+      },
+      {
+        name: "Николай Константинович Загоскин",
+        dates: "род. 1929",
+        role: "Сын Константина Петровича и Анны Андреевны · Курск",
+        direct: false,
+        status: "confirmed",
+        details: "Двоюродный брат Алексея и Виктора Михайловичей. Родился в 1929 г. Ради продолжения его учёбы отец добился перевода из Белорусского военного округа в г. Курск, где Николай к 1951 г. осваивал специальность фотографа."
+      },
+      {
+        name: "Дим Борисович Загоскин",
+        dates: "даты уточняются",
+        role: "Сын Бориса Петровича",
+        direct: false,
+        status: "confirmed",
+        details: "Двоюродный брат Алексея и Виктора Михайловичей."
+      },
+      {
+        name: "Галина и Таисия",
+        dates: "даты уточняются",
+        role: "Дочери Валентины Петровны",
+        direct: false,
+        status: "confirmed",
+        details: "Двоюродные сёстры Алексея и Виктора Михайловичей."
+      }
+    ]
+  },
+  {
+    num: "Поколение VI",
+    years: "1961–1968",
+    people: [
+      {
+        name: "Виктор Алексеевич Загоскин",
+        dates: "род. 1968",
+        role: "Челябинск · автор исследования",
+        direct: true,
+        status: "confirmed",
+        details: "Сын Алексея Михайловича и Татьяны Владимировны (близнец Сергея). Дети: Анастасия (1991) и Артём (2000)."
+      },
+      {
+        name: "Александр Алексеевич Загоскин",
+        dates: "род. 1961",
+        role: "Челябинск · супруга Галина (Балезина)",
+        direct: false,
+        status: "confirmed",
+        details: "Старший сын Алексея Михайловича. Дочери: Екатерина (1980, в браке Батура) и Ольга (1984)."
+      },
+      {
+        name: "Сергей Алексеевич Загоскин",
+        dates: "род. 1968",
+        role: "Челябинск · супруга Ирина (Рудакова)",
+        direct: false,
+        status: "confirmed",
+        details: "Брат-близнец Виктора. Сыновья-близнецы: Евгений (1995) и Ярослав (1995)."
+      }
+    ]
+  },
+  {
+    num: "Поколение VII",
+    years: "1980–2000",
+    people: [
+      {
+        name: "Анастасия Викторовна Загоскина",
+        dates: "род. 1991",
+        role: "Дочь Виктора Алексеевича · Челябинск",
+        direct: true,
+        status: "confirmed",
+        details: "Дочь Виктора Алексеевича Загоскина и Светланы Владимировны Ужастиной. Дочь — Дарья Башкатова (род. 2015)."
+      },
+      {
+        name: "Артём Викторович Загоскин",
+        dates: "род. 2000",
+        role: "Сын Виктора Алексеевича · Санкт-Петербург",
+        direct: true,
+        status: "confirmed",
+        details: "Сын Виктора Алексеевича Загоскина и Ирины Владимировны Порохиной. Женат на Маргарите Санниковой (свадьба 15.07.2026 в Санкт-Петербурге)."
+      },
+      {
+        name: "Екатерина Александровна Загоскина (Батура)",
+        dates: "род. 1980",
+        role: "Дочь Александра Алексеевича · Челябинск",
+        direct: false,
+        status: "confirmed",
+        details: "Дочь Александра Алексеевича и Галины Анатольевны Загоскиных. Супруг — Андрей Батура; дети: Иван (2013) и Арина (2015)."
+      },
+      {
+        name: "Ольга Александровна Загоскина",
+        dates: "род. 1984",
+        role: "Дочь Александра Алексеевича · Челябинск",
+        direct: false,
+        status: "confirmed",
+        details: "Дочь Александра Алексеевича и Галины Анатольевны Загоскиных. Супруг — Константин Ерахтин; близнецы Мирон и Вероника (2020)."
+      },
+      {
+        name: "Евгений Сергеевич Загоскин",
+        dates: "род. 1995",
+        role: "Сын Сергея Алексеевича · близнец Ярослава",
+        direct: false,
+        status: "confirmed",
+        details: "Сын Сергея Алексеевича и Ирины Викторовны Загоскиных (Рудаковой)."
+      },
+      {
+        name: "Ярослав Сергеевич Загоскин",
+        dates: "род. 1995",
+        role: "Сын Сергея Алексеевича · супруга Екатерина (Лаптева)",
+        direct: false,
+        status: "confirmed",
+        details: "Сын Сергея Алексеевича и Ирины Викторовны Загоскиных (близнец Евгения). Дочери: Анна (2022) и Варвара (2025)."
+      }
+    ]
+  },
+  {
+    num: "Поколение VIII",
+    years: "2013–2025",
+    people: [
+      {
+        name: "Дарья Башкатова",
+        dates: "род. 2015",
+        role: "Внучка Виктора Алексеевича",
+        direct: true,
+        status: "confirmed",
+        details: "Дочь Анастасии Загоскиной и Михаила Башкатова. Для Даши создана и обновляется семейная схема восходящего древа."
+      },
+      {
+        name: "Анна и Варвара Загоскины",
+        dates: "род. 2022 и 2025",
+        role: "Дочери Ярослава Сергеевича и Екатерины (Лаптевой)",
+        direct: false,
+        status: "confirmed",
+        details: "Младшее поколение ветки Сергея Алексеевича Загоскина."
+      },
+      {
+        name: "Иван и Арина Батура · Мирон и Вероника Ерахтины",
+        dates: "род. 2013, 2015, 2020",
+        role: "Внуки Александра Алексеевича Загоскина",
+        direct: false,
+        status: "confirmed",
+        details: "Дети Екатерины (Иван 2013, Арина 2015) и Ольги (близнецы Мирон и Вероника 2020)."
+      }
+    ]
+  }
+];
+
+const CITIES = {
+  ryapolovo: {
+    name: "с. Ряполово (Владимирская губерния)",
+    period: "до 1836 г.",
+    subtitle: "Ковровский уезд · вотчина помещика Засецкого",
+    text: "Отсюда происходит Пётр Агапович Загоскин (род. ок. 1811–1812). В ранних бугурусланских метриках он прямо записан как крестьянин г-на Засецкого села Ряполова Ковровского уезда Владимирской губернии. Это главная точка для углубления древа в XVIII век через ревизские сказки 1816 и 1834 гг. (поиск отца — Агапа Загоскина)."
+  },
+  buguruslan: {
+    name: "г. Бугуруслан (Самарская / Оренбургская губ.)",
+    period: "1836–1924 гг.",
+    subtitle: "Спасо-Вознесенский собор · Бугурусланский уездный съезд",
+    text: "Почти столетие семейной истории: здесь Пётр Агапович стал купцом (1848) и мещанином (к 1850), здесь составлена ревизская сказка 1858 г. с сыновьями Павлом и Василием. Здесь служил делопроизводителем-секретарём уездного съезда Пётр Павлович Загоскин (умер в 1921 г. от туберкулёза лёгких). Здесь в семье из 10 человек вырос Михаил Петрович, учился в реальном училище и школе II ступени и в 1921–1924 гг. работал помощником электромонтёра городской электростанции и театра."
+  },
+  spb: {
+    name: "г. Ленинград / Санкт-Петербург",
+    period: "1924–1928 гг. и 2020-е–2026 г.",
+    subtitle: "Симметричная дуга длиной ровно в сто лет",
+    text: "В сентябре 1924 г. Михаил Петрович был командирован профсоюзом в Первый Ленинградский электротехникум (Васильевский остров, 10-я линия, д. 3), который окончил в 1928 г. (инженер с 28.06.1931). В июне 1930 г. он снова заезжал в Ленинград, где получил направление на Челябтракторострой. Ровно через сто лет с городом на Неве связана судьба его правнука: здесь живёт и работает Артём Викторович Загоскин, а 15 июля 2026 г. в Санкт-Петербурге состоялась свадьба Артёма и Маргариты Санниковой.",
+    quote: "«Завтра из Ленинграда уезжаю в Челябинск на постройку... По дороге в Челябинск заеду [к маме] дня на два... Страшно соскучился.»",
+    quoteSource: "Письмо 28, июнь 1930 г. (Ленинград)",
+    letterFile: "Letter/Письмо 28.pdf"
+  },
+  veliky_ustyug: {
+    name: "г. Великий Устюг",
+    period: "1905–1929 гг.",
+    subtitle: "Родина Параскевы Ивановны Денисовой · ул. Красная, д. 20",
+    text: "10 ноября 1905 г. здесь родилась Параскева Ивановна Денисова (1905–1982). В сентябре–ноябре 1928 г. Михаил Петрович работал здесь помощником губернского электротехника Северодвинского губкоммунотдела. 26 октября 1929 г. в Великом Устюге состоялся их брак.",
+    quote: "«Милый Миша, что-то ты не приехал? Ходила тебя сегодня встречать... Мне страшно думать о разлуке... Приезжай.»",
+    quoteSource: "Письмо 15-1, 15 апреля 1929 г. (Великий Устюг)",
+    letterFile: "Letter/Письмо 15-1.pdf"
+  },
+  kotlas: {
+    name: "г. Котлас (Северный край / Архангельская обл.)",
+    period: "ноябрь 1928 – июнь 1930 г.",
+    subtitle: "Первая руководящая должность Михаила Петровича",
+    text: "С ноября 1928 по июнь 1930 г. молодой техник-электрик Михаил Петрович Загоскин работал заведующим Котласской городской электростанцией. Отсюда он писал Пане в Великий Устюг, а летом 1930 г. отправился на строительство Челябинского тракторного завода.",
+    quote: "«Вообщем всё бы ничего, если бы я был не в Котласе, в этой противной деревне... Город снабжаем энергией бесперебойно.»",
+    quoteSource: "Из писем 1 и 18 (1928–1929, Котлас)",
+    letterFile: "Letter/Письмо 1.pdf"
+  },
+  chelyabinsk: {
+    name: "г. Челябинск",
+    period: "с 24 июня 1930 г. по настоящее время",
+    subtitle: "ЧТЗ / Танкоград → ЧАМЗ · основной центр современной семьи",
+    text: "24 июня 1930 г. Михаил Петрович прибыл на строительство ЧТЗ; 5 ноября 1930 г. к нему переехала Параскева Ивановна. Здесь он прошёл путь до Главного энергетика Кировского завода (1947–1950, с личной аттестацией И. М. Зальцмана), председателя завкома ЧТЗ (1950–1952), директора завода электромонтажных механизмов (1952–1959) и директора Челябинского автомеханического завода (1959–1965), избирался депутатом горсовета. Известные адреса семьи: ул./пр. Ленина, д. 8, кв. 100 (1940–1955) и ул. Свободы, д. 66, кв. 47 (1963–1964). Здесь родились Виктор (1932) и Алексей (1940), выросли Александр, Виктор и Сергей Алексеевичи, их дети и внуки, включая Дашу Башкатову.",
+    quote: "«Пишу тебе письмо, когда все спят глубоким сном... Нужны медные шины, которых нет вообще в Челябинске... телеграмма в Москву директору Брускину...»",
+    quoteSource: "Письмо 21, сер. 1930-х гг. (Челябинск)",
+    letterFile: "Letter/Письмо 21.pdf"
+  }
+};
+
+const RESEARCH_TASKS = [
+  {
+    id: "t1",
+    priority: "Приоритет № 1",
+    title: "Подтвердить связку «Павел Петрович → Пётр Павлович»",
+    text: "Найти в ОГАОО (ф. 389, метрические книги церквей г. Бугуруслана за 1865–1885 гг.) запись о браке Павла Петровича Загоскина (~1865–1875) и/или запись о рождении Петра Павловича (~1868–1885).",
+    done: false
+  },
+  {
+    id: "t2",
+    priority: "Приоритет № 1",
+    title: "Запросить формулярный список Петра Павловича Загоскина",
+    text: "Ответ ЦГАСО (02.12.2026): сам фонд Бугурусланского уездного съезда в ЦГАСО не поступал. Следующий шаг — запрос в ЦГАСО по ф. 4 (Самарское губернское присутствие, 1891–1917 гг. — вышестоящий орган над уездными съездами) и ф. 1 (Самарское губернское правление, дела о производстве в чины 1906–1911 гг.), а также в РГИА (ф. 1349 «Формулярные списки чинов гражданского ведомства») и ОГАОО.",
+    done: false
+  },
+  {
+    id: "t8",
+    priority: "Выполнено",
+    title: "Уточнить дату и причину смерти Петра Павловича Загоскина (1921 г.)",
+    text: "Подтверждено 28.11.2026 по 4 личным делам Михаила Петровича (ОГАЧО) и личному делу Константина Петровича (ЦАМО): умер в 1921 г. от туберкулёза лёгких; данные обновлены в хронологии, GEDCOM и Mermaid.",
+    done: true
+  },
+  {
+    id: "t9",
+    priority: "Приоритет № 2",
+    title: "Установить имена остальных 3 детей Петра Павловича (из 7 в семье)",
+    text: "По автобиографии 29.08.1940 в семье было 2 сестры и 5 братьев. Установлены Михаил (1906), Константин (31.12.1908), Борис и Валентина (подтверждено по делу К.П., что именно у Валентины в г. Куйбышеве жила мать Елена Ивановна). Остаётся найти имена ещё 2 братьев и 1 сестры по метрикам Бугуруслана.",
+    done: false
+  },
+  {
+    id: "t3",
+    priority: "Приоритет № 2",
+    title: "Найти посемейный список мещан г. Бугуруслана в ОГАОО",
+    text: "По данным ВГД, в ЦГАСО фондов Бугурусланской мещанской управы за 1880–1905 гг. нет; нужно уточнить их сохранность в ОГАОО (Оренбург) и муниципальном архиве Бугуруслана.",
+    done: false
+  },
+  {
+    id: "t4",
+    priority: "Приоритет № 2",
+    title: "Углубиться в с. Ряполово (Владимирская губ.) — поиск Агапа Загоскина",
+    text: "Проверить ревизские сказки 7-й (1816) и 8-й (1834) ревизий по с. Ряполово Ковровского уезда (крестьяне г-на Засецкого) в ГАВО (Владимир), чтобы найти отца Петра Агаповича и проследить ветку в XVIII век.",
+    done: false
+  },
+  {
+    id: "t5",
+    priority: "Приоритет № 3",
+    title: "Уточнить девичью фамилию Елены Ивановны (1870–1952)",
+    text: "Проверить версию о фамилии Логвинова (по крёстным Михаила в 1906 г.: коллежский секретарь Георгий Иванов Логвинов и жена канцелярского служителя Татьяна Иванова Флерова).",
+    done: false
+  },
+  {
+    id: "t6",
+    priority: "Выполнено",
+    title: "Найти семью Загоскиных в ревизской сказке 1858 г. г. Бугуруслана",
+    text: "Найдено 26.11.2026: ЦГАСО, ф. 150, оп. 1, д. 186, лл. 203 об. – 204 (семья № 298/265). Подтверждены состав семьи, годы рождения Петра Агаповича, Анны Ивановны, Павла и Василия.",
+    done: true
+  },
+  {
+    id: "t7",
+    priority: "Выполнено",
+    title: "Обновить GEDCOM (vaz_27_11_2026.ged) и схему Mermaid",
+    text: "Выполнено 27.11.2026: добавлена вся найденная ветка Загоскиных (85 персон, 33 семьи), исправлены роли HUSB/WIFE, проверен брак Артёма и Маргариты.",
+    done: true
+  },
+  {
+    id: "t10",
+    priority: "Выполнено",
+    title: "Изучить 5 архивных личных дел Михаила Петровича Загоскина (ОГАЧО)",
+    text: "Выполнено 28.11.2026: проанализированы 93 страницы из 5 PDF-файлов (Зачётная книжка 1924–1928, Личное дело ЧТЗ, дела № 190, 462, 518), все ключевые факты внесены в хронологию, GEDCOM и Mermaid.",
+    done: true
+  },
+  {
+    id: "t11",
+    priority: "Приоритет № 2",
+    title: "Расшифровать остальные письма из папки Letter (1928–1954)",
+    text: "10 ключевых писем уже оформлены в «Избранной хронике» на вкладке «Письма 1928–1954». Остаётся поэтапно расшифровать и датировать остальные 40 файлов писем для полного сквозного поиска.",
+    done: false
+  },
+  {
+    id: "t12",
+    priority: "Выполнено",
+    title: "Изучить личное офицерское дело подполковника К.П. Загоскина (ЦАМО)",
+    text: "Выполнено 28.11.2026: изучены материалы папки ZagoskinKP (31 скан, объединены в 17 PDF), уточнена дата рождения (31.12.1908), боевой путь, 4 ордена и 6 медалей, жена Анна Андреевна Захарова (1911), сын Николай (1929) и проживание Валентины Петровны с матерью в г. Куйбышеве.",
+    done: true
+  }
+];
+
+const LETTER_CHAPTERS = [
+  {
+    id: "ch1",
+    title: "Глава 1 · На «вы» → на «ты»: Котлас ↔ Великий Устюг (1928–1929)",
+    desc: "История знакомства и романа в письмах между молодым заведующим электростанцией в Котласе и Параскевой Денисовой из Великого Устюга."
+  },
+  {
+    id: "ch2",
+    title: "Глава 2 · Дорога на Челябтракторострой (лето – осень 1930)",
+    desc: "Направление в Ленинграде, первые три дня в общежитии Тракторостроя и сборы к переезду семьи в Челябинск (5 ноября 1930 г.)."
+  },
+  {
+    id: "ch3",
+    title: "Глава 3 · Первые годы в Челябинске и будни ЧТЗ (1932–1935)",
+    desc: "Ночные письма со стройки ЧТЗ, поездки на велосипеде в бор, посылки и первые годы маленького Вити."
+  },
+  {
+    id: "ch4",
+    title: "Глава 4 · Семейные вести 1950-х",
+    desc: "Тёплые письма от родных и подруг из Великого Устюга спустя четверть века."
+  }
+];
+
+const FEATURED_LETTERS = [
+  {
+    id: "l1",
+    ch: "ch1",
+    sender: "mikhail",
+    senderName: "Михаил Петрович → Пане",
+    date: "8 ноября 1928 г.",
+    route: "Котлас → Великий Устюг (ул. Красная, д. 20)",
+    file: "Letter/Письмо 1.pdf",
+    excerpt: "«Добрый день, Паня! Чем объяснить ваше молчание? Уже 3 недели как я послал вам письмо, но ответа на него до сих пор не получил... Вообщем всё бы ничего, если бы я был не в Котласе, в этой противной деревне.»",
+    context: "Начало переписки — Михаил ещё обращается к Пане строго на «вы», рассказывает о налаживании работы городской электростанции и передаёт привет дому № 20 по Красной улице (в том числе родной тёте Анастасии Яковлевне Беляевой)."
+  },
+  {
+    id: "l5",
+    ch: "ch1",
+    sender: "mikhail",
+    senderName: "Михаил Петрович → Пане",
+    date: "3 марта 1929 г.",
+    route: "Котлас → Великий Устюг",
+    file: "Letter/Письмо 5.pdf",
+    excerpt: "«Здравствуй, дорогая Паня! Может быть я очень смел... пренебрегать той официальностью, которая до сих пор между нами существовала... А как мне не хотелось уезжать из Устюга, с каким бы удовольствием я остался в нём, лишь потому чтобы не расставаться с Вами...»",
+    context: "Переломный момент в переписке: Михаил впервые решается отойти от официального тона и признаётся, как сильно она изменила его жизнь на Севере."
+  },
+  {
+    id: "l15_1",
+    ch: "ch1",
+    sender: "panya",
+    senderName: "Параскева Ивановна → Мише",
+    date: "15 апреля 1929 г.",
+    route: "Великий Устюг → Котлас",
+    file: "Letter/Письмо 15-1.pdf",
+    excerpt: "«Милый Миша, что-то ты не приехал? Ходила тебя сегодня встречать... Мне страшно думать о разлуке... Приезжай. Очень скучаю. Паня.»",
+    context: "Уже на «ты»: Паня обсуждает с Мишей, лучше ли ему остаться в Котласе или искать новое место, и признаётся, что боится разлуки."
+  },
+  {
+    id: "l11_tel",
+    ch: "ch1",
+    sender: "panya",
+    senderName: "Параскева Ивановна → Мише",
+    date: "1929 г.",
+    route: "Великий Устюг → Котлас",
+    file: "Letter/Письмо 11-1_тел.pdf",
+    excerpt: "«Милый Миша! ... Так привыкла к тебе, что каждую минуту хочется видеть тебя... Если не поедешь, то приезжай в Устюг... Паня.»",
+    context: "Тёплое письмо после проведённого вместе времени — незадолго до их свадьбы 26 октября 1929 года в Великом Устюге."
+  },
+  {
+    id: "l18",
+    ch: "ch1",
+    sender: "mikhail",
+    senderName: "Михаил Петрович → Пане",
+    date: "1929 г.",
+    route: "Котлас → Великий Устюг",
+    file: "Letter/Письмо 18.pdf",
+    excerpt: "«Страшно скучаю, не прошёл ещё [и день], а мне уже кажется, что прошло очень много времени после твоего отъезда из Котласа... Город снабжаем энергией бесперебойно... Приезжай в Котлас.»",
+    context: "Михаил рассказывает о монтаже фундаментных болтов на электростанции, борьбе за перестройку работы и ждёт следующего приезда Пани."
+  },
+  {
+    id: "l28",
+    ch: "ch2",
+    sender: "mikhail",
+    senderName: "Михаил Петрович → Пане",
+    date: "июнь 1930 г.",
+    route: "Ленинград → Великий Устюг",
+    file: "Letter/Письмо 28.pdf",
+    excerpt: "«Милая Паня! Сегодня переслал тебе денег 50 руб. Завтра из Ленинграда уезжаю в Челябинск на постройку [ЧТЗ]... По дороге в Челябинск заеду [к маме] дня на два... Страшно соскучился.»",
+    context: "Накануне большого поворота в судьбе семьи: получив в Ленинграде направление на Челябтракторострой и проездные 150 руб., Михаил выезжает на Южный Урал."
+  },
+  {
+    id: "l30",
+    ch: "ch2",
+    sender: "mikhail",
+    senderName: "Михаил Петрович → Пане",
+    date: "4 июля 1930 г.",
+    route: "Челябинск → Великий Устюг",
+    file: "Letter/Письмо 30.pdf",
+    excerpt: "«Вот уже 3 дня, как я в Челябинске... Живу сейчас в общежитии „Тракторостроя“, где нас грешных до 50 человек... Обещают квартиру предоставить в рубленом доме в районе строительства.»",
+    context: "Настоящий живой репортаж о дороге из Котласа через Вологду и Ленинград (где он заходил к своей бывшей хозяйке квартиры Кляйне), заезде к маме Елене Ивановне и первых днях на стройке ЧТЗ."
+  },
+  {
+    id: "l35",
+    ch: "ch2",
+    sender: "mikhail",
+    senderName: "Михаил Петрович → Пане",
+    date: "осень 1930 г.",
+    route: "Челябинск → Великий Устюг",
+    file: "Letter/Письмо 35.pdf",
+    excerpt: "«Настанут холода, с ребёнком ещё туже будет... страшный квартирный кризис... давно с тобой не виделись, очень и очень соскучился. Страшно хочется видеть тебя.»",
+    context: "Сборы к переезду семьи в Челябинск: Михаил высылает около 100 рублей и торопит с выездом до морозов. 5 ноября 1930 г. Паня приехала в Челябинск."
+  },
+  {
+    id: "l21",
+    ch: "ch3",
+    sender: "mikhail",
+    senderName: "Михаил Петрович → Пане",
+    date: "июль ~1934 г.",
+    route: "Челябинск (ЧТЗ)",
+    file: "Letter/Письмо 21.pdf",
+    excerpt: "«Здравствуй, милая Паняша! Пишу тебе письмо, когда все спят глубоким сном... Нужны медные шины, которых нет вообще в Челябинске... телеграмма в Москву директору Брускину... На днях отправлю четвёртую посылку... Поздравь [Витю] с днём рождения!»",
+    context: "Будни инженера-энергетика на ЧТЗ: поездки днём на велосипеде в бор, клубника на рынке, рабочие вопросы с директором завода А. Д. Брускиным и нежные поздравления маленькому Вите к 15 июля."
+  },
+  {
+    id: "l39",
+    ch: "ch4",
+    sender: "family",
+    senderName: "Лена → Параскеве Ивановне",
+    date: "13 сентября 1954 г.",
+    route: "Великий Устюг → Челябинск",
+    file: "Letter/Письмо 39.pdf",
+    excerpt: "«Добрый день, милая Панечка! Телеграмму и подарок я получила, за что сердечно тебя благодарю... Сердечный привет твоему муженьку... Пиши, Паня, как живёшь и все свои новости.»",
+    context: "Семейная и дружеская переписка 1950-х годов: новости о свадьбах, поездках в Устюг за урожаем и тёплая связь со старой родиной спустя 25 лет жизни в Челябинске."
+  }
+];
+
+const ALL_LETTER_FILES = [
+  "Письмо 1.pdf", "Письмо 2.pdf", "Письмо 3.pdf", "Письмо 4.pdf", "Письмо 5.pdf", "Письмо 6.pdf",
+  "Письмо 7-1.pdf", "Письмо 7-2.pdf", "Письмо 8-1.pdf", "Письмо 8-2.pdf", "Письмо 9.pdf",
+  "Письмо 10-1.pdf", "Письмо 10-2.pdf", "Письмо 11-1.pdf", "Письмо 11-1_тел.pdf", "Письмо 11-2.pdf",
+  "Письмо 13-1.pdf", "Письмо 13-2.pdf", "Письмо 14-1.pdf", "Письмо 14-2.pdf",
+  "Письмо 15-1.pdf", "Письмо 15-2.pdf", "Письмо 16-1.pdf", "Письмо 16-2.pdf", "Письмо 16-3.pdf",
+  "Письмо 17-1.pdf", "Письмо 17-2.pdf", "Письмо 18.pdf", "Письмо 19.pdf", "Письмо 20.pdf", "Письмо 20_1.pdf",
+  "Письмо 21.pdf", "Письмо 22.pdf", "Письмо 23.pdf", "Письмо 24.pdf", "Письмо 25.pdf",
+  "Письмо 26.pdf", "Письмо 27.pdf", "Письмо 28.pdf", "Письмо 29.pdf", "Письмо 30.pdf",
+  "Письмо 31.pdf", "Письмо 32.pdf", "Письмо 33.pdf", "Письмо 34.pdf", "Письмо 35.pdf",
+  "Письмо 36.pdf", "Письмо 37.pdf", "Письмо 38.pdf", "Письмо 39.pdf"
+];
+
+/* STATE */
+let activeView = "roadmap";
+let roadmapFilter = "all";
+let treeFilter = "all";
+let archiveFilter = "all";
+let letterChapterFilter = "all";
+let searchQuery = "";
+let activeCity = "chelyabinsk";
+let lbZoom = 1;
+
+const STORAGE_KEY = "zagoskin_roadmap_tasks_v2";
+
+function loadTaskState() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (!raw) return {};
+    return JSON.parse(raw);
+  } catch (e) { return {}; }
+}
+function saveTaskState(state) {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+}
+
+function getBadgeHtml(status) {
+  if (status === "confirmed") return '<span class="badge badge-confirmed">Подтверждено</span>';
+  if (status === "hypothesis") return '<span class="badge badge-hypothesis">Гипотеза</span>';
+  return '<span class="badge badge-task">Открытый вопрос</span>';
+}
+
+function matchesSearch(str) {
+  if (!searchQuery) return true;
+  return str.toLowerCase().includes(searchQuery.toLowerCase());
+}
+
+/* RENDER TIMELINE */
+function renderTimeline() {
+  const container = document.getElementById("timelineContainer");
+  let html = "";
+  let totalShown = 0;
+
+  ROADMAP_ERAS.forEach(group => {
+    const filtered = group.items.filter(item => {
+      if (roadmapFilter !== "all" && item.status !== roadmapFilter) return false;
+      return matchesSearch(`${item.year} ${item.title} ${item.place} ${item.text}`);
+    });
+    if (!filtered.length) return;
+    html += `<div class="era-divider">${group.era}</div>`;
+    filtered.forEach(item => {
+      totalShown++;
+      const docChips = (item.docs || []).map(docId => {
+        const d = ARCHIVE_DOCS.find(x => x.id === docId);
+        if (!d) return "";
+        if (d.type === "pdf") {
+          const href = encodeURI(d.file);
+          return `<a class="doc-chip pdf-chip" href="${href}" target="_blank" rel="noopener">PDF: ${d.shortLabel || d.year}</a>`;
+        }
+        return `<button class="doc-chip" onclick="openLightbox('${d.id}')">Скан: ${d.year}</button>`;
+      }).join("");
+      const quoteHtml = item.quote ? `
+        <div class="voice-quote">
+          <div>${item.quote}</div>
+          <div class="voice-quote-src">
+            <span>${item.quoteSource || ""}</span>
+            ${item.letterFile ? `<a class="doc-chip pdf-chip" href="${encodeURI(item.letterFile)}" target="_blank" rel="noopener">Открыть письмо (PDF)</a>` : ""}
+          </div>
+        </div>` : "";
+      html += `
+        <article class="milestone status-${item.status}">
+          <div class="milestone-top">
+            <span class="milestone-year">${item.year}</span>
+            ${getBadgeHtml(item.status)}
+          </div>
+          <h3>${item.title}</h3>
+          <p>${item.text}</p>
+          ${quoteHtml}
+          <div class="milestone-meta">
+            <span><strong>Место:</strong> ${item.place}</span>
+            ${docChips}
+          </div>
+        </article>`;
+    });
+  });
+
+  container.innerHTML = totalShown ? html : '<div class="empty-state">По выбранному фильтру или запросу вех не найдено.</div>';
+}
+
+/* RENDER TREE */
+function renderTree() {
+  const container = document.getElementById("treeContainer");
+  let html = "";
+  let shown = 0;
+
+  GENERATIONS.forEach((gen, gIdx) => {
+    const people = gen.people.filter(p => {
+      if (treeFilter === "direct" && !p.direct) return false;
+      return matchesSearch(`${p.name} ${p.dates} ${p.role} ${p.details}`);
+    });
+    if (!people.length) return;
+    html += `
+      <div class="gen-row">
+        <div class="gen-header">
+          <div class="gen-title">${gen.num}</div>
+          <div class="gen-years">${gen.years}</div>
+        </div>
+        <div class="person-grid">
+          ${people.map(p => {
+            shown++;
+            const pIdx = gen.people.indexOf(p);
+            const cls = p.status === "hypothesis" ? "hypothesis" : (p.direct ? "direct" : "");
+            return `
+              <div class="person-card ${cls}" onclick="openPersonModal(${gIdx}, ${pIdx})">
+                <div class="person-name">${p.name}</div>
+                <div class="person-dates">${p.dates}</div>
+                <div class="person-role">${p.role}</div>
+              </div>`;
+          }).join("")}
+        </div>
+      </div>`;
+  });
+
+  container.innerHTML = shown ? html : '<div class="empty-state">Персоны по запросу не найдены.</div>';
+}
+
+/* RENDER GEO */
+function renderGeo() {
+  const btns = document.getElementById("cityButtons");
+  btns.innerHTML = Object.keys(CITIES).map(key => {
+    const c = CITIES[key];
+    return `<button class="pill ${key === activeCity ? "active" : ""}" onclick="selectCity('${key}')">${c.name.split(" (")[0]}</button>`;
+  }).join("");
+
+  const city = CITIES[activeCity];
+  const quoteHtml = city.quote ? `
+    <div class="voice-quote" style="margin-top:16px;">
+      <div>${city.quote}</div>
+      <div class="voice-quote-src">
+        <span>${city.quoteSource || ""}</span>
+        ${city.letterFile ? `<a class="doc-chip pdf-chip" href="${encodeURI(city.letterFile)}" target="_blank" rel="noopener">Письмо (PDF)</a>` : ""}
+      </div>
+    </div>` : "";
+  document.getElementById("cityDetailBody").innerHTML = `
+    <span class="badge badge-era" style="margin-bottom:8px;">${city.period}</span>
+    <h3 class="serif" style="margin:0 0 4px;font-size:22px;">${city.name}</h3>
+    <div style="font-size:13px;color:var(--accent);font-weight:600;margin-bottom:12px;">${city.subtitle}</div>
+    <p style="margin:0;font-size:14.5px;color:#2c3238;">${city.text}</p>
+    ${quoteHtml}
+  `;
+}
+
+function selectCity(key) {
+  activeCity = key;
+  renderGeo();
+}
+
+/* RENDER ARCHIVE */
+function renderArchive() {
+  const container = document.getElementById("archiveContainer");
+  const docs = ARCHIVE_DOCS.filter(d => {
+    if (archiveFilter !== "all" && d.cat !== archiveFilter) return false;
+    return matchesSearch(`${d.year} ${d.title} ${d.cipher} ${d.desc}`);
+  });
+
+  if (!docs.length) {
+    container.innerHTML = '<div class="empty-state">Документы по запросу не найдены.</div>';
+    return;
+  }
+
+  container.innerHTML = docs.map(d => {
+    const src = encodeURI(d.file);
+    if (d.type === "pdf") {
+      return `
+        <article class="archive-card">
+          <a class="archive-thumb archive-thumb-pdf" href="${src}" target="_blank" rel="noopener">
+            <span class="archive-year-tag">${d.year}</span>
+            <span class="pdf-badge">PDF · Архивное дело</span>
+            <span class="pdf-folder-label">${d.shortLabel || d.title}</span>
+            <span class="pdf-pages-label">${d.pages || ""} · открыть в браузере</span>
+          </a>
+          <div class="archive-body">
+            <h3 class="archive-title">${d.title}</h3>
+            <div class="archive-cipher">${d.cipher}</div>
+            <p class="archive-desc">${d.desc}</p>
+            <div>
+              <a class="doc-chip pdf-chip" href="${src}" target="_blank" rel="noopener">Открыть PDF (${d.pages || "файл"})</a>
+            </div>
+          </div>
+        </article>`;
+    }
+    return `
+      <article class="archive-card">
+        <div class="archive-thumb" onclick="openLightbox('${d.id}')">
+          <img src="${src}" alt="${d.title}" loading="lazy">
+          <span class="archive-year-tag">${d.year}</span>
+        </div>
+        <div class="archive-body">
+          <h3 class="archive-title">${d.title}</h3>
+          <div class="archive-cipher">${d.cipher}</div>
+          <p class="archive-desc">${d.desc}</p>
+          <div>
+            <button class="doc-chip" onclick="openLightbox('${d.id}')">Открыть скан</button>
+          </div>
+        </div>
+      </article>`;
+  }).join("");
+}
+
+/* RENDER RESEARCH PLAN */
+function renderPlan() {
+  const saved = loadTaskState();
+  const container = document.getElementById("planContainer");
+  let doneCount = 0;
+  let totalCount = RESEARCH_TASKS.length;
+
+  const html = RESEARCH_TASKS.map(t => {
+    const isDone = saved.hasOwnProperty(t.id) ? saved[t.id] : t.done;
+    if (isDone) doneCount++;
+    const badgeCls = isDone ? "badge-confirmed" : (t.priority.includes("1") ? "badge-task" : "badge-hypothesis");
+    return `
+      <label class="task-card ${isDone ? "done" : ""}">
+        <input type="checkbox" ${isDone ? "checked" : ""} onchange="toggleTask('${t.id}', this.checked)">
+        <div class="task-content">
+          <div style="margin-bottom:5px;"><span class="badge ${badgeCls}">${isDone ? "Выполнено" : t.priority}</span></div>
+          <h3>${t.title}</h3>
+          <p>${t.text}</p>
+        </div>
+      </label>`;
+  }).join("");
+
+  container.innerHTML = html;
+  const pct = Math.round((doneCount / totalCount) * 100);
+  document.getElementById("progressText").textContent = `${doneCount} из ${totalCount} выполнено (${pct}%)`;
+  document.getElementById("progressBar").style.width = `${pct}%`;
+}
+
+function toggleTask(id, checked) {
+  const state = loadTaskState();
+  state[id] = checked;
+  saveTaskState(state);
+  renderPlan();
+}
+
+/* PERSON MODAL */
+function openPersonModal(gIdx, pIdx) {
+  const p = GENERATIONS[gIdx].people[pIdx];
+  document.getElementById("pmBadge").innerHTML = getBadgeHtml(p.status);
+  document.getElementById("pmName").textContent = p.name;
+  document.getElementById("pmDates").textContent = `${p.dates} · ${GENERATIONS[gIdx].num}`;
+  document.getElementById("pmBody").innerHTML = `
+    <p style="margin:0 0 10px;"><strong>Роль в роду:</strong> ${p.role}</p>
+    <p style="margin:0;">${p.details}</p>
+  `;
+  document.getElementById("personModal").classList.add("open");
+}
+
+/* LIGHTBOX */
+function openLightbox(docId) {
+  const d = ARCHIVE_DOCS.find(x => x.id === docId);
+  if (!d) return;
+  if (d.type === "pdf") {
+    window.open(encodeURI(d.file), "_blank", "noopener");
+    return;
+  }
+  lbZoom = 1;
+  const src = encodeURI(d.file);
+  document.getElementById("lbTitle").textContent = d.title;
+  document.getElementById("lbMeta").textContent = `${d.cipher} — ${d.desc}`;
+  const img = document.getElementById("lbImg");
+  img.src = src;
+  img.style.transform = "scale(1)";
+  document.getElementById("lbOpenRaw").href = src;
+  document.getElementById("docLightbox").classList.add("open");
+}
+
+function applyZoom() {
+  document.getElementById("lbImg").style.transform = `scale(${lbZoom})`;
+  document.getElementById("lbZoomReset").textContent = `${Math.round(lbZoom * 100)}%`;
+}
+
+/* EVENTS */
+document.querySelectorAll(".tab-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+    document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
+    btn.classList.add("active");
+    activeView = btn.dataset.view;
+    document.getElementById(`view-${activeView}`).classList.add("active");
+  });
+});
+
+document.querySelectorAll("#roadmapFilters .pill").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#roadmapFilters .pill").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    roadmapFilter = btn.dataset.filter;
+    renderTimeline();
+  });
+});
+
+document.querySelectorAll("#treeFilters .pill").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#treeFilters .pill").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    treeFilter = btn.dataset.branch;
+    renderTree();
+  });
+});
+
+document.querySelectorAll("#archiveFilters .pill").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#archiveFilters .pill").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    archiveFilter = btn.dataset.cat;
+    renderArchive();
+  });
+});
+
+document.querySelectorAll(".city-node").forEach(node => {
+  node.addEventListener("click", () => selectCity(node.dataset.city));
+});
+
+document.querySelectorAll("#letterFilters .pill").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#letterFilters .pill").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    letterChapterFilter = btn.dataset.ch;
+    renderLetters();
+  });
+});
+
+document.getElementById("globalSearch").addEventListener("input", e => {
+  searchQuery = e.target.value.trim();
+  renderTimeline();
+  renderTree();
+  renderArchive();
+  renderLetters();
+});
+
+document.getElementById("pmClose").addEventListener("click", () => {
+  document.getElementById("personModal").classList.remove("open");
+});
+document.getElementById("personModal").addEventListener("click", e => {
+  if (e.target.id === "personModal") e.target.classList.remove("open");
+});
+
+document.getElementById("lbClose").addEventListener("click", () => {
+  document.getElementById("docLightbox").classList.remove("open");
+});
+document.getElementById("docLightbox").addEventListener("click", e => {
+  if (e.target.id === "docLightbox") e.target.classList.remove("open");
+});
+document.getElementById("lbZoomIn").addEventListener("click", () => { lbZoom = Math.min(3, lbZoom + 0.35); applyZoom(); });
+document.getElementById("lbZoomOut").addEventListener("click", () => { lbZoom = Math.max(0.5, lbZoom - 0.35); applyZoom(); });
+document.getElementById("lbZoomReset").addEventListener("click", () => { lbZoom = 1; applyZoom(); });
+
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape") {
+    document.getElementById("personModal").classList.remove("open");
+    document.getElementById("docLightbox").classList.remove("open");
+  }
+});
+
+/* RENDER LETTERS */
+function renderLetters() {
+  const container = document.getElementById("lettersContainer");
+  let html = "";
+  let shown = 0;
+
+  LETTER_CHAPTERS.forEach(ch => {
+    if (letterChapterFilter !== "all" && letterChapterFilter !== ch.id) return;
+    const items = FEATURED_LETTERS.filter(l => {
+      if (l.ch !== ch.id) return false;
+      return matchesSearch(`${l.senderName} ${l.date} ${l.route} ${l.excerpt} ${l.context} ${l.file}`);
+    });
+    if (!items.length) return;
+    html += `
+      <div class="chapter-banner">
+        <h3>${ch.title}</h3>
+        <p>${ch.desc}</p>
+      </div>
+      <div class="letters-feed">
+        ${items.map(l => {
+          shown++;
+          const href = encodeURI(l.file);
+          const fileName = l.file.split("/").pop();
+          return `
+            <article class="letter-card from-${l.sender}">
+              <div class="letter-head">
+                <span class="letter-sender">${l.senderName}</span>
+                <span class="letter-stamp">${l.date}</span>
+              </div>
+              <div style="font-size:12.5px;color:var(--muted);margin-bottom:6px;">${l.route}</div>
+              <div class="letter-excerpt">${l.excerpt}</div>
+              <p class="letter-context">${l.context}</p>
+              <div class="letter-foot">
+                <span>Файл: <code>${fileName}</code></span>
+                <a class="doc-chip pdf-chip" href="${href}" target="_blank" rel="noopener">Открыть оригинал (PDF)</a>
+              </div>
+            </article>`;
+        }).join("")}
+      </div>`;
+  });
+
+  container.innerHTML = shown ? html : '<div class="empty-state">По выбранной главе или запросу писем не найдено.</div>';
+
+  const featuredSet = new Set(FEATURED_LETTERS.map(l => l.file.split("/").pop()));
+  const catContainer = document.getElementById("letterCatalogContainer");
+  const filteredFiles = ALL_LETTER_FILES.filter(f => matchesSearch(f));
+  catContainer.innerHTML = filteredFiles.length ? filteredFiles.map(f => {
+    const isFeat = featuredSet.has(f);
+    const href = encodeURI(`Letter/${f}`);
+    return `
+      <a class="letter-file-link ${isFeat ? "featured" : ""}" href="${href}" target="_blank" rel="noopener">
+        <span>${f.replace(".pdf", "")}</span>
+        <span class="letter-file-sub">${isFeat ? "★ В избранной хронике · PDF" : "Открыть PDF"}</span>
+      </a>`;
+  }).join("") : '<div class="empty-state" style="grid-column:1/-1;">Файлы писем по запросу не найдены.</div>';
+}
+
+/* INIT */
+renderTimeline();
+renderTree();
+renderGeo();
+renderArchive();
+renderLetters();
+renderPlan();
+</script>
+</body>
+</html>

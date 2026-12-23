@@ -1,0 +1,587 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2600 1680" width="2600" height="1680">
+  <defs>
+    <linearGradient id="hdrGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1d2b3a"/>
+      <stop offset="55%" stop-color="#2b3f54"/>
+      <stop offset="100%" stop-color="#4a2a24"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-6%" y="-8%" width="112%" height="122%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1e2328" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="2600" height="1680" fill="#f8f5ef"/>
+
+  <rect x="0" y="0" width="2600" height="118" fill="url(#hdrGrad)"/>
+  <rect x="0" y="114" width="2600" height="4" fill="#a67c2e"/>
+  <text x="56" y="42" fill="#e4c995" font-family="Georgia, serif" font-size="14" font-weight="bold" letter-spacing="3">ГЕНЕАЛОГИЧЕСКАЯ СХЕМА · 8 ПОКОЛЕНИЙ · 1811–2026</text>
+  <text x="56" y="82" fill="#faf7f2" font-family="Georgia, serif" font-size="34" font-weight="bold">Восходящее и нисходящее древо рода Загоскиных</text>
+  <text x="56" y="103" fill="#cfd9e3" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14">с. Ряполово Владимирской губ. → г. Бугуруслан → Ленинград / Великий Устюг / Котлас → г. Челябинск → г. Санкт-Петербург</text>
+
+  <g transform="translate(1780, 22)">
+    <rect x="0" y="0" width="770" height="74" rx="10" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.18)"/>
+    <rect x="18" y="16" width="18" height="14" rx="3" fill="#f2f7fc" stroke="#24476e" stroke-width="2.5"/>
+    <text x="44" y="28" fill="#faf7f2" font-family="-apple-system, sans-serif" font-size="13">Прямая линия Загоскиных</text>
+
+    <rect x="240" y="16" width="18" height="14" rx="3" fill="#fdf8ea" stroke="#a67c2e" stroke-width="2" stroke-dasharray="4 2"/>
+    <text x="266" y="28" fill="#faf7f2" font-family="-apple-system, sans-serif" font-size="13">Рабочая гипотеза (требуется метрика)</text>
+
+    <rect x="530" y="16" width="18" height="14" rx="3" fill="#ffffff" stroke="#8e9aa6" stroke-width="1.5"/>
+    <text x="556" y="28" fill="#faf7f2" font-family="-apple-system, sans-serif" font-size="13">Боковые ветки и супруги</text>
+
+    <circle cx="27" cy="52" r="6" fill="#a67c2e" stroke="#fff" stroke-width="2"/>
+    <text x="44" y="57" fill="#dce3ea" font-family="-apple-system, sans-serif" font-size="12.5">Брачный союз (линия к детям)</text>
+
+    <line x1="240" y1="52" x2="274" y2="52" stroke="#24476e" stroke-width="2.5"/>
+    <text x="282" y="57" fill="#dce3ea" font-family="-apple-system, sans-serif" font-size="12.5">Подтверждённая связь</text>
+
+    <line x1="530" y1="52" x2="564" y2="52" stroke="#a67c2e" stroke-width="2" stroke-dasharray="5 4"/>
+    <text x="572" y="57" fill="#dce3ea" font-family="-apple-system, sans-serif" font-size="12.5">Вероятная связь (Павел → Пётр)</text>
+  </g>
+
+  <g transform="translate(26, 173)">
+    <rect x="0" y="0" width="156" height="62" rx="10" fill="#ffffff" stroke="#dfd6c7" stroke-width="1.2"/>
+    <rect x="0" y="0" width="5" height="62" rx="2" fill="#24476e"/>
+    <text x="16" y="26" fill="#24476e" font-family="Georgia, serif" font-size="15" font-weight="bold">Поколение I</text>
+    <text x="16" y="46" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="12.5" font-weight="600">ок. 1811–1869</text>
+  </g>
+  <rect x="0" y="323" width="2600" height="122" fill="#f3ede2" opacity="0.55"/>
+  <g transform="translate(26, 353)">
+    <rect x="0" y="0" width="156" height="62" rx="10" fill="#ffffff" stroke="#dfd6c7" stroke-width="1.2"/>
+    <rect x="0" y="0" width="5" height="62" rx="2" fill="#24476e"/>
+    <text x="16" y="26" fill="#24476e" font-family="Georgia, serif" font-size="15" font-weight="bold">Поколение II</text>
+    <text x="16" y="46" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="12.5" font-weight="600">1838–1883+</text>
+  </g>
+  <g transform="translate(26, 533)">
+    <rect x="0" y="0" width="156" height="62" rx="10" fill="#ffffff" stroke="#dfd6c7" stroke-width="1.2"/>
+    <rect x="0" y="0" width="5" height="62" rx="2" fill="#24476e"/>
+    <text x="16" y="26" fill="#24476e" font-family="Georgia, serif" font-size="15" font-weight="bold">Поколение III</text>
+    <text x="16" y="46" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="12.5" font-weight="600">ок. 1870–1952</text>
+  </g>
+  <rect x="0" y="683" width="2600" height="122" fill="#f3ede2" opacity="0.55"/>
+  <g transform="translate(26, 713)">
+    <rect x="0" y="0" width="156" height="62" rx="10" fill="#ffffff" stroke="#dfd6c7" stroke-width="1.2"/>
+    <rect x="0" y="0" width="5" height="62" rx="2" fill="#24476e"/>
+    <text x="16" y="26" fill="#24476e" font-family="Georgia, serif" font-size="15" font-weight="bold">Поколение IV</text>
+    <text x="16" y="46" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="12.5" font-weight="600">1905–1982</text>
+  </g>
+  <g transform="translate(26, 903)">
+    <rect x="0" y="0" width="156" height="62" rx="10" fill="#ffffff" stroke="#dfd6c7" stroke-width="1.2"/>
+    <rect x="0" y="0" width="5" height="62" rx="2" fill="#24476e"/>
+    <text x="16" y="26" fill="#24476e" font-family="Georgia, serif" font-size="15" font-weight="bold">Поколение V</text>
+    <text x="16" y="46" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="12.5" font-weight="600">1929–2023</text>
+  </g>
+  <rect x="0" y="1063" width="2600" height="122" fill="#f3ede2" opacity="0.55"/>
+  <g transform="translate(26, 1093)">
+    <rect x="0" y="0" width="156" height="62" rx="10" fill="#ffffff" stroke="#dfd6c7" stroke-width="1.2"/>
+    <rect x="0" y="0" width="5" height="62" rx="2" fill="#24476e"/>
+    <text x="16" y="26" fill="#24476e" font-family="Georgia, serif" font-size="15" font-weight="bold">Поколение VI</text>
+    <text x="16" y="46" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="12.5" font-weight="600">1956–1971</text>
+  </g>
+  <g transform="translate(26, 1283)">
+    <rect x="0" y="0" width="156" height="62" rx="10" fill="#ffffff" stroke="#dfd6c7" stroke-width="1.2"/>
+    <rect x="0" y="0" width="5" height="62" rx="2" fill="#24476e"/>
+    <text x="16" y="26" fill="#24476e" font-family="Georgia, serif" font-size="15" font-weight="bold">Поколение VII</text>
+    <text x="16" y="46" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="12.5" font-weight="600">1980–2000</text>
+  </g>
+  <rect x="0" y="1443" width="2600" height="122" fill="#f3ede2" opacity="0.55"/>
+  <g transform="translate(26, 1473)">
+    <rect x="0" y="0" width="156" height="62" rx="10" fill="#ffffff" stroke="#dfd6c7" stroke-width="1.2"/>
+    <rect x="0" y="0" width="5" height="62" rx="2" fill="#24476e"/>
+    <text x="16" y="26" fill="#24476e" font-family="Georgia, serif" font-size="15" font-weight="bold">Поколение VIII</text>
+    <text x="16" y="46" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="12.5" font-weight="600">2013–2025</text>
+  </g>
+  <g id="edges" fill="none">
+    <line x1="1173.0" y1="204.0" x2="1207.0" y2="204.0" stroke="#24476e" stroke-width="2.5"/>
+    <line x1="1183.0" y1="564.0" x2="1217.0" y2="564.0" stroke="#24476e" stroke-width="2.5"/>
+    <line x1="1703.0" y1="564.0" x2="1737.0" y2="564.0" stroke="#9a8f7e" stroke-width="1.8"/>
+    <line x1="2203.0" y1="564.0" x2="2237.0" y2="564.0" stroke="#9a8f7e" stroke-width="1.8"/>
+    <line x1="503.0" y1="744.0" x2="527.0" y2="744.0" stroke="#9a8f7e" stroke-width="1.8"/>
+    <line x1="1453.0" y1="744.0" x2="1507.0" y2="744.0" stroke="#24476e" stroke-width="2.5"/>
+    <line x1="2023.0" y1="744.0" x2="2052.0" y2="744.0" stroke="#9a8f7e" stroke-width="1.8"/>
+    <line x1="1673.0" y1="934.0" x2="1747.0" y2="934.0" stroke="#24476e" stroke-width="2.5"/>
+    <line x1="1333.0" y1="1124.0" x2="1352.0" y2="1124.0" stroke="#9a8f7e" stroke-width="1.8"/>
+    <line x1="1763.0" y1="1124.0" x2="1782.0" y2="1124.0" stroke="#24476e" stroke-width="2.5"/>
+    <line x1="2193.0" y1="1124.0" x2="2212.0" y2="1124.0" stroke="#9a8f7e" stroke-width="1.8"/>
+    <line x1="453.0" y1="1314.0" x2="472.0" y2="1314.0" stroke="#9a8f7e" stroke-width="1.8"/>
+    <line x1="883.0" y1="1314.0" x2="902.0" y2="1314.0" stroke="#9a8f7e" stroke-width="1.8"/>
+    <line x1="1323.0" y1="1314.0" x2="1342.0" y2="1314.0" stroke="#24476e" stroke-width="2.5"/>
+    <line x1="1763.0" y1="1314.0" x2="1782.0" y2="1314.0" stroke="#24476e" stroke-width="2.5"/>
+    <line x1="2383.0" y1="1314.0" x2="2397.0" y2="1314.0" stroke="#9a8f7e" stroke-width="1.8"/>
+    <path d="M 1190.0 210.0 C 1190.0 277.5, 540.0 277.5, 540.0 345.0" stroke="#9aa5b1" stroke-width="1.7"/>
+    <path d="M 1190.0 210.0 C 1190.0 277.5, 760.0 277.5, 760.0 345.0" stroke="#9aa5b1" stroke-width="1.7"/>
+    <path d="M 1190.0 210.0 C 1190.0 277.5, 980.0 277.5, 980.0 345.0" stroke="#9aa5b1" stroke-width="1.7"/>
+    <path d="M 1190.0 210.0 C 1190.0 277.5, 1200.0 277.5, 1200.0 345.0" stroke="#24476e" stroke-width="2.8"/>
+    <path d="M 1190.0 210.0 C 1190.0 277.5, 1420.0 277.5, 1420.0 345.0" stroke="#9aa5b1" stroke-width="1.7"/>
+    <path d="M 1200.0 423.0 C 1200.0 474.0, 1090.0 474.0, 1090.0 525.0" stroke="#a67c2e" stroke-width="2.6" stroke-dasharray="7 5"/>
+    <rect x="1103.0" y="463.0" width="84" height="22" rx="11" fill="#fdf8ea" stroke="#a67c2e" stroke-width="1.2"/>
+    <text x="1145.0" y="478.0" text-anchor="middle" fill="#8a6116" font-family="-apple-system, sans-serif" font-size="11" font-weight="bold">вероятно</text>
+    <path d="M 1200.0 570.0 C 1200.0 637.5, 410.0 637.5, 410.0 705.0" stroke="#9aa5b1" stroke-width="1.7"/>
+    <path d="M 1200.0 570.0 C 1200.0 637.5, 835.0 637.5, 835.0 705.0" stroke="#9aa5b1" stroke-width="1.7"/>
+    <path d="M 1200.0 570.0 C 1200.0 637.5, 1045.0 637.5, 1045.0 705.0" stroke="#9aa5b1" stroke-width="1.7"/>
+    <path d="M 1200.0 570.0 C 1200.0 637.5, 1360.0 637.5, 1360.0 705.0" stroke="#24476e" stroke-width="2.8"/>
+    <path d="M 1720.0 570.0 C 1720.0 637.5, 1600.0 637.5, 1600.0 705.0" stroke="#9aa5b1" stroke-width="1.7"/>
+    <path d="M 2220.0 570.0 C 2220.0 645.0, 1650.0 635.0, 1650.0 705.0" stroke="#a67c2e" stroke-width="1.8" stroke-dasharray="6 4"/>
+    <rect x="1905.0" y="631.0" width="84" height="20" rx="10" fill="#fdf8ea" stroke="#a67c2e" stroke-width="1.1"/>
+    <text x="1947.0" y="645.0" text-anchor="middle" fill="#8a6116" font-family="-apple-system, sans-serif" font-size="10.5" font-weight="bold">воспитание</text>
+    <path d="M 515.0 750.0 C 515.0 822.5, 515.0 822.5, 515.0 895.0" stroke="#9aa5b1" stroke-width="1.7"/>
+    <path d="M 835.0 783.0 C 835.0 839.0, 835.0 839.0, 835.0 895.0" stroke="#9aa5b1" stroke-width="1.7"/>
+    <path d="M 1045.0 783.0 C 1045.0 839.0, 1045.0 839.0, 1045.0 895.0" stroke="#9aa5b1" stroke-width="1.7"/>
+    <path d="M 1480.0 750.0 C 1480.0 822.5, 1280.0 822.5, 1280.0 895.0" stroke="#9aa5b1" stroke-width="1.7"/>
+    <path d="M 1480.0 750.0 C 1480.0 822.5, 1580.0 822.5, 1580.0 895.0" stroke="#24476e" stroke-width="2.8"/>
+    <path d="M 2037.5 750.0 C 2037.5 822.5, 1840.0 822.5, 1840.0 895.0" stroke="#9aa5b1" stroke-width="1.7"/>
+    <path d="M 1280.0 973.0 C 1280.0 1029.0, 1020.0 1029.0, 1020.0 1085.0" stroke="#9aa5b1" stroke-width="1.7"/>
+    <path d="M 1710.0 940.0 C 1710.0 1012.5, 1240.0 1012.5, 1240.0 1085.0" stroke="#9aa5b1" stroke-width="1.7"/>
+    <path d="M 1710.0 940.0 C 1710.0 1012.5, 1670.0 1012.5, 1670.0 1085.0" stroke="#24476e" stroke-width="2.8"/>
+    <path d="M 1710.0 940.0 C 1710.0 1012.5, 2100.0 1012.5, 2100.0 1085.0" stroke="#9aa5b1" stroke-width="1.7"/>
+    <path d="M 1342.5 1130.0 C 1342.5 1202.5, 360.0 1202.5, 360.0 1275.0" stroke="#9aa5b1" stroke-width="1.7"/>
+    <path d="M 1342.5 1130.0 C 1342.5 1202.5, 790.0 1202.5, 790.0 1275.0" stroke="#9aa5b1" stroke-width="1.7"/>
+    <path d="M 1670.0 1163.0 C 1670.0 1219.0, 1230.0 1219.0, 1230.0 1275.0" stroke="#24476e" stroke-width="2.8"/>
+    <path d="M 1772.5 1130.0 C 1772.5 1202.5, 1670.0 1202.5, 1670.0 1275.0" stroke="#24476e" stroke-width="2.8"/>
+    <path d="M 2202.5 1130.0 C 2202.5 1202.5, 2085.0 1202.5, 2085.0 1275.0" stroke="#9aa5b1" stroke-width="1.7"/>
+    <path d="M 2202.5 1130.0 C 2202.5 1202.5, 2290.0 1202.5, 2290.0 1275.0" stroke="#9aa5b1" stroke-width="1.7"/>
+    <path d="M 462.5 1320.0 C 462.5 1392.5, 360.0 1392.5, 360.0 1465.0" stroke="#9aa5b1" stroke-width="1.7"/>
+    <path d="M 462.5 1320.0 C 462.5 1392.5, 565.0 1392.5, 565.0 1465.0" stroke="#9aa5b1" stroke-width="1.7"/>
+    <path d="M 892.5 1320.0 C 892.5 1392.5, 790.0 1392.5, 790.0 1465.0" stroke="#9aa5b1" stroke-width="1.7"/>
+    <path d="M 892.5 1320.0 C 892.5 1392.5, 995.0 1392.5, 995.0 1465.0" stroke="#9aa5b1" stroke-width="1.7"/>
+    <path d="M 1332.5 1320.0 C 1332.5 1392.5, 1332.0 1392.5, 1332.0 1465.0" stroke="#24476e" stroke-width="2.8"/>
+    <path d="M 2390.0 1320.0 C 2390.0 1392.5, 2290.0 1392.5, 2290.0 1465.0" stroke="#9aa5b1" stroke-width="1.7"/>
+    <path d="M 2390.0 1320.0 C 2390.0 1392.5, 2490.0 1392.5, 2490.0 1465.0" stroke="#9aa5b1" stroke-width="1.7"/>
+  </g>
+  <g id="marriage-nodes">
+    <circle cx="1190.0" cy="204.0" r="6.5" fill="#a67c2e" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="1200.0" cy="564.0" r="6.5" fill="#a67c2e" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="1720.0" cy="564.0" r="6.5" fill="#b5a996" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="2220.0" cy="564.0" r="6.5" fill="#b5a996" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="515.0" cy="744.0" r="6.5" fill="#b5a996" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="1480.0" cy="744.0" r="6.5" fill="#a67c2e" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="2037.5" cy="744.0" r="6.5" fill="#b5a996" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="1710.0" cy="934.0" r="6.5" fill="#a67c2e" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="1342.5" cy="1124.0" r="6.5" fill="#b5a996" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="1772.5" cy="1124.0" r="6.5" fill="#a67c2e" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="2202.5" cy="1124.0" r="6.5" fill="#b5a996" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="462.5" cy="1314.0" r="6.5" fill="#b5a996" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="892.5" cy="1314.0" r="6.5" fill="#b5a996" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="1332.5" cy="1314.0" r="6.5" fill="#a67c2e" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="1772.5" cy="1314.0" r="6.5" fill="#a67c2e" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="2390.0" cy="1314.0" r="6.5" fill="#b5a996" stroke="#ffffff" stroke-width="2"/>
+  </g>
+  <g id="person-cards">
+    <g class="tree-node" data-id="p_agap" style="cursor:pointer;">
+      <rect x="987.0" y="165.0" width="186" height="78" rx="10" fill="#f2f7fc" stroke="#24476e" stroke-width="2.5" filter="url(#cardShadow)"/>
+      <rect x="987.0" y="165" width="5" height="78" rx="2" fill="#24476e"/>
+      <text x="1080.0" y="185.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Пётр Агапович</text>
+      <text x="1080.0" y="200.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Загоскин</text>
+      <text x="1080.0" y="218.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">ок. 1811 — после 1869</text>
+      <text x="1080.0" y="233.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">с. Ряполово → Бугуруслан</text>
+    </g>
+    <g class="tree-node" data-id="anna_i" style="cursor:pointer;">
+      <rect x="1207.0" y="165.0" width="186" height="78" rx="10" fill="#fcfaf6" stroke="#c9bca7" stroke-width="1.3" filter="url(#cardShadow)"/>
+      
+      <text x="1300.0" y="185.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Анна Ивановна</text>
+      <text x="1300.0" y="200.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">(Загоскина)</text>
+      <text x="1300.0" y="218.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">ок. 1813 — после 1858</text>
+      <text x="1300.0" y="233.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">супруга</text>
+    </g>
+    <g class="tree-node" data-id="ivan_p" style="cursor:pointer;">
+      <rect x="447.0" y="345.0" width="186" height="78" rx="10" fill="#ffffff" stroke="#8e9aa6" stroke-width="1.5" filter="url(#cardShadow)"/>
+      
+      <text x="540.0" y="365.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Иван Петрович</text>
+      <text x="540.0" y="380.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Загоскин</text>
+      <text x="540.0" y="398.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">1838–1841</text>
+      <text x="540.0" y="413.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">сын</text>
+    </g>
+    <g class="tree-node" data-id="natalya_p" style="cursor:pointer;">
+      <rect x="667.0" y="345.0" width="186" height="78" rx="10" fill="#ffffff" stroke="#8e9aa6" stroke-width="1.5" filter="url(#cardShadow)"/>
+      
+      <text x="760.0" y="365.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Наталья Петровна</text>
+      <text x="760.0" y="380.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Соколова (Загоскина)</text>
+      <text x="760.0" y="398.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">ок. 1838 — после 1883</text>
+      <text x="760.0" y="413.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">брак 1857, сын Капитон</text>
+    </g>
+    <g class="tree-node" data-id="nikolay_p" style="cursor:pointer;">
+      <rect x="887.0" y="345.0" width="186" height="78" rx="10" fill="#ffffff" stroke="#8e9aa6" stroke-width="1.5" filter="url(#cardShadow)"/>
+      
+      <text x="980.0" y="365.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Николай Петрович</text>
+      <text x="980.0" y="380.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Загоскин</text>
+      <text x="980.0" y="398.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">1839 — до 1850</text>
+      <text x="980.0" y="413.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">сын</text>
+    </g>
+    <g class="tree-node" data-id="pavel_p" style="cursor:pointer;">
+      <rect x="1107.0" y="345.0" width="186" height="78" rx="10" fill="#fdf8ea" stroke="#a67c2e" stroke-width="2.2" stroke-dasharray="6 3" filter="url(#cardShadow)"/>
+      <rect x="1107.0" y="345" width="5" height="78" rx="2" fill="#a67c2e"/>
+      <text x="1200.0" y="365.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Павел Петрович</text>
+      <text x="1200.0" y="380.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Загоскин</text>
+      <text x="1200.0" y="398.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">ок. 1846 — ?</text>
+      <text x="1200.0" y="413.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">мещанин · гипотеза</text>
+    </g>
+    <g class="tree-node" data-id="vasily_p" style="cursor:pointer;">
+      <rect x="1327.0" y="345.0" width="186" height="78" rx="10" fill="#ffffff" stroke="#8e9aa6" stroke-width="1.5" filter="url(#cardShadow)"/>
+      
+      <text x="1420.0" y="365.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Василий Петрович</text>
+      <text x="1420.0" y="380.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Загоскин</text>
+      <text x="1420.0" y="398.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">1848–1869</text>
+      <text x="1420.0" y="413.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">младший сын</text>
+    </g>
+    <g class="tree-node" data-id="petr_p" style="cursor:pointer;">
+      <rect x="997.0" y="525.0" width="186" height="78" rx="10" fill="#f2f7fc" stroke="#24476e" stroke-width="2.5" filter="url(#cardShadow)"/>
+      <rect x="997.0" y="525" width="5" height="78" rx="2" fill="#24476e"/>
+      <text x="1090.0" y="545.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Пётр Павлович</text>
+      <text x="1090.0" y="560.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Загоскин</text>
+      <text x="1090.0" y="578.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">? — 1921</text>
+      <text x="1090.0" y="593.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">губ. секретарь, Бугуруслан</text>
+    </g>
+    <g class="tree-node" data-id="elena_i" style="cursor:pointer;">
+      <rect x="1217.0" y="525.0" width="186" height="78" rx="10" fill="#fcfaf6" stroke="#c9bca7" stroke-width="1.3" filter="url(#cardShadow)"/>
+      
+      <text x="1310.0" y="545.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Елена Ивановна</text>
+      <text x="1310.0" y="560.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">(Загоскина)</text>
+      <text x="1310.0" y="578.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">1870–1952</text>
+      <text x="1310.0" y="593.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">супруга · 7 детей</text>
+    </g>
+    <g class="tree-node" data-id="ivan_d" style="cursor:pointer;">
+      <rect x="1517.0" y="525.0" width="186" height="78" rx="10" fill="#fcfaf6" stroke="#c9bca7" stroke-width="1.3" filter="url(#cardShadow)"/>
+      
+      <text x="1610.0" y="545.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Иван Александрович</text>
+      <text x="1610.0" y="560.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Денисов</text>
+      <text x="1610.0" y="578.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">? — 1910</text>
+      <text x="1610.0" y="593.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">крестьянин</text>
+    </g>
+    <g class="tree-node" data-id="anast_y" style="cursor:pointer;">
+      <rect x="1737.0" y="525.0" width="186" height="78" rx="10" fill="#fcfaf6" stroke="#c9bca7" stroke-width="1.3" filter="url(#cardShadow)"/>
+      
+      <text x="1830.0" y="545.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Александра Яковлевна</text>
+      <text x="1830.0" y="560.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Денисова</text>
+      <text x="1830.0" y="578.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">? — 1934</text>
+      <text x="1830.0" y="593.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">крестьянка</text>
+    </g>
+    <g class="tree-node" data-id="anast_b" style="cursor:pointer;">
+      <rect x="2017.0" y="525.0" width="186" height="78" rx="10" fill="#fcfaf6" stroke="#c9bca7" stroke-width="1.3" filter="url(#cardShadow)"/>
+      <text x="2110.0" y="545.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Анастасия Яковлевна</text>
+      <text x="2110.0" y="560.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Беляева</text>
+      <text x="2110.0" y="578.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">1869–1953</text>
+      <text x="2110.0" y="593.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">родная тётя · воспитание</text>
+    </g>
+    <g class="tree-node" data-id="alexey_b" style="cursor:pointer;">
+      <rect x="2237.0" y="525.0" width="186" height="78" rx="10" fill="#fcfaf6" stroke="#c9bca7" stroke-width="1.3" filter="url(#cardShadow)"/>
+      <text x="2330.0" y="545.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Алексей Иванович</text>
+      <text x="2330.0" y="560.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Беляев</text>
+      <text x="2330.0" y="578.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">—</text>
+      <text x="2330.0" y="593.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">муж тёти · воспитание</text>
+    </g>
+    <g class="tree-node" data-id="konst_p" style="cursor:pointer;">
+      <rect x="317.0" y="705.0" width="186" height="78" rx="10" fill="#ffffff" stroke="#8e9aa6" stroke-width="1.5" filter="url(#cardShadow)"/>
+      
+      <text x="410.0" y="725.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Константин Петрович</text>
+      <text x="410.0" y="740.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Загоскин</text>
+      <text x="410.0" y="758.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">1908 — ?</text>
+      <text x="410.0" y="773.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">подполковник · Курск</text>
+    </g>
+    <g class="tree-node" data-id="anna_z" style="cursor:pointer;">
+      <rect x="527.0" y="705.0" width="186" height="78" rx="10" fill="#fcfaf6" stroke="#c9bca7" stroke-width="1.3" filter="url(#cardShadow)"/>
+      
+      <text x="620.0" y="725.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Анна Андреевна</text>
+      <text x="620.0" y="740.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">(Захарова)</text>
+      <text x="620.0" y="758.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">род. 1911</text>
+      <text x="620.0" y="773.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">супруга</text>
+    </g>
+    <g class="tree-node" data-id="boris_p" style="cursor:pointer;">
+      <rect x="742.0" y="705.0" width="186" height="78" rx="10" fill="#ffffff" stroke="#8e9aa6" stroke-width="1.5" filter="url(#cardShadow)"/>
+      
+      <text x="835.0" y="725.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Борис Петрович</text>
+      <text x="835.0" y="740.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Загоскин</text>
+      <text x="835.0" y="758.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">даты уточняются</text>
+      <text x="835.0" y="773.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">сын Петра Павловича</text>
+    </g>
+    <g class="tree-node" data-id="val_p" style="cursor:pointer;">
+      <rect x="952.0" y="705.0" width="186" height="78" rx="10" fill="#ffffff" stroke="#8e9aa6" stroke-width="1.5" filter="url(#cardShadow)"/>
+      
+      <text x="1045.0" y="725.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Валентина Петровна</text>
+      <text x="1045.0" y="740.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Загоскина</text>
+      <text x="1045.0" y="758.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">даты уточняются</text>
+      <text x="1045.0" y="773.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">г. Куйбышев</text>
+    </g>
+    <g class="tree-node" data-id="mikhail_p" style="cursor:pointer;">
+      <rect x="1267.0" y="705.0" width="186" height="78" rx="10" fill="#f2f7fc" stroke="#24476e" stroke-width="2.5" filter="url(#cardShadow)"/>
+      <rect x="1267.0" y="705" width="5" height="78" rx="2" fill="#24476e"/>
+      <text x="1360.0" y="725.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Михаил Петрович</text>
+      <text x="1360.0" y="740.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Загоскин</text>
+      <text x="1360.0" y="758.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">1906–1975</text>
+      <text x="1360.0" y="773.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">гл. энергетик ЧТЗ, дир. ЧАМЗ</text>
+    </g>
+    <g class="tree-node" data-id="parask_i" style="cursor:pointer;">
+      <rect x="1507.0" y="705.0" width="186" height="78" rx="10" fill="#fcfaf6" stroke="#c9bca7" stroke-width="1.3" filter="url(#cardShadow)"/>
+      
+      <text x="1600.0" y="725.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Параскева Ивановна</text>
+      <text x="1600.0" y="740.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">(Денисова)</text>
+      <text x="1600.0" y="758.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">1905–1982</text>
+      <text x="1600.0" y="773.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">брак 26.10.1929, В. Устюг</text>
+    </g>
+    <g class="tree-node" data-id="vlad_k" style="cursor:pointer;">
+      <rect x="1837.0" y="705.0" width="186" height="78" rx="10" fill="#fcfaf6" stroke="#c9bca7" stroke-width="1.3" filter="url(#cardShadow)"/>
+      
+      <text x="1930.0" y="725.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Владимир Михайлович</text>
+      <text x="1930.0" y="740.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Крыжанов</text>
+      <text x="1930.0" y="758.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">1903–1976</text>
+      <text x="1930.0" y="773.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">старшина 30 гв. сд · Мелеуз → Чел.</text>
+    </g>
+    <g class="tree-node" data-id="maria_k" style="cursor:pointer;">
+      <rect x="2052.0" y="705.0" width="186" height="78" rx="10" fill="#fcfaf6" stroke="#c9bca7" stroke-width="1.3" filter="url(#cardShadow)"/>
+      
+      <text x="2145.0" y="725.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Мария Емельяновна</text>
+      <text x="2145.0" y="740.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Крыжанова</text>
+      <text x="2145.0" y="758.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">1907–2000</text>
+      <text x="2145.0" y="773.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">супруга</text>
+    </g>
+    <g class="tree-node" data-id="nik_k" style="cursor:pointer;">
+      <rect x="422.0" y="895.0" width="186" height="78" rx="10" fill="#ffffff" stroke="#8e9aa6" stroke-width="1.5" filter="url(#cardShadow)"/>
+      
+      <text x="515.0" y="915.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Николай</text>
+      <text x="515.0" y="930.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Загоскин</text>
+      <text x="515.0" y="948.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">род. 1929</text>
+      <text x="515.0" y="963.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">Курск · фотограф</text>
+    </g>
+    <g class="tree-node" data-id="dim_b" style="cursor:pointer;">
+      <rect x="742.0" y="895.0" width="186" height="78" rx="10" fill="#ffffff" stroke="#8e9aa6" stroke-width="1.5" filter="url(#cardShadow)"/>
+      
+      <text x="835.0" y="915.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Дим Борисович</text>
+      <text x="835.0" y="930.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Загоскин</text>
+      <text x="835.0" y="948.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">сын Бориса</text>
+      <text x="835.0" y="963.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">двоюродный брат</text>
+    </g>
+    <g class="tree-node" data-id="gal_tai" style="cursor:pointer;">
+      <rect x="952.0" y="895.0" width="186" height="78" rx="10" fill="#ffffff" stroke="#8e9aa6" stroke-width="1.5" filter="url(#cardShadow)"/>
+      
+      <text x="1045.0" y="915.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Галина и Таисия</text>
+      <text x="1045.0" y="930.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">(ветвь Валентины)</text>
+      <text x="1045.0" y="948.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">дочери Валентины</text>
+      <text x="1045.0" y="963.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">Куйбышев</text>
+    </g>
+    <g class="tree-node" data-id="viktor_m" style="cursor:pointer;">
+      <rect x="1187.0" y="895.0" width="186" height="78" rx="10" fill="#ffffff" stroke="#8e9aa6" stroke-width="1.5" filter="url(#cardShadow)"/>
+      
+      <text x="1280.0" y="915.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Виктор Михайлович</text>
+      <text x="1280.0" y="930.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Загоскин</text>
+      <text x="1280.0" y="948.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">1932–2014</text>
+      <text x="1280.0" y="963.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">старший сын · Челябинск</text>
+    </g>
+    <g class="tree-node" data-id="aleksey_m" style="cursor:pointer;">
+      <rect x="1487.0" y="895.0" width="186" height="78" rx="10" fill="#f2f7fc" stroke="#24476e" stroke-width="2.5" filter="url(#cardShadow)"/>
+      <rect x="1487.0" y="895" width="5" height="78" rx="2" fill="#24476e"/>
+      <text x="1580.0" y="915.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Алексей Михайлович</text>
+      <text x="1580.0" y="930.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Загоскин</text>
+      <text x="1580.0" y="948.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">1940–2023</text>
+      <text x="1580.0" y="963.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">майор милиции (ГАИ) · Челябинск</text>
+    </g>
+    <g class="tree-node" data-id="tatiana_k" style="cursor:pointer;">
+      <rect x="1747.0" y="895.0" width="186" height="78" rx="10" fill="#fcfaf6" stroke="#c9bca7" stroke-width="1.3" filter="url(#cardShadow)"/>
+      
+      <text x="1840.0" y="915.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Татьяна Владимировна</text>
+      <text x="1840.0" y="930.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">(Крыжанова)</text>
+      <text x="1840.0" y="948.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">род. 1939</text>
+      <text x="1840.0" y="963.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">супруга</text>
+    </g>
+    <g class="tree-node" data-id="irina_ch" style="cursor:pointer;">
+      <rect x="927.0" y="1085.0" width="186" height="78" rx="10" fill="#ffffff" stroke="#8e9aa6" stroke-width="1.5" filter="url(#cardShadow)"/>
+      
+      <text x="1020.0" y="1105.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Ирина Викторовна</text>
+      <text x="1020.0" y="1120.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Чеча (Загоскина)</text>
+      <text x="1020.0" y="1138.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">1956–2004</text>
+      <text x="1020.0" y="1153.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">дочери Юлия (1976), Анна (1981)</text>
+    </g>
+    <g class="tree-node" data-id="alex_a" style="cursor:pointer;">
+      <rect x="1147.0" y="1085.0" width="186" height="78" rx="10" fill="#ffffff" stroke="#8e9aa6" stroke-width="1.5" filter="url(#cardShadow)"/>
+      
+      <text x="1240.0" y="1105.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Александр Алексеевич</text>
+      <text x="1240.0" y="1120.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Загоскин</text>
+      <text x="1240.0" y="1138.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">род. 1961</text>
+      <text x="1240.0" y="1153.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">Челябинск</text>
+    </g>
+    <g class="tree-node" data-id="galina_b" style="cursor:pointer;">
+      <rect x="1352.0" y="1085.0" width="186" height="78" rx="10" fill="#fcfaf6" stroke="#c9bca7" stroke-width="1.3" filter="url(#cardShadow)"/>
+      
+      <text x="1445.0" y="1105.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Галина Анатольевна</text>
+      <text x="1445.0" y="1120.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">(Балезина)</text>
+      <text x="1445.0" y="1138.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">род. 1960</text>
+      <text x="1445.0" y="1153.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">супруга</text>
+    </g>
+    <g class="tree-node" data-id="viktor_a" style="cursor:pointer;">
+      <rect x="1577.0" y="1085.0" width="186" height="78" rx="10" fill="#f2f7fc" stroke="#24476e" stroke-width="2.5" filter="url(#cardShadow)"/>
+      <rect x="1577.0" y="1085" width="5" height="78" rx="2" fill="#24476e"/>
+      <text x="1670.0" y="1105.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Виктор Алексеевич</text>
+      <text x="1670.0" y="1120.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Загоскин</text>
+      <text x="1670.0" y="1138.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">род. 1968</text>
+      <text x="1670.0" y="1153.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">Челябинск · автор схемы</text>
+    </g>
+    <g class="tree-node" data-id="irina_p" style="cursor:pointer;">
+      <rect x="1782.0" y="1085.0" width="186" height="78" rx="10" fill="#fcfaf6" stroke="#c9bca7" stroke-width="1.3" filter="url(#cardShadow)"/>
+      
+      <text x="1875.0" y="1105.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Ирина Владимировна</text>
+      <text x="1875.0" y="1120.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Загоскина (Порохина)</text>
+      <text x="1875.0" y="1138.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">род. 1971</text>
+      <text x="1875.0" y="1153.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">супруга · мама Артёма</text>
+    </g>
+    <g class="tree-node" data-id="sergey_a" style="cursor:pointer;">
+      <rect x="2007.0" y="1085.0" width="186" height="78" rx="10" fill="#ffffff" stroke="#8e9aa6" stroke-width="1.5" filter="url(#cardShadow)"/>
+      
+      <text x="2100.0" y="1105.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Сергей Алексеевич</text>
+      <text x="2100.0" y="1120.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Загоскин</text>
+      <text x="2100.0" y="1138.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">род. 1968</text>
+      <text x="2100.0" y="1153.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">брат-близнец Виктора</text>
+    </g>
+    <g class="tree-node" data-id="irina_r" style="cursor:pointer;">
+      <rect x="2212.0" y="1085.0" width="186" height="78" rx="10" fill="#fcfaf6" stroke="#c9bca7" stroke-width="1.3" filter="url(#cardShadow)"/>
+      
+      <text x="2305.0" y="1105.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Ирина Викторовна</text>
+      <text x="2305.0" y="1120.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">(Рудакова)</text>
+      <text x="2305.0" y="1138.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">род. 1964</text>
+      <text x="2305.0" y="1153.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">супруга</text>
+    </g>
+    <g class="tree-node" data-id="ekat_a" style="cursor:pointer;">
+      <rect x="267.0" y="1275.0" width="186" height="78" rx="10" fill="#ffffff" stroke="#8e9aa6" stroke-width="1.5" filter="url(#cardShadow)"/>
+      
+      <text x="360.0" y="1295.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Екатерина</text>
+      <text x="360.0" y="1310.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Батура (Загоскина)</text>
+      <text x="360.0" y="1328.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">род. 1980</text>
+      <text x="360.0" y="1343.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">дочь Александра</text>
+    </g>
+    <g class="tree-node" data-id="andrey_b" style="cursor:pointer;">
+      <rect x="472.0" y="1275.0" width="186" height="78" rx="10" fill="#fcfaf6" stroke="#c9bca7" stroke-width="1.3" filter="url(#cardShadow)"/>
+      
+      <text x="565.0" y="1295.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Андрей</text>
+      <text x="565.0" y="1310.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Батура</text>
+      <text x="565.0" y="1328.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">—</text>
+      <text x="565.0" y="1343.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">супруг</text>
+    </g>
+    <g class="tree-node" data-id="olga_a" style="cursor:pointer;">
+      <rect x="697.0" y="1275.0" width="186" height="78" rx="10" fill="#ffffff" stroke="#8e9aa6" stroke-width="1.5" filter="url(#cardShadow)"/>
+      
+      <text x="790.0" y="1295.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Ольга</text>
+      <text x="790.0" y="1310.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Загоскина</text>
+      <text x="790.0" y="1328.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">род. 1984</text>
+      <text x="790.0" y="1343.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">дочь Александра</text>
+    </g>
+    <g class="tree-node" data-id="konst_e" style="cursor:pointer;">
+      <rect x="902.0" y="1275.0" width="186" height="78" rx="10" fill="#fcfaf6" stroke="#c9bca7" stroke-width="1.3" filter="url(#cardShadow)"/>
+      
+      <text x="995.0" y="1295.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Константин</text>
+      <text x="995.0" y="1310.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Ерахтин</text>
+      <text x="995.0" y="1328.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">род. 1994</text>
+      <text x="995.0" y="1343.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">супруг</text>
+    </g>
+    <g class="tree-node" data-id="anast_v" style="cursor:pointer;">
+      <rect x="1137.0" y="1275.0" width="186" height="78" rx="10" fill="#f2f7fc" stroke="#24476e" stroke-width="2.5" filter="url(#cardShadow)"/>
+      <rect x="1137.0" y="1275" width="5" height="78" rx="2" fill="#24476e"/>
+      <text x="1230.0" y="1295.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Анастасия</text>
+      <text x="1230.0" y="1310.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Загоскина</text>
+      <text x="1230.0" y="1328.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">род. 1991</text>
+      <text x="1230.0" y="1343.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">дочь Виктора</text>
+    </g>
+    <g class="tree-node" data-id="mikh_b" style="cursor:pointer;">
+      <rect x="1342.0" y="1275.0" width="186" height="78" rx="10" fill="#fcfaf6" stroke="#c9bca7" stroke-width="1.3" filter="url(#cardShadow)"/>
+      
+      <text x="1435.0" y="1295.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Михаил</text>
+      <text x="1435.0" y="1310.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Башкатов</text>
+      <text x="1435.0" y="1328.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">род. 1989</text>
+      <text x="1435.0" y="1343.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">супруг (2013–2018)</text>
+    </g>
+    <g class="tree-node" data-id="artem_v" style="cursor:pointer;">
+      <rect x="1577.0" y="1275.0" width="186" height="78" rx="10" fill="#f2f7fc" stroke="#24476e" stroke-width="2.5" filter="url(#cardShadow)"/>
+      <rect x="1577.0" y="1275" width="5" height="78" rx="2" fill="#24476e"/>
+      <text x="1670.0" y="1295.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Артём</text>
+      <text x="1670.0" y="1310.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Загоскин</text>
+      <text x="1670.0" y="1328.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">род. 2000</text>
+      <text x="1670.0" y="1343.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">сын Виктора и Ирины · СПб</text>
+    </g>
+    <g class="tree-node" data-id="marg_s" style="cursor:pointer;">
+      <rect x="1782.0" y="1275.0" width="186" height="78" rx="10" fill="#fcfaf6" stroke="#c9bca7" stroke-width="1.3" filter="url(#cardShadow)"/>
+      
+      <text x="1875.0" y="1295.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Маргарита</text>
+      <text x="1875.0" y="1310.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Санникова</text>
+      <text x="1875.0" y="1328.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">род. 1999</text>
+      <text x="1875.0" y="1343.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">свадьба 15.07.2026, СПб</text>
+    </g>
+    <g class="tree-node" data-id="evg_s" style="cursor:pointer;">
+      <rect x="1992.0" y="1275.0" width="186" height="78" rx="10" fill="#ffffff" stroke="#8e9aa6" stroke-width="1.5" filter="url(#cardShadow)"/>
+      
+      <text x="2085.0" y="1295.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Евгений</text>
+      <text x="2085.0" y="1310.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Загоскин</text>
+      <text x="2085.0" y="1328.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">род. 1995</text>
+      <text x="2085.0" y="1343.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">сын Сергея (близнец)</text>
+    </g>
+    <g class="tree-node" data-id="yar_s" style="cursor:pointer;">
+      <rect x="2197.0" y="1275.0" width="186" height="78" rx="10" fill="#ffffff" stroke="#8e9aa6" stroke-width="1.5" filter="url(#cardShadow)"/>
+      
+      <text x="2290.0" y="1295.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Ярослав</text>
+      <text x="2290.0" y="1310.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Загоскин</text>
+      <text x="2290.0" y="1328.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">род. 1995</text>
+      <text x="2290.0" y="1343.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">сын Сергея (близнец)</text>
+    </g>
+    <g class="tree-node" data-id="ekat_l" style="cursor:pointer;">
+      <rect x="2397.0" y="1275.0" width="186" height="78" rx="10" fill="#fcfaf6" stroke="#c9bca7" stroke-width="1.3" filter="url(#cardShadow)"/>
+      
+      <text x="2490.0" y="1295.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Екатерина</text>
+      <text x="2490.0" y="1310.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">(Лаптева)</text>
+      <text x="2490.0" y="1328.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">род. 1995</text>
+      <text x="2490.0" y="1343.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">супруга</text>
+    </g>
+    <g class="tree-node" data-id="ivan_b" style="cursor:pointer;">
+      <rect x="267.0" y="1465.0" width="186" height="78" rx="10" fill="#ffffff" stroke="#8e9aa6" stroke-width="1.5" filter="url(#cardShadow)"/>
+      
+      <text x="360.0" y="1485.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Иван</text>
+      <text x="360.0" y="1500.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Батура</text>
+      <text x="360.0" y="1518.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">род. 2013</text>
+      <text x="360.0" y="1533.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">правнук Алексея М.</text>
+    </g>
+    <g class="tree-node" data-id="arina_b" style="cursor:pointer;">
+      <rect x="472.0" y="1465.0" width="186" height="78" rx="10" fill="#ffffff" stroke="#8e9aa6" stroke-width="1.5" filter="url(#cardShadow)"/>
+      
+      <text x="565.0" y="1485.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Арина</text>
+      <text x="565.0" y="1500.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Батура</text>
+      <text x="565.0" y="1518.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">род. 2015</text>
+      <text x="565.0" y="1533.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">правнучка Алексея М.</text>
+    </g>
+    <g class="tree-node" data-id="miron_e" style="cursor:pointer;">
+      <rect x="697.0" y="1465.0" width="186" height="78" rx="10" fill="#ffffff" stroke="#8e9aa6" stroke-width="1.5" filter="url(#cardShadow)"/>
+      
+      <text x="790.0" y="1485.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Мирон</text>
+      <text x="790.0" y="1500.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Ерахтин</text>
+      <text x="790.0" y="1518.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">род. 2020</text>
+      <text x="790.0" y="1533.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">правнук (близнец)</text>
+    </g>
+    <g class="tree-node" data-id="veron_e" style="cursor:pointer;">
+      <rect x="902.0" y="1465.0" width="186" height="78" rx="10" fill="#ffffff" stroke="#8e9aa6" stroke-width="1.5" filter="url(#cardShadow)"/>
+      
+      <text x="995.0" y="1485.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Вероника</text>
+      <text x="995.0" y="1500.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Ерахтина</text>
+      <text x="995.0" y="1518.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">род. 2020</text>
+      <text x="995.0" y="1533.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">правнучка (близнец)</text>
+    </g>
+    <g class="tree-node" data-id="darya_b" style="cursor:pointer;">
+      <rect x="1239.0" y="1465.0" width="186" height="78" rx="10" fill="#f2f7fc" stroke="#24476e" stroke-width="2.5" filter="url(#cardShadow)"/>
+      <rect x="1239.0" y="1465" width="5" height="78" rx="2" fill="#24476e"/>
+      <text x="1332.0" y="1485.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Дарья</text>
+      <text x="1332.0" y="1500.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Башкатова</text>
+      <text x="1332.0" y="1518.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">род. 2015</text>
+      <text x="1332.0" y="1533.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">внучка Виктора А.</text>
+    </g>
+    <g class="tree-node" data-id="anna_z2" style="cursor:pointer;">
+      <rect x="2197.0" y="1465.0" width="186" height="78" rx="10" fill="#ffffff" stroke="#8e9aa6" stroke-width="1.5" filter="url(#cardShadow)"/>
+      
+      <text x="2290.0" y="1485.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Анна</text>
+      <text x="2290.0" y="1500.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Загоскина</text>
+      <text x="2290.0" y="1518.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">род. 2022</text>
+      <text x="2290.0" y="1533.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">правнучка Алексея М.</text>
+    </g>
+    <g class="tree-node" data-id="varv_z" style="cursor:pointer;">
+      <rect x="2397.0" y="1465.0" width="186" height="78" rx="10" fill="#ffffff" stroke="#8e9aa6" stroke-width="1.5" filter="url(#cardShadow)"/>
+      
+      <text x="2490.0" y="1485.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Варвара</text>
+      <text x="2490.0" y="1500.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Загоскина</text>
+      <text x="2490.0" y="1518.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">род. 2025</text>
+      <text x="2490.0" y="1533.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">правнучка Алексея М.</text>
+    </g>
+  </g>
+  <text x="56" y="1656" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="12">Источники: Ревизская сказка 1858 г. (ЦГАСО ф. 150), метрики ОГАОО и ГИА ЧР, Сенатские ведомости (1909, 1911), личные дела ОГАЧО (М.П. Загоскин), ЦАМО (К.П. Загоскин, В.М. Крыжанов) и ИЦ ГУ МВД по Челяб. обл. (А.М. Загоскин).</text>
+  <text x="2544" y="1656" text-anchor="end" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="12">Обновлено 22 декабря 2026 г.</text>
+</svg>
