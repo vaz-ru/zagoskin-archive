@@ -138,6 +138,8 @@
     <path d="M 1710.0 940.0 C 1710.0 1012.5, 1240.0 1012.5, 1240.0 1085.0" stroke="#9aa5b1" stroke-width="1.7"/>
     <path d="M 1710.0 940.0 C 1710.0 1012.5, 1670.0 1012.5, 1670.0 1085.0" stroke="#24476e" stroke-width="2.8"/>
     <path d="M 1710.0 940.0 C 1710.0 1012.5, 2100.0 1012.5, 2100.0 1085.0" stroke="#9aa5b1" stroke-width="1.7"/>
+    <path d="M 1020.0 1163.0 L 1020.0 1192.0 L 42.0 1192.0 L 42.0 1345.0 L 56.0 1345.0" fill="none" stroke="#9aa5b1" stroke-width="1.6"/>
+    <path d="M 42.0 1277.0 L 56.0 1277.0" fill="none" stroke="#9aa5b1" stroke-width="1.6"/>
     <path d="M 1342.5 1130.0 C 1342.5 1202.5, 360.0 1202.5, 360.0 1275.0" stroke="#9aa5b1" stroke-width="1.7"/>
     <path d="M 1342.5 1130.0 C 1342.5 1202.5, 790.0 1202.5, 790.0 1275.0" stroke="#9aa5b1" stroke-width="1.7"/>
     <path d="M 1670.0 1163.0 C 1670.0 1219.0, 1230.0 1219.0, 1230.0 1275.0" stroke="#24476e" stroke-width="2.8"/>
@@ -468,6 +470,18 @@
       <text x="2305.0" y="1120.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">(Рудакова)</text>
       <text x="2305.0" y="1138.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">род. 1964</text>
       <text x="2305.0" y="1153.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10.5">супруга</text>
+    </g>
+    <g class="tree-node" data-id="yulia_ch" style="cursor:pointer;">
+      <rect x="56.0" y="1248.0" width="186" height="58" rx="10" fill="#ffffff" stroke="#8e9aa6" stroke-width="1.5" filter="url(#cardShadow)"/>
+      <text x="149.0" y="1267.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="700">Юлия Чеча</text>
+      <text x="149.0" y="1284.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">род. 1976</text>
+      <text x="149.0" y="1298.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10">дочь Ирины В. · Челябинск</text>
+    </g>
+    <g class="tree-node" data-id="anna_ch" style="cursor:pointer;">
+      <rect x="56.0" y="1316.0" width="186" height="58" rx="10" fill="#ffffff" stroke="#8e9aa6" stroke-width="1.5" filter="url(#cardShadow)"/>
+      <text x="149.0" y="1335.0" text-anchor="middle" fill="#1e2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="700">Анна Чеча</text>
+      <text x="149.0" y="1352.0" text-anchor="middle" fill="#8b3a2b" font-family="Georgia, serif" font-size="11.5" font-weight="700">род. 1981</text>
+      <text x="149.0" y="1366.0" text-anchor="middle" fill="#5c636a" font-family="-apple-system, sans-serif" font-size="10">дочь Ирины В. · Челябинск</text>
     </g>
     <g class="tree-node" data-id="ekat_a" style="cursor:pointer;">
       <rect x="267.0" y="1275.0" width="186" height="78" rx="10" fill="#ffffff" stroke="#8e9aa6" stroke-width="1.5" filter="url(#cardShadow)"/>
