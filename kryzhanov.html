@@ -1,0 +1,1927 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Крыжановы и Капелины — семейный архив</title>
+<style>
+  :root {
+    --bg: #f8f5ef;
+    --surface: #ffffff;
+    --surface-warm: #f2ece1;
+    --ink: #1e2328;
+    --muted: #5c636a;
+    --border: #dfd6c7;
+    --accent: #8b3a2b;
+    --accent-soft: #f7eae6;
+    --navy: #24476e;
+    --navy-soft: #e9f0f8;
+    --gold: #a67c2e;
+    --gold-soft: #fbf4e4;
+    --green: #2c6648;
+    --green-soft: #e7f3ec;
+    --shadow: 0 8px 28px rgba(30, 35, 40, 0.06);
+    --radius: 14px;
+  }
+
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, .serif {
+    font-family: Georgia, "Times New Roman", "PT Serif", serif;
+    letter-spacing: -0.01em;
+  }
+
+  /* Hero Header */
+  .hero {
+    background: linear-gradient(135deg, #1d2b3a 0%, #2b3f54 55%, #4a2a24 100%);
+    color: #faf7f2;
+    padding: 44px 24px 36px;
+    border-bottom: 4px solid var(--gold);
+  }
+  .hero-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+  }
+  .hero-kicker {
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    font-size: 12px;
+    color: #e4c995;
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+  .hero h1 {
+    margin: 0 0 10px;
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 700;
+    line-height: 1.15;
+  }
+  .hero-sub {
+    max-width: 780px;
+    color: #dce3ea;
+    font-size: 16px;
+    margin: 0 0 26px;
+  }
+  .stats-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    max-width: 920px;
+  }
+  .stat-card {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 10px;
+    padding: 12px 16px;
+    backdrop-filter: blur(4px);
+  }
+  .stat-val {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #f4dca8;
+  }
+  .stat-lbl {
+    font-size: 12px;
+    color: #d0dae4;
+    margin-top: 2px;
+  }
+
+  /* Sticky Navigation */
+  .nav-wrap {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: rgba(248, 245, 239, 0.94);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 10px 24px;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .tabs {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .tab-btn {
+    border: 1px solid transparent;
+    background: transparent;
+    color: var(--muted);
+    padding: 8px 14px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.18s ease;
+  }
+  .tab-btn:hover {
+    color: var(--ink);
+    background: var(--surface-warm);
+  }
+  .tab-btn.active {
+    background: var(--navy);
+    color: #fff;
+    box-shadow: 0 2px 8px rgba(36, 71, 110, 0.25);
+  }
+  .search-box {
+    display: flex;
+    align-items: center;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 5px 14px;
+    min-width: 230px;
+  }
+  .search-box input {
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 14px;
+    width: 100%;
+    color: var(--ink);
+  }
+
+  /* Main Container */
+  main {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 28px 24px 64px;
+  }
+  .view { display: none; }
+  .view.active { display: block; animation: fadeIn 0.22s ease; }
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .section-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 16px;
+    margin-bottom: 22px;
+  }
+  .section-head h2 {
+    margin: 0 0 4px;
+    font-size: 26px;
+    color: var(--ink);
+  }
+  .section-head p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 14px;
+  }
+
+  /* Filter Pills */
+  .filters {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .pill {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    padding: 6px 13px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .pill:hover { border-color: var(--navy); }
+  .pill.active {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+  }
+
+  /* Badges */
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 3px 9px;
+    border-radius: 999px;
+  }
+  .badge-confirmed { background: var(--green-soft); color: var(--green); }
+  .badge-hypothesis { background: var(--gold-soft); color: #8a6116; }
+  .badge-task { background: var(--accent-soft); color: var(--accent); }
+  .badge-era { background: var(--navy-soft); color: var(--navy); }
+
+  /* Timeline Roadmap */
+  .timeline {
+    position: relative;
+    padding-left: 34px;
+  }
+  .timeline::before {
+    content: "";
+    position: absolute;
+    left: 11px;
+    top: 8px;
+    bottom: 8px;
+    width: 3px;
+    background: linear-gradient(180deg, var(--accent), var(--navy), var(--gold));
+    border-radius: 2px;
+  }
+  .era-divider {
+    position: relative;
+    margin: 30px 0 16px;
+    padding: 10px 18px;
+    background: var(--surface-warm);
+    border-left: 4px solid var(--navy);
+    border-radius: 0 10px 10px 0;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--navy);
+  }
+  .era-divider:first-child { margin-top: 0; }
+  .milestone {
+    position: relative;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 22px;
+    margin-bottom: 16px;
+    box-shadow: var(--shadow);
+    transition: transform 0.15s ease, border-color 0.15s ease;
+  }
+  .milestone:hover {
+    border-color: #c5b69e;
+    transform: translateY(-1px);
+  }
+  .milestone::before {
+    content: "";
+    position: absolute;
+    left: -30px;
+    top: 22px;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background: var(--surface);
+    border: 3px solid var(--navy);
+    box-shadow: 0 0 0 3px var(--bg);
+  }
+  .milestone.status-hypothesis::before { border-color: var(--gold); }
+  .milestone.status-task::before { border-color: var(--accent); }
+  .milestone-top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+  }
+  .milestone-year {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--accent);
+  }
+  .milestone h3 {
+    margin: 0 0 6px;
+    font-size: 18px;
+  }
+  .milestone p {
+    margin: 0 0 10px;
+    color: #32383e;
+    font-size: 14.5px;
+  }
+  .milestone-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .doc-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 10px;
+    border-radius: 8px;
+    background: var(--navy-soft);
+    color: var(--navy);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 12.5px;
+    cursor: pointer;
+    border: none;
+  }
+  .doc-chip:hover { background: #d6e4f3; }
+  .doc-chip.pdf-chip {
+    background: var(--accent-soft);
+    color: var(--accent);
+  }
+  .doc-chip.pdf-chip:hover { background: #efd7d0; }
+
+  /* Interactive Tree by Generations */
+  .gen-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  .gen-row {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 20px;
+    box-shadow: var(--shadow);
+  }
+  .gen-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 1px dashed var(--border);
+  }
+  .gen-title {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--navy);
+  }
+  .gen-years {
+    font-size: 12.5px;
+    color: var(--muted);
+    font-weight: 600;
+  }
+  .person-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 12px;
+  }
+  .person-card {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px 14px;
+    background: #fcfaf6;
+    cursor: pointer;
+    transition: all 0.16s ease;
+    position: relative;
+  }
+  .person-card:hover {
+    border-color: var(--navy);
+    background: #fff;
+    box-shadow: 0 4px 14px rgba(36, 71, 110, 0.1);
+  }
+  .person-card.direct {
+    border-left: 4px solid var(--navy);
+    background: #f5f9fd;
+  }
+  .person-card.hypothesis {
+    border-left: 4px dashed var(--gold);
+    background: #fdf9ef;
+  }
+  .person-name {
+    font-weight: 700;
+    font-size: 14.5px;
+    color: var(--ink);
+    margin-bottom: 3px;
+  }
+  .person-dates {
+    font-size: 12.5px;
+    color: var(--accent);
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+  .person-role {
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  /* Geography Route Map */
+  .geo-layout {
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    gap: 20px;
+    align-items: start;
+  }
+  @media (max-width: 900px) {
+    .geo-layout { grid-template-columns: 1fr; }
+  }
+  .map-panel {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px;
+    box-shadow: var(--shadow);
+  }
+  .map-svg {
+    width: 100%;
+    height: auto;
+    display: block;
+    background: radial-gradient(circle at 50% 45%, #fbf8f1 0%, #efe7d8 100%);
+    border-radius: 10px;
+    border: 1px solid var(--border);
+  }
+  .city-node { cursor: pointer; }
+  .city-node circle { transition: r 0.18s ease, fill 0.18s ease; }
+  .city-node:hover circle { r: 12; }
+  .city-detail {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 22px;
+    box-shadow: var(--shadow);
+  }
+  .city-list-btns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 16px;
+  }
+
+  /* Archive Gallery */
+  .archive-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+  }
+  .archive-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.16s ease;
+  }
+  .archive-card:hover { transform: translateY(-2px); }
+  .archive-thumb {
+    height: 170px;
+    background: #23272c;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+  }
+  .archive-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.92;
+    transition: transform 0.25s ease, opacity 0.2s;
+  }
+  .archive-thumb:hover img { transform: scale(1.04); opacity: 1; }
+  .archive-thumb-pdf {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    background: linear-gradient(135deg, #273749 0%, #4b2d26 100%);
+    color: #faf7f2;
+    text-decoration: none;
+    padding: 18px;
+    text-align: center;
+  }
+  .archive-thumb-pdf:hover {
+    background: linear-gradient(135deg, #2e4359 0%, #5e362d 100%);
+  }
+  .pdf-badge {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 6px;
+    background: rgba(244, 220, 168, 0.18);
+    border: 1px solid rgba(244, 220, 168, 0.45);
+    color: #f4dca8;
+  }
+  .pdf-folder-label {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #fff;
+    margin-top: 4px;
+  }
+  .pdf-pages-label {
+    font-size: 12px;
+    color: #d6dfe8;
+  }
+  .archive-year-tag {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: rgba(29, 43, 58, 0.88);
+    color: #f4dca8;
+    font-family: Georgia, serif;
+    font-weight: 700;
+    font-size: 13px;
+    padding: 3px 10px;
+    border-radius: 6px;
+  }
+  .archive-body {
+    padding: 14px 16px 16px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+  .archive-title {
+    font-weight: 700;
+    font-size: 15px;
+    margin: 0 0 6px;
+  }
+  .archive-desc {
+    font-size: 13px;
+    color: var(--muted);
+    margin: 0 0 12px;
+    flex: 1;
+  }
+  .archive-cipher {
+    font-size: 12px;
+    color: var(--navy);
+    background: var(--navy-soft);
+    padding: 4px 8px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  /* Research Roadmap Checklist */
+  .progress-wrap {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 22px;
+    margin-bottom: 20px;
+    box-shadow: var(--shadow);
+  }
+  .progress-bar-bg {
+    height: 10px;
+    background: var(--surface-warm);
+    border-radius: 999px;
+    overflow: hidden;
+    margin-top: 10px;
+  }
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--navy), var(--green));
+    width: 0%;
+    transition: width 0.25s ease;
+  }
+  .task-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px 20px;
+    margin-bottom: 12px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    box-shadow: var(--shadow);
+  }
+  .task-card.done {
+    opacity: 0.72;
+    background: #f5f9f6;
+  }
+  .task-card input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    margin-top: 2px;
+    accent-color: var(--green);
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .task-content h3 {
+    margin: 0 0 4px;
+    font-size: 16px;
+  }
+  .task-card.done h3 { text-decoration: line-through; }
+  .task-content p {
+    margin: 0 0 8px;
+    font-size: 14px;
+    color: var(--muted);
+  }
+
+  /* Modal & Lightbox */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 22, 30, 0.78);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 100;
+    padding: 20px;
+  }
+  .modal-backdrop.open { display: flex; }
+  .modal-box {
+    background: var(--surface);
+    border-radius: 16px;
+    max-width: 640px;
+    width: 100%;
+    max-height: 88vh;
+    overflow-y: auto;
+    padding: 26px;
+    position: relative;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+  }
+  .lightbox-box {
+    background: #14181d;
+    color: #f4f1ea;
+    border-radius: 14px;
+    max-width: 94vw;
+    max-height: 92vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55);
+  }
+  .lightbox-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 18px;
+    background: #1d232a;
+    border-bottom: 1px solid #303942;
+  }
+  .lightbox-img-wrap {
+    overflow: auto;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 16px;
+    max-height: calc(92vh - 58px);
+  }
+  .lightbox-img-wrap img {
+    max-width: 100%;
+    height: auto;
+    transition: transform 0.2s ease;
+    transform-origin: top center;
+  }
+  .close-btn {
+    border: none;
+    background: var(--surface-warm);
+    color: var(--ink);
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    font-size: 18px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .lightbox-bar .close-btn {
+    background: #303942;
+    color: #fff;
+  }
+  .empty-state {
+    text-align: center;
+    padding: 40px 20px;
+    color: var(--muted);
+    background: var(--surface);
+    border: 1px dashed var(--border);
+    border-radius: var(--radius);
+  }
+  footer {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 20px 24px 40px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 13px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  /* Voices of the Era (Quotes in Timeline & Geo) */
+  .voice-quote {
+    margin: 12px 0 12px;
+    padding: 11px 15px;
+    background: #fbf7ee;
+    border-left: 3px solid var(--gold);
+    border-radius: 0 10px 10px 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-style: italic;
+    font-size: 14px;
+    color: #2f2a24;
+  }
+  .voice-quote-src {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-top: 6px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-style: normal;
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  /* Letters Live Dialogue View */
+  .chapter-banner {
+    margin: 26px 0 14px;
+    padding: 12px 18px;
+    background: var(--surface-warm);
+    border-left: 4px solid var(--accent);
+    border-radius: 0 12px 12px 0;
+  }
+  .chapter-banner:first-child { margin-top: 0; }
+  .chapter-banner h3 {
+    margin: 0 0 2px;
+    font-size: 18px;
+    color: var(--ink);
+  }
+  .chapter-banner p {
+    margin: 0;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .letters-feed {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 12px;
+  }
+  .letter-card {
+    max-width: 82%;
+    background: #fffdf8;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px 20px;
+    box-shadow: var(--shadow);
+    position: relative;
+  }
+  @media (max-width: 720px) {
+    .letter-card { max-width: 100%; }
+  }
+  .letter-card.from-mikhail {
+    align-self: flex-start;
+    border-left: 4px solid var(--navy);
+    background: #f7fafd;
+  }
+  .letter-card.from-panya {
+    align-self: flex-end;
+    border-right: 4px solid var(--accent);
+    background: #fdf8f5;
+  }
+  .letter-card.from-family {
+    align-self: center;
+    border-left: 4px solid var(--gold);
+    background: #fdfaf2;
+    max-width: 88%;
+  }
+  .letter-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+  .letter-sender {
+    font-weight: 700;
+    font-size: 14px;
+    color: var(--navy);
+  }
+  .letter-card.from-panya .letter-sender { color: var(--accent); }
+  .letter-card.from-family .letter-sender { color: #8a6116; }
+  .letter-stamp {
+    font-size: 12px;
+    color: var(--muted);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    background: rgba(30, 35, 40, 0.05);
+    padding: 2px 8px;
+    border-radius: 6px;
+  }
+  .letter-excerpt {
+    font-family: Georgia, "Times New Roman", serif;
+    font-style: italic;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #26221e;
+    margin: 8px 0 10px;
+    padding-left: 12px;
+    border-left: 2px solid #d9cbb6;
+  }
+  .letter-context {
+    font-size: 13.5px;
+    color: var(--muted);
+    margin: 0 0 12px;
+  }
+  .letter-foot {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+  .diary-note-box {
+    margin: 20px 0 28px;
+    padding: 15px 20px;
+    background: #fbf4e4;
+    border: 1px solid #e6d3a7;
+    border-radius: var(--radius);
+    font-size: 14px;
+    color: #3b3120;
+  }
+  .letter-catalog {
+    margin-top: 28px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 22px;
+    box-shadow: var(--shadow);
+  }
+  .letter-catalog summary {
+    cursor: pointer;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--navy);
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .letter-catalog summary::-webkit-details-marker { display: none; }
+  .letter-catalog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(185px, 1fr));
+    gap: 10px;
+    margin-top: 16px;
+  }
+  .letter-file-link {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    padding: 10px 12px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: #fcfaf6;
+    text-decoration: none;
+    color: var(--ink);
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 0.15s ease;
+  }
+  .letter-file-link:hover {
+    border-color: var(--accent);
+    background: #fff;
+    transform: translateY(-1px);
+  }
+  .letter-file-link.featured {
+    border-left: 3px solid var(--accent);
+    background: #fdf8f5;
+  }
+  .letter-file-sub {
+    font-size: 11.5px;
+    font-weight: 500;
+    color: var(--muted);
+  }
+</style>
+
+
+<style>
+  .tab-btn.nav-link-out {
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    color: var(--navy);
+    background: var(--navy-soft);
+    border: 1px solid #d1dfef;
+  }
+  .tab-btn.nav-link-out:hover {
+    background: #d8e5f3;
+    color: #16304d;
+  }
+  .callout-status {
+    background: var(--gold-soft);
+    border: 1px solid #e6cfa0;
+    border-left: 5px solid var(--gold);
+    border-radius: var(--radius);
+    padding: 16px 20px;
+    margin-bottom: 22px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: var(--shadow);
+  }
+  .callout-status strong { color: #5b4110; }
+  .table-wrap {
+    overflow-x: auto;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    margin: 12px 0 24px;
+  }
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.5px;
+  }
+  table.data-table th {
+    text-align: left;
+    background: var(--surface-warm);
+    color: var(--ink);
+    font-weight: 600;
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--border);
+    white-space: nowrap;
+  }
+  table.data-table td {
+    padding: 9px 14px;
+    border-bottom: 1px solid #ede5d8;
+    vertical-align: top;
+  }
+  table.data-table tr:last-child td { border-bottom: none; }
+  table.data-table tr:hover td { background: #fcfaf6; }
+  .geo-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 16px;
+  }
+  .geo-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 20px;
+    box-shadow: var(--shadow);
+    border-top: 4px solid var(--navy);
+  }
+  .geo-card.origin { border-top-color: var(--accent); }
+  .geo-card.war { border-top-color: var(--gold); }
+  .geo-card.now { border-top-color: var(--green); }
+  .geo-card h3 { margin: 0 0 6px; font-size: 18px; }
+  .geo-sub { font-size: 12.5px; color: var(--muted); margin-bottom: 10px; }
+  .geo-card p { font-size: 14px; margin: 0; line-height: 1.5; }
+  .sub-h { font-size: 20px; margin: 22px 0 8px; color: var(--ink); }
+  .muted-note { font-size: 13px; color: var(--muted); margin: 4px 0 12px; }
+  .doc-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  .badge-neg {
+    display: inline-flex;
+    align-items: center;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: #efedee;
+    color: #5c575a;
+    border: 1px solid #dad5d8;
+  }
+</style>
+
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-kicker">Семейный архив · Материнская линия</div>
+    <h1>Крыжановы и Капелины</h1>
+    <p class="hero-sub">
+      От с. Ребровка Пензенской губернии и с. Перелаз (Савельевка) Самарской губернии — через с. Быков Отрог, Мелеуз, Бухару и фронты Великой Отечественной войны — к Челябинску и семье Загоскиных.
+    </p>
+    <div class="stats-row">
+      <div class="stat-card">
+        <div class="stat-val">1858–2026</div>
+        <div class="stat-lbl">Хронологический охват</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-val">5 поколений</div>
+        <div class="stat-lbl">От Николая Крыжанова до наших дней</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-val">7 документов</div>
+        <div class="stat-lbl">Папка KryzhanovVM (JPG и PDF)</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-val">4 региона</div>
+        <div class="stat-lbl">Пензенская → Самарская → Башкирия → Урал</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="nav-wrap">
+  <div class="nav-inner">
+    <nav class="tabs" role="tablist">
+      <a class="tab-btn nav-link-out" href="index.html">← Загоскины</a>
+      <button class="tab-btn active" data-view="roadmap">Хронология</button>
+      <button class="tab-btn" data-view="tree">Поколения</button>
+      <button class="tab-btn" data-view="archive">Документы (7)</button>
+      <button class="tab-btn" data-view="geo">География</button>
+      <button class="tab-btn" data-view="plan">План и находки</button>
+      <a class="tab-btn nav-link-out" href="zagoskin_tree.html" target="_blank" rel="noopener">Древо SVG</a>
+    </nav>
+    <div class="search-box">
+      <input type="search" id="globalSearch" placeholder="Поиск по имени, году, месту...">
+    </div>
+  </div>
+</div>
+
+<main>
+  <!-- VIEW 1: TIMELINE -->
+  <section id="view-roadmap" class="view active">
+    <div class="section-head">
+      <div>
+        <h2>Хронология линии Крыжановых</h2>
+        <p>Ключевые события, архивные вехи и подтверждённые факты от ревизской сказки 1858 г. до современности.</p>
+      </div>
+      <div class="filters" id="roadmapFilters">
+        <button class="pill active" data-filter="all">Все вехи</button>
+        <button class="pill" data-filter="confirmed">Подтверждено</button>
+        <button class="pill" data-filter="hypothesis">В работе</button>
+      </div>
+    </div>
+    <div class="timeline" id="timelineContainer"></div>
+  </section>
+
+  <!-- VIEW 2: GENERATIONS -->
+  <section id="view-tree" class="view">
+    <div class="section-head">
+      <div>
+        <h2>Поколения Крыжановых и Капелиных</h2>
+        <p>Нажмите на карточку персоны, чтобы открыть биографические сведения и архивные привязки. Синей полосой выделена прямая ветка.</p>
+      </div>
+    </div>
+    <div class="gen-list" id="treeContainer"></div>
+  </section>
+
+  <!-- VIEW 3: ARCHIVE DOCUMENTS -->
+  <section id="view-archive" class="view">
+    <div class="section-head">
+      <div>
+        <h2>Оцифрованные документы (KryzhanovVM)</h2>
+        <p>Семь первичных документов: метрическая запись о венчании 1900 г., трудовая книжка, военные карточки и справка о ранении. Изображения открываются с масштабированием, PDF — в новой вкладке.</p>
+      </div>
+      <div class="filters" id="archiveFilters">
+        <button class="pill active" data-cat="all">Все (7)</button>
+        <button class="pill" data-cat="metrics">Метрика 1900 (1)</button>
+        <button class="pill" data-cat="military">Военные 1941–1944 (5)</button>
+        <button class="pill" data-cat="work">Трудовая книжка (1)</button>
+      </div>
+    </div>
+    <div class="archive-grid" id="archiveContainer"></div>
+  </section>
+
+  <!-- VIEW 4: GEOGRAPHY -->
+  <section id="view-geo" class="view">
+    <div class="section-head">
+      <div>
+        <h2>География рода</h2>
+        <p>Населённые пункты, связанные с линией Крыжановых и Капелиных с середины XIX до XXI века.</p>
+      </div>
+    </div>
+    <div class="geo-cards-grid" id="geoContainer"></div>
+  </section>
+
+  <!-- VIEW 5: PLAN & FINDINGS -->
+  <section id="view-plan" class="view">
+    <div class="section-head">
+      <div>
+        <h2>План поисков и архивные находки</h2>
+        <p>Текущий статус запроса в Пензенский архив, кандидаты из 10-й ревизии с. Ребровка (1858 г.) и результаты уже проверенных дел.</p>
+      </div>
+    </div>
+
+    <div class="callout-status">
+      <div>
+        <strong>Запрос в ГБУ «ГАПО» (Пенза) принят в работу</strong>
+        <div class="muted-note" style="margin:4px 0 0;">Поиск записи о рождении Михаила Николаевича Крыжанова (~1873 г.р.) и проверка Павла Даниловича Крыжанова (~1887 г.р.) по метрическим книгам с. Ребровка (<code>ф. 182, оп. 1Б</code>).</div>
+      </div>
+      <span class="badge badge-hypothesis">Срок ответа: до 3 месяцев</span>
+    </div>
+
+    <h3 class="sub-h">Кандидаты в 10-й ревизии с. Ребровка (1858 г., ГАПО, ф. 60, оп. 4, д. 410)</h3>
+    <p class="muted-note">Фокина часть села: <code>№ 197</code> (Г. Е. Фокина — 42 м.п., 40 ж.п., дворы 1–9) и <code>№ 199</code> (малолетние дочери Н. А. Фокина, опекунша Г. Е. Фокина — 95 м.п., 111 ж.п., дворы 1–25 + дворовые № 26). Итого: 137 душ м.п. Крестьянские фамилии в ревизии не указаны.</p>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Целевой отец</th>
+            <th>Имя в ревизии 1858 г.</th>
+            <th>Часть / двор</th>
+            <th>Возраст (1858 → 1873)</th>
+            <th>Примечание</th>
+          </tr>
+        </thead>
+        <tbody id="candidatesTable"></tbody>
+      </table>
+    </div>
+
+    <h3 class="sub-h">Проверенные дела и дальнейшие шаги</h3>
+    <div id="planContainer"></div>
+  </section>
+</main>
+
+<footer>
+  <div>Крыжановы и Капелины · Часть семейного архива Загоскиных · Обновлено 29 декабря 2026 г.</div>
+  <div>Источники: ОГУ ГАСО (ф. 637, оп. 7), ЦГАСО (ф. 150, оп. 1, д. 157-а, 157-б), ГАПО (ф. 60, оп. 4, д. 410; ф. 158, оп. 3, д. 2682), ЦАМО (ВМД), Память народа, папка <code>KryzhanovVM</code></div>
+</footer>
+
+<!-- PERSON MODAL -->
+<div class="modal-backdrop" id="personModal">
+  <div class="modal-box">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;">
+      <div>
+        <div id="pmBadge" style="margin-bottom:6px;"></div>
+        <h2 id="pmName" style="margin:0 0 4px;font-size:24px;"></h2>
+        <div id="pmDates" style="color:var(--accent);font-weight:700;font-size:14px;"></div>
+      </div>
+      <button class="close-btn" id="pmClose" aria-label="Закрыть">&times;</button>
+    </div>
+    <div id="pmBody" style="margin-top:16px;font-size:14.5px;color:#2c3238;"></div>
+  </div>
+</div>
+
+<!-- DOCUMENT LIGHTBOX -->
+<div class="modal-backdrop" id="docLightbox">
+  <div class="lightbox-box">
+    <div class="lightbox-bar">
+      <div>
+        <strong id="lbTitle" class="serif" style="font-size:16px;"></strong>
+        <div id="lbMeta" style="font-size:12px;color:#b8c2cc;"></div>
+      </div>
+      <div style="display:flex;gap:8px;align-items:center;">
+        <button class="pill" id="lbZoomOut" style="padding:4px 10px;">−</button>
+        <button class="pill" id="lbZoomReset" style="padding:4px 10px;">100%</button>
+        <button class="pill" id="lbZoomIn" style="padding:4px 10px;">+</button>
+        <a id="lbOpenRaw" class="doc-chip" href="#" target="_blank" rel="noopener">Открыть файл</a>
+        <button class="close-btn" id="lbClose" aria-label="Закрыть">&times;</button>
+      </div>
+    </div>
+    <div class="lightbox-img-wrap">
+      <img id="lbImg" src="" alt="Архивный скан">
+    </div>
+  </div>
+</div>
+
+<script>
+const DOCS = [
+  {
+    id: "vm_marr_1900",
+    cat: "metrics",
+    kind: "img",
+    date: "11.10.1900",
+    shortLabel: "Брак родителей (1900)",
+    title: "Венчание Михаила Николаевича Крыжанова и Акилины Ильиничны",
+    cipher: "ОГУ ГАСО, ф. 637, оп. 7 · с. Быков Отрог, запись № 17",
+    file: "KryzhanovVM/Брак_Крыжанова_МН_1900.jpg",
+    desc: "Жених (27 лет, ок. 1873 г.р.): Пензенской губ., Городищенского уезда, Казарской вол., с. Ребровки из крестьян рядовой Михаил Николаев Крыжанов. Невеста (18 лет, ок. 1882 г.р.): Самарской губ., Николаевского уезда, с. Перелаз (Савельевка), дочь крестьянина Илии Григорьева — Акилина Ильина Капелина (вариант чтения: Капешина; в семье «Калина»)."
+  },
+  {
+    id: "vm_spravka",
+    cat: "military",
+    kind: "img",
+    date: "1943",
+    shortLabel: "Справка о ранении",
+    title: "Архивная справка о ранении старшины В. М. Крыжанова",
+    cipher: "Филиал ЦАМО (ВМД, СПб) · ИБ № 229 ЭГ 3550",
+    file: "KryzhanovVM/Крыжанов ВМ справка.jpg",
+    desc: "Старшина 94-го гв. стрелкового полка 30-й гв. стрелковой дивизии В. М. Крыжанов (1903 г.р.) 21.03.1943 получил сквозное пулевое ранение левого предплечья. Этапы эвакуации: ПМП → 29 ОМСБ → ППГ 179 → ЭГ 3550 (Стерлитамак, 12.04–15.06.1943). Адрес родных: пос. Мелеуз, ул. Центральная, 60."
+  },
+  {
+    id: "vm_1941",
+    cat: "military",
+    kind: "pdf",
+    date: "29.08.1941",
+    pages: "5 стр.",
+    shortLabel: "Призыв Мелеуз 1941",
+    title: "Призыв Мелеузовским РВК (29.08.1941)",
+    cipher: "Память народа · Отдел ВК по г. Мелеуз, д. 11006546",
+    file: "KryzhanovVM/КрыжановВМ-1941.pdf",
+    desc: "Рядовой В. М. Крыжанов (1903 г.р., б/п, ВУС № 1, пос. Мелеуз) призван 29.08.1941 и направлен в 6-ю запасную стрелковую бригаду (6 збс)."
+  },
+  {
+    id: "vm_1942",
+    cat: "military",
+    kind: "pdf",
+    date: "24.03.1942",
+    pages: "5 стр.",
+    shortLabel: "Призыв Ишимбай 1942",
+    title: "Призыв Ишимбайским ГВК (24.03.1942)",
+    cipher: "Память народа · Отдел ВК по г. Ишимбай, д. 11007137",
+    file: "KryzhanovVM/КрыжановВМ-1942.pdf",
+    desc: "Запись № 159: В. М. Крыжанов (1903 г.р., ВУС № 1, звание МНС — младший начсостав, образование 9 классов) направлен 24.03.1942 в 27-й запасной полк (27 зп)."
+  },
+  {
+    id: "vm_1944",
+    cat: "military",
+    kind: "pdf",
+    date: "15.02.1944",
+    pages: "5 стр.",
+    shortLabel: "Направление 1944",
+    title: "Направление из госпиталя в Уфимский ВПП (15.02.1944)",
+    cipher: "Память народа · Отдел ВК по г. Стерлитамак, д. 11007221",
+    file: "KryzhanovVM/КрыжановВМ-1944.pdf",
+    desc: "Запись № 6: В. М. Крыжанов (1903 г.р.), прибывший «из госпиталя», 15.02.1944 направлен в Уфимский военно-пересыльный пункт ЮУВО."
+  },
+  {
+    id: "vm_ran",
+    cat: "military",
+    kind: "pdf",
+    date: "1943",
+    pages: "4 стр.",
+    shortLabel: "Картотека ВМД",
+    title: "Карточка учёта военно-медицинских документов",
+    cipher: "Филиал ЦАМО (ВМД) · Шкаф 166-06",
+    file: "KryzhanovVM/КрыжановВМ-справка о ранении.pdf",
+    desc: "Учётная карточка из картотеки общего учёта: старшина 30-й гв. дивизии В. М. Крыжанов, 1903 г.р."
+  },
+  {
+    id: "vm_tk",
+    cat: "work",
+    kind: "pdf",
+    date: "1938–1963",
+    pages: "14 стр.",
+    shortLabel: "Трудовая книжка",
+    title: "Трудовая книжка Владимира Михайловича Крыжанова",
+    cipher: "Заполнена 14.01.1939 · папка KryzhanovVM",
+    file: "KryzhanovVM/Трудовая книжка Крыжанова В.М..pdf",
+    desc: "Стаж с 1920 г., срочная служба в РККА 1925–1928, «Заготзерно» (Мелеуз и Бухара, 1938–1940), уход в РККА 27.08.1940. С марта 1947 г. — Челябинск: зав. складом, нач. сбыта молкомбината (1952–1953), управдом, зав. магазинами, и.о. директора вагона-ресторана до выхода на пенсию (1963)."
+  }
+];
+
+const TIMELINE = [
+  {
+    year: "1858",
+    title: "10-я ревизия с. Ребровка (Фокина часть)",
+    status: "confirmed",
+    place: "с. Ребровка, Городищенский уезд, Пензенская губ.",
+    text: "По 20 разворотам ГАПО, ф. 60, оп. 4, д. 410 полностью прочитаны обе части владения Фокиных: № 197 (Глафира Евдокимовна Фокина, 42 м.п., 40 ж.п., дворы 1–9) и № 199 (малолетние дочери Н. А. Фокина, опекунша Г. Е. Фокина, 95 м.п., 111 ж.п., дворы 1–25 + дворовые № 26). Всего 137 душ м.п. (совпадает с таблицей помещиков 1860 г.). Фамилий у крепостных ещё нет — выявлены кандидаты по именам Николай и Данила.",
+    docs: []
+  },
+  {
+    year: "1858",
+    title: "Проверка 10-й ревизии по Самарской губернии (Савельевка и Быков Отрог)",
+    status: "confirmed",
+    place: "с. Савельевка (Перелаз) и с. Быков Отрог, Николаевский уезд",
+    text: "Просмотрены дела ЦГАСО, ф. 150, оп. 1: д. 157-а (Савельевка, кадры 205–281, заканчивается на дворе № 89 — дворы № 90–162 отсутствуют) и д. 157-б (Быков Отрог, кадры 497–582). Совпадений по фамилиям Капелин, Капешин, Калина не найдено.",
+    docs: []
+  },
+  {
+    year: "ок. 1873",
+    title: "Рождение Михаила Николаевича Крыжанова",
+    status: "hypothesis",
+    place: "с. Ребровка, Казарская вол., Городищенский уезд, Пензенская губ.",
+    text: "Дата вычислена по возрасту (27 лет) в записи о венчании 11.10.1900 г. Запрос в ГБУ «ГАПО» (ф. 182, оп. 1Б) на поиск метрической записи о рождении принят; ожидаемый срок ответа — до 3 месяцев.",
+    docs: ["vm_marr_1900"]
+  },
+  {
+    year: "ок. 1882",
+    title: "Рождение Акилины Ильиничны Капелиной («Калина»)",
+    status: "hypothesis",
+    place: "с. Перелаз (Савельевка), Николаевский уезд, Самарская губ.",
+    text: "Дочь крестьянина Илии Григорьева. В записи о венчании 1900 г. указан возраст 18 лет; прочтение фамилии колеблется между Капелина и Капешина (по семейной памяти — «Калина»).",
+    docs: ["vm_marr_1900"]
+  },
+  {
+    year: "11.10.1900",
+    title: "Венчание Михаила Николаевича Крыжанова и Акилины Ильиничны",
+    status: "confirmed",
+    place: "с. Быков Отрог, Николаевский уезд, Самарская губ.",
+    text: "Запись № 17 в метрической книге с. Быков Отрог (ОГУ ГАСО, ф. 637, оп. 7): рядовой из крестьян с. Ребровка Михаил Николаев Крыжанов (27 лет) венчался с девицей с. Перелаз Акилиной Ильиной Капелиной/Капешиной (18 лет).",
+    docs: ["vm_marr_1900"]
+  },
+  {
+    year: "1903",
+    title: "Рождение Владимира Михайловича Крыжанова",
+    status: "confirmed",
+    place: "с. Быков Отрог, Николаевский уезд (ныне Саратовская обл.)",
+    text: "Будущий отец Татьяны Владимировны (Загоскиной). Уроженец с. Быков Отрог; образование 9 классов, лаборант.",
+    docs: ["vm_tk", "vm_spravka"]
+  },
+  {
+    year: "1917",
+    title: "Сельскохозяйственная перепись: Павел Данилович Крыжанов в с. Ребровка",
+    status: "confirmed",
+    place: "с. Ребровка, 3-е Ребровское об-во, Пензенская губ.",
+    text: "По ГАПО, ф. 158, оп. 3, д. 2682 (файл 00000050.jpg; также д. 2683) зафиксирован Павел Данилович Крыжанов — бывший помещичий крестьянин, великоросс, 30 лет (~1887 г.р.), жена 28 лет, сын 10 лет, дочь 2 года. Вероятный родственник Михаила Николаевича из той же вотчины.",
+    docs: []
+  },
+  {
+    year: "1920–1940",
+    title: "Трудовой путь в Башкирии и Бухаре",
+    status: "confirmed",
+    place: "Мелеуз (ул. Центральная, 60) / Бухара",
+    text: "Трудовой стаж В. М. Крыжанова с 1920 г., срочная служба в РККА в 1925–1928 гг. В 1938–1940 гг. работал в системе «Заготзерно» в Мелеузе и Бухаре. 14.12.1939 в Мелеузе родилась дочь Татьяна. 27.08.1940 освобождён от работы в связи с уходом в РККА.",
+    docs: ["vm_tk"]
+  },
+  {
+    year: "1941–1944",
+    title: "Фронт, ранение и госпиталь",
+    status: "confirmed",
+    place: "Мелеуз → Ишимбай → Западный фронт → Стерлитамак → Уфа",
+    text: "Призывы 29.08.1941 (Мелеуз, 6 збс) и 24.03.1942 (Ишимбай, МНС, 27 зп). Старшина 94-го гв. сп 30-й гв. сд. 21.03.1943 получил сквозное пулевое ранение левого предплечья; лечился в ЭГ 3550 (Стерлитамак, 12.04–15.06.1943). 15.02.1944 направлен из госпиталя в Уфимский ВПП.",
+    docs: ["vm_spravka", "vm_1941", "vm_1942", "vm_1944", "vm_ran"]
+  },
+  {
+    year: "1947–1976",
+    title: "Жизнь и работа в Челябинске",
+    status: "confirmed",
+    place: "г. Челябинск (ул. Образцова, 3-1)",
+    text: "С марта 1947 г. работал в Челябинске: зав. складом, начальник сбыта молкомбината (1952–1953), управдом, зав. магазинами, и.о. директора вагона-ресторана до выхода на пенсию в 1963 г. Скончался 13.11.1976. Супруга — Мария Емельяновна (1907–2000).",
+    docs: ["vm_tk"]
+  },
+  {
+    year: "1960–2026",
+    title: "Соединение с родом Загоскиных",
+    status: "confirmed",
+    place: "г. Челябинск",
+    text: "Брак Татьяны Владимировны Крыжановой (род. 14.12.1939, инженер-конструктор завода «Полёт») и Алексея Михайловича Загоскина (24.08.1940 — 06.05.2023). Сыновья: Александр (1961), близнецы Виктор и Сергей (1968).",
+    docs: []
+  }
+];
+
+const GENERATIONS = [
+  {
+    num: "Поколение I",
+    years: "ок. 1830–1860",
+    people: [
+      {
+        name: "Николай Крыжанов",
+        dates: "XIX в.",
+        role: "Отец Михаила Николаевича · с. Ребровка",
+        direct: true,
+        status: "hypothesis",
+        details: "Устанавливается по отчеству сына в брачной записи 1900 г. В 10-й ревизии с. Ребровка (1858 г., ГАПО, ф. 60, оп. 4, д. 410, Фокина часть) выявлено 6 основных кандидатов по имени Николай (см. таблицу во вкладке «План и находки»). Точное отождествление ожидается по метрическим книгам ф. 182, оп. 1Б."
+      },
+      {
+        name: "Данила Крыжанов",
+        dates: "XIX в.",
+        role: "Отец Павла Даниловича (боковая ветвь) · с. Ребровка",
+        direct: false,
+        status: "hypothesis",
+        details: "Известен по отчеству Павла Даниловича Крыжанова из переписи 1917 г. (ГАПО, ф. 158, оп. 3, д. 2682). В ревизии 1858 г. по Фокиной части с. Ребровка подходящий кандидат — Данила Иванов (42 года, часть № 199, двор № 13)."
+      },
+      {
+        name: "Илья Григорьевич Капелин",
+        dates: "XIX в.",
+        role: "Отец Акилины Ильиничны · с. Перелаз (Савельевка)",
+        direct: true,
+        status: "confirmed",
+        details: "Крестьянин с. Перелаз (Савельевка) Николаевского уезда Самарской губ. Упомянут в метрической записи о венчании дочери 11.10.1900 г. (ОГУ ГАСО, ф. 637, оп. 7, запись № 17). Вариант прочтения фамилии — Капешина (в семье — «Калина»)."
+      }
+    ]
+  },
+  {
+    num: "Поколение II",
+    years: "ок. 1873–1917+",
+    people: [
+      {
+        name: "Михаил Николаевич Крыжанов",
+        dates: "ок. 1873 — ?",
+        role: "Прямой предок · рядовой · с. Ребровка → с. Быков Отрог",
+        direct: true,
+        status: "confirmed",
+        details: "По записи о венчании № 17 от 11.10.1900 г. — из крестьян с. Ребровка Казарской вол. Городищенского уезда Пензенской губ., рядовой, 27 лет. В 1903 г. у супругов в с. Быков Отрог родился сын Владимир."
+      },
+      {
+        name: "Акилина Ильинична Капелина",
+        dates: "ок. 1882 — ?",
+        role: "Прямой предок · с. Перелаз → с. Быков Отрог",
+        direct: true,
+        status: "confirmed",
+        details: "В брачной записи 1900 г. указана как Акилина Ильина, дочь крестьянина Илии Григорьева из с. Перелаз (Савельевка), 18 лет. Фамилия в оригинале читается как Капелина или Капешина (в семейном предании сохранилась как «Калина»)."
+      },
+      {
+        name: "Павел Данилович Крыжанов",
+        dates: "ок. 1887 — ?",
+        role: "Однофамилец / вероятный родственник · с. Ребровка",
+        direct: false,
+        status: "confirmed",
+        details: "Зафиксирован сельхозпереписью 1917 г. (ГАПО, ф. 158, оп. 3, д. 2682, файл 00000050.jpg) в 3-м Ребровском обществе с. Ребровка: бывший помещичий крестьянин, великоросс, 30 лет, жена 28 лет, сын 10 лет, дочь 2 года."
+      }
+    ]
+  },
+  {
+    num: "Поколение III",
+    years: "1903–2000",
+    people: [
+      {
+        name: "Владимир Михайлович Крыжанов",
+        dates: "1903 — 13.11.1976",
+        role: "Старшина 30-й гв. сд · Быков Отрог → Мелеуз → Челябинск",
+        direct: true,
+        status: "confirmed",
+        details: "Уроженец с. Быков Отрог, образование 9 кл., лаборант, стаж с 1920 г., РККА 1925–1928. В 1927 г. женился на Марии Емельяновне; в браке родились четверо детей: Роза (1928), Валентин (1931), Татьяна (1939) и Николай (1946). В 1938–1940 гг. — «Заготзерно» (Мелеуз и Бухара). Участник ВОВ, старшина 94-го гв. сп 30-й гв. сд, ранен 21.03.1943 (левое предплечье), лечился в ЭГ 3550 (Стерлитамак). С марта 1947 г. жил и работал в Челябинске (молкомбинат, управдом, зав. магазинами, и.о. дир. вагона-ресторана до 1963 г.)."
+      },
+      {
+        name: "Мария Емельяновна Крыжанова",
+        dates: "февр. 1907 — 19.02.2000",
+        role: "Супруга Владимира Михайловича · Шахты → Челябинск",
+        direct: true,
+        status: "confirmed",
+        details: "Родилась в феврале 1907 г. в г. Шахты (Ростовская обл.). В 1927 г. вышла замуж за Владимира Михайловича Крыжанова; мать четверых детей (Роза, Валентин, Татьяна, Николай). Скончалась 19 февраля 2000 г. в Челябинске. Девичья фамилия требует уточнения."
+      }
+    ]
+  },
+  {
+    num: "Поколение IV · Дети В. М. и М. Е. Крыжановых",
+    years: "1928–2023",
+    people: [
+      {
+        name: "Роза Владимировна Перемыкина (Крыжанова)",
+        dates: "29.10.1928 — 05.09.2021",
+        role: "Старшая дочь В. М. и М. Е. Крыжановых · Челябинск",
+        direct: false,
+        status: "confirmed",
+        details: "Родилась 29 октября 1928 г., скончалась 5 сентября 2021 г. в Челябинске. Сыновья: Владимир (1951) и Дмитрий (08.11.1952) Перемыкины."
+      },
+      {
+        name: "Валентин Владимирович Крыжанов",
+        dates: "1931 — 1962",
+        role: "Сын В. М. и М. Е. Крыжановых",
+        direct: false,
+        status: "confirmed",
+        details: "Второй ребёнок в семье Владимира Михайловича и Марии Емельяновны. Сыновья: Владимир (24.11.1957) и Виктор (10.01.1961) Крыжановы."
+      },
+      {
+        name: "Татьяна Владимировна Загоскина (Крыжанова)",
+        dates: "род. 14.12.1939",
+        role: "Дочь · инженер-конструктор завода «Полёт» · Мелеуз → Челябинск",
+        direct: true,
+        status: "confirmed",
+        details: "Родилась 14 декабря 1939 г. в г. Мелеуз (Башкирская АССР). Переехала с семьёй в Челябинск, работала инженером-конструктором на заводе «Полёт». Соединила линию Крыжановых с семьёй Загоскиных. Сыновья: Александр (03.08.1961), близнецы Виктор и Сергей (07.02.1968)."
+      },
+      {
+        name: "Алексей Михайлович Загоскин",
+        dates: "24.08.1940 — 06.05.2023",
+        role: "Супруг Татьяны Владимировны · инженер ЧТЗ, майор милиции",
+        direct: false,
+        status: "confirmed",
+        details: "Подробная биография и архивные документы представлены на основной странице Загоскиных."
+      },
+      {
+        name: "Николай Владимирович Крыжанов",
+        dates: "1946 — 2005",
+        role: "Младший сын В. М. и М. Е. Крыжановых · Мелеуз → Челябинск",
+        direct: false,
+        status: "confirmed",
+        details: "Родился в 1946 г. в г. Мелеуз (Башкирская АССР). Супруга — Адельгейд Эрнстовна Крыжанова (Кункель, 09.05.1944, Прага — 05.01.2021, Челябинск). Сыновья: Дмитрий (29.11.1967) и Артём (17.06.1971) Крыжановы."
+      }
+    ]
+  },
+  {
+    num: "Поколение V · Внуки В. М. и М. Е. Крыжановых",
+    years: "1951–2026",
+    people: [
+      {
+        name: "Владимир Александрович Перемыкин",
+        dates: "род. 1951",
+        role: "Сын Розы Владимировны · Челябинск",
+        direct: false,
+        status: "confirmed",
+        details: "Старший сын Розы Владимировны Перемыкиной (Крыжановой). Родился в Челябинске."
+      },
+      {
+        name: "Дмитрий Александрович Перемыкин",
+        dates: "род. 08.11.1952",
+        role: "Сын Розы Владимировны · Челябинск",
+        direct: false,
+        status: "confirmed",
+        details: "Родился в Челябинске. Супруга — Людмила (род. 23.07.1953). Дети: Юлия (29.01.1976; супруг Сергей Мещеряков; дети Илья 10.08.2001 и Дарья 16.08.2013) и Александр (23.08.1985; супруга Анна; дети Мария 18.05.2016 и Арина 02.05.2019)."
+      },
+      {
+        name: "Владимир Валентинович Крыжанов",
+        dates: "род. 24.11.1957",
+        role: "Сын Валентина Владимировича",
+        direct: false,
+        status: "confirmed",
+        details: "Старший сын Валентина Владимировича Крыжанова. Дочь — Юля Крыжанова (род. 26.01.1983), внук — Захар (род. 23.11.2009)."
+      },
+      {
+        name: "Виктор Валентинович Крыжанов",
+        dates: "род. 10.01.1961",
+        role: "Сын Валентина Владимировича",
+        direct: false,
+        status: "confirmed",
+        details: "Младший сын Валентина Владимировича Крыжанова."
+      },
+      {
+        name: "Александр Алексеевич Загоскин",
+        dates: "род. 03.08.1961",
+        role: "Сын Татьяны Владимировны · Челябинск",
+        direct: false,
+        status: "confirmed",
+        details: "Старший сын Алексея Михайловича и Татьяны Владимировны. Супруга — Галина Анатольевна (Балезина, 13.02.1960). Дочери: Екатерина (19.12.1980; дети Иван 2013 и Арина 2015 Батура) и Ольга (30.06.1984; близнецы Мирон и Вероника 2020 Ерахтины)."
+      },
+      {
+        name: "Дмитрий Николаевич Крыжанов",
+        dates: "род. 29.11.1967",
+        role: "Сын Николая Владимировича · Челябинск",
+        direct: false,
+        status: "confirmed",
+        details: "Старший сын Николая Владимировича и Адельгейд Эрнстовны Крыжановых. Родился в Челябинске."
+      },
+      {
+        name: "Виктор Алексеевич Загоскин",
+        dates: "род. 07.02.1968",
+        role: "Сын Татьяны Владимировны (близнец) · составитель архива",
+        direct: true,
+        status: "confirmed",
+        details: "Сын Алексея Михайловича и Татьяны Владимировны (брат-близнец Сергея). Дети: Анастасия (13.03.1991; дочь Дарья 14.08.2015 Башкатова) и Артём (07.01.2000; супруга Маргарита Санникова, свадьба 15.07.2026)."
+      },
+      {
+        name: "Сергей Алексеевич Загоскин",
+        dates: "род. 07.02.1968",
+        role: "Сын Татьяны Владимировны (близнец) · Челябинск",
+        direct: false,
+        status: "confirmed",
+        details: "Сын Алексея Михайловича и Татьяны Владимировны (брат-близнец Виктора). Супруга — Ирина Викторовна (Рудакова, 06.10.1964). Сыновья-близнецы: Ярослав (17.10.1995; дочери Анна 2022 и Варвара 2025) и Евгений (17.10.1995)."
+      },
+      {
+        name: "Артём Николаевич Крыжанов",
+        dates: "род. 17.06.1971",
+        role: "Сын Николая Владимировича · Челябинск",
+        direct: false,
+        status: "confirmed",
+        details: "Младший сын Николая Владимировича и Адельгейд Эрнстовны Крыжановых. Родился в Челябинске."
+      }
+    ]
+  }
+];
+
+const GEO = [
+  {
+    cls: "origin",
+    title: "с. Ребровка",
+    sub: "Казарская вол., Городищенский уезд, Пензенская губ. (ныне Пензенская обл.)",
+    text: "Родина Михаила Николаевича Крыжанова (~1873 г.р.) и Павла Даниловича Крыжанова (~1887 г.р.). Вотчина помещиков Фокиных (137 душ м.п. по 10-й ревизии 1858 г.)."
+  },
+  {
+    cls: "origin",
+    title: "с. Перелаз (Савельевка)",
+    sub: "Николаевский уезд, Самарская губ. (ныне Самарская обл.)",
+    text: "Место происхождения Акилины Ильиничны Капелиной (Капешиной; «Калина») и её отца Илии Григорьева. 10-я ревизия 1858 г. сохранилась частично (до двора № 89)."
+  },
+  {
+    cls: "",
+    title: "с. Быков Отрог",
+    sub: "Николаевский уезд, Самарская губ. (ныне Балаковский р-н, Саратовская обл.)",
+    text: "Место венчания Михаила и Акилины (11.10.1900, запись № 17) и место рождения Владимира Михайловича Крыжанова (1903)."
+  },
+  {
+    cls: "war",
+    title: "Мелеуз, Ишимбай, Стерлитамак",
+    sub: "Башкирская АССР (ныне Республика Башкортостан)",
+    text: "Предвоенный дом семьи (Мелеуз, ул. Центральная, 60), место рождения Татьяны Владимировны (14.12.1939), военкоматы призыва 1941–1942 гг. и эвакогоспиталь ЭГ 3550 (Стерлитамак, весна 1943)."
+  },
+  {
+    cls: "war",
+    title: "г. Бухара",
+    sub: "Узбекская ССР (ныне Узбекистан)",
+    text: "Место работы В. М. Крыжанова в областной конторе «Заготзерно» в 1938–1940 гг. (по записям трудовой книжки)."
+  },
+  {
+    cls: "now",
+    title: "г. Челябинск",
+    sub: "Челябинская обл., ул. Образцова, 3-1",
+    text: "Город жизни В. М. Крыжанова с марта 1947 г. до кончины 13.11.1976 и точка соединения ветвей Крыжановых и Загоскиных."
+  }
+];
+
+const CANDIDATES = [
+  { parent: "Николай (отец Михаила ~1873)", name: "Николай Ефимов", loc: "№ 197, двор № 2", age: "25 → ~40", note: "Основной кандидат" },
+  { parent: "Николай (отец Михаила ~1873)", name: "Николай Константинов", loc: "№ 199, двор № 6", age: "33 → ~48", note: "Основной кандидат" },
+  { parent: "Николай (отец Михаила ~1873)", name: "Николай Максимов", loc: "№ 199, двор № 7", age: "12 → ~27", note: "Основной кандидат" },
+  { parent: "Николай (отец Михаила ~1873)", name: "Николай Егоров", loc: "№ 197, двор № 1", age: "37 → ~52", note: "Основной кандидат" },
+  { parent: "Николай (отец Михаила ~1873)", name: "Николай Александров", loc: "№ 197, двор № 8", age: "9 → ~24", note: "Основной кандидат" },
+  { parent: "Николай (отец Михаила ~1873)", name: "Николай Никонов", loc: "№ 197, двор № 3", age: "8 → ~23", note: "Основной кандидат" },
+  { parent: "Николай (дополнительные)", name: "Николай Осипов", loc: "№ 199, двор № 4", age: "3 → ~18", note: "Малолетний в 1858" },
+  { parent: "Николай (дополнительные)", name: "Николай Сергеев", loc: "№ 199, двор № 11", age: "3 → ~18", note: "Малолетний в 1858" },
+  { parent: "Николай (дополнительные)", name: "Николай Иванов", loc: "№ 199, двор № 16", age: "55 → ~70", note: "Есть внук Михаил 0,5 г." },
+  { parent: "Данила (отец Павла ~1887)", name: "Данила Иванов", loc: "№ 199, двор № 13", age: "42 → ~57", note: "Единственный живой Данила в 1858" },
+  { parent: "Данила (выбывшие)", name: "Данила Петров", loc: "№ 199, двор № 18", age: "ум. в 1858", note: "Выбыл до 1887" },
+  { parent: "Данила (выбывшие)", name: "Данила (племянник)", loc: "№ 199, двор № 25", age: "ум. в 1858", note: "Выбыл до 1887" }
+];
+
+const PLAN = [
+  {
+    done: true,
+    badge: "Отрицательно",
+    title: "ЦГАСО, ф. 150, оп. 1, д. 157-а — с. Савельевка (Перелаз), 1858 г.",
+    text: "Просмотрены кадры 205–281 (до двора № 89; дворы № 90–162 отсутствуют). Фамилии Капелин / Капешин / Калина не обнаружены."
+  },
+  {
+    done: true,
+    badge: "Отрицательно",
+    title: "ЦГАСО, ф. 150, оп. 1, д. 157-б — с. Быков Отрог, 1858 г.",
+    text: "Просмотрены кадры 497–582. Совпадений по Капелин / Капешин / Калина не обнаружено."
+  },
+  {
+    done: true,
+    badge: "Отрицательно",
+    title: "ОГУ ГАСО, ф. 637, оп. 7, д. 114 — с. Быков Отрог, 1905–1907 гг.",
+    text: "Метрическая книга проверена полностью: записей о Крыжановых, Капелиных, Калина и Перелазе не найдено."
+  },
+  {
+    done: false,
+    badge: "В ожидании",
+    title: "Ответ ГБУ «ГАПО» по ф. 182, оп. 1Б (с. Ребровка, ~1873 и ~1887)",
+    text: "Официальный запрос принят, срок ответа до 3 месяцев. Цель — установить родителей Михаила Николаевича и Павла Даниловича Крыжановых."
+  },
+  {
+    done: false,
+    badge: "Следующий шаг",
+    title: "Ранние ревизии Фокиных в ГАПО (ф. 60, оп. 4)",
+    text: "После ответа по метрикам — углубление по делам с. Ребровка: д. 317 (1850), д. 223 (1834), д. 178 (1816), д. 147 / д. 148 (1811)."
+  }
+];
+
+let activeView = "roadmap";
+let roadmapFilter = "all";
+let archiveCat = "all";
+let searchQuery = "";
+let lbZoom = 1;
+
+const docById = Object.fromEntries(DOCS.map(d => [d.id, d]));
+
+function getBadgeHtml(status) {
+  return status === "confirmed"
+    ? '<span class="badge badge-confirmed">Подтверждено</span>'
+    : '<span class="badge badge-hypothesis">В работе</span>';
+}
+
+function renderTimeline() {
+  const el = document.getElementById("timelineContainer");
+  const q = searchQuery.toLowerCase();
+  const items = TIMELINE.filter(t => {
+    if (roadmapFilter !== "all" && t.status !== roadmapFilter) return false;
+    if (!q) return true;
+    return `${t.year} ${t.title} ${t.place} ${t.text}`.toLowerCase().includes(q);
+  });
+  if (!items.length) {
+    el.innerHTML = `<div class="empty-state">По выбранному фильтру или запросу вех не найдено.</div>`;
+    return;
+  }
+  el.innerHTML = items.map(t => {
+    const docsHtml = (t.docs || []).map(id => {
+      const d = docById[id];
+      if (!d) return "";
+      if (d.kind === "pdf") {
+        return `<a class="doc-chip pdf-chip" href="${encodeURI(d.file)}" target="_blank" rel="noopener">PDF: ${d.shortLabel || d.date}</a>`;
+      }
+      return `<button class="doc-chip" onclick="openLightbox('${d.id}')">Скан: ${d.date}</button>`;
+    }).join("");
+    return `
+      <article class="milestone status-${t.status}">
+        <div class="milestone-top">
+          <span class="milestone-year">${t.year}</span>
+          ${getBadgeHtml(t.status)}
+        </div>
+        <h3>${t.title}</h3>
+        <p>${t.text}</p>
+        <div class="milestone-meta">
+          <span><strong>Место:</strong> ${t.place}</span>
+          ${docsHtml}
+        </div>
+      </article>
+    `;
+  }).join("");
+}
+
+function renderTree() {
+  const el = document.getElementById("treeContainer");
+  const q = searchQuery.toLowerCase();
+  const html = GENERATIONS.map((g, gIdx) => {
+    const people = g.people.filter(p => !q || `${p.name} ${p.role} ${p.details} ${p.dates}`.toLowerCase().includes(q));
+    if (!people.length) return "";
+    return `
+      <div class="gen-row">
+        <div class="gen-header">
+          <div class="gen-title">${g.num}</div>
+          <div class="gen-years">${g.years}</div>
+        </div>
+        <div class="person-grid">
+          ${people.map(p => {
+            const pIdx = g.people.indexOf(p);
+            const cls = p.status === "hypothesis" ? "hypothesis" : (p.direct ? "direct" : "");
+            return `
+              <div class="person-card ${cls}" onclick="openPerson(${gIdx}, ${pIdx})">
+                <div class="person-name">${p.name}</div>
+                <div class="person-dates">${p.dates}</div>
+                <div class="person-role">${p.role}</div>
+              </div>`;
+          }).join("")}
+        </div>
+      </div>
+    `;
+  }).join("");
+  el.innerHTML = html || `<div class="empty-state">Персоны по запросу не найдены.</div>`;
+}
+
+function renderArchive() {
+  const el = document.getElementById("archiveContainer");
+  const q = searchQuery.toLowerCase();
+  const items = DOCS.filter(d => {
+    if (archiveCat !== "all" && d.cat !== archiveCat) return false;
+    if (!q) return true;
+    return `${d.title} ${d.cipher} ${d.desc} ${d.date}`.toLowerCase().includes(q);
+  });
+  if (!items.length) {
+    el.innerHTML = `<div class="empty-state">Документы по запросу не найдены.</div>`;
+    return;
+  }
+  el.innerHTML = items.map(d => {
+    const src = encodeURI(d.file);
+    if (d.kind === "pdf") {
+      return `
+        <article class="archive-card">
+          <a class="archive-thumb archive-thumb-pdf" href="${src}" target="_blank" rel="noopener">
+            <span class="archive-year-tag">${d.date}</span>
+            <span class="pdf-badge">PDF · Документ</span>
+            <span class="pdf-folder-label">${d.shortLabel || d.title}</span>
+            <span class="pdf-pages-label">${d.pages || ""} · открыть в браузере</span>
+          </a>
+          <div class="archive-body">
+            <h3 class="archive-title">${d.title}</h3>
+            <div class="archive-cipher">${d.cipher}</div>
+            <p class="archive-desc">${d.desc}</p>
+            <div>
+              <a class="doc-chip pdf-chip" href="${src}" target="_blank" rel="noopener">Открыть PDF (${d.pages || "файл"})</a>
+            </div>
+          </div>
+        </article>`;
+    }
+    return `
+      <article class="archive-card">
+        <div class="archive-thumb" onclick="openLightbox('${d.id}')">
+          <img src="${src}" alt="${d.title}" loading="lazy">
+          <span class="archive-year-tag">${d.date}</span>
+        </div>
+        <div class="archive-body">
+          <h3 class="archive-title">${d.title}</h3>
+          <div class="archive-cipher">${d.cipher}</div>
+          <p class="archive-desc">${d.desc}</p>
+          <div>
+            <button class="doc-chip" onclick="openLightbox('${d.id}')">Открыть скан</button>
+          </div>
+        </div>
+      </article>`;
+  }).join("");
+}
+
+function renderGeo() {
+  const el = document.getElementById("geoContainer");
+  const q = searchQuery.toLowerCase();
+  const items = GEO.filter(g => !q || `${g.title} ${g.sub} ${g.text}`.toLowerCase().includes(q));
+  el.innerHTML = items.map(g => `
+    <article class="geo-card ${g.cls}">
+      <h3>${g.title}</h3>
+      <div class="geo-sub">${g.sub}</div>
+      <p>${g.text}</p>
+    </article>
+  `).join("") || `<div class="empty-state">Локации не найдены.</div>`;
+}
+
+function renderCandidates() {
+  const el = document.getElementById("candidatesTable");
+  el.innerHTML = CANDIDATES.map(c => `
+    <tr>
+      <td>${c.parent}</td>
+      <td><strong>${c.name}</strong></td>
+      <td><code>${c.loc}</code></td>
+      <td>${c.age}</td>
+      <td>${c.note}</td>
+    </tr>
+  `).join("");
+}
+
+function renderPlan() {
+  const el = document.getElementById("planContainer");
+  el.innerHTML = PLAN.map(t => `
+    <div class="task-card ${t.done ? "done" : ""}">
+      <div class="task-content" style="width:100%;">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:4px;">
+          <h3 style="margin:0;">${t.title}</h3>
+          <span class="${t.done ? "badge-neg" : "badge badge-hypothesis"}">${t.badge}</span>
+        </div>
+        <p style="margin:0;">${t.text}</p>
+      </div>
+    </div>
+  `).join("");
+}
+
+function openPerson(gIdx, pIdx) {
+  const g = GENERATIONS[gIdx];
+  const p = g.people[pIdx];
+  document.getElementById("pmBadge").innerHTML = getBadgeHtml(p.status);
+  document.getElementById("pmName").textContent = p.name;
+  document.getElementById("pmDates").textContent = `${p.dates} · ${g.num}`;
+  document.getElementById("pmBody").innerHTML = `
+    <p style="margin:0 0 10px;"><strong>Роль в роду:</strong> ${p.role}</p>
+    <p style="margin:0;">${p.details}</p>
+  `;
+  document.getElementById("personModal").classList.add("open");
+}
+
+function applyZoom() {
+  document.getElementById("lbImg").style.transform = `scale(${lbZoom})`;
+  document.getElementById("lbZoomReset").textContent = `${Math.round(lbZoom * 100)}%`;
+}
+function openLightbox(id) {
+  const d = docById[id];
+  if (!d) return;
+  lbZoom = 1;
+  const src = encodeURI(d.file);
+  document.getElementById("lbTitle").textContent = d.title;
+  document.getElementById("lbMeta").textContent = `${d.cipher} — ${d.desc}`;
+  const img = document.getElementById("lbImg");
+  img.src = src;
+  img.style.transform = "scale(1)";
+  document.getElementById("lbOpenRaw").href = src;
+  document.getElementById("lbZoomReset").textContent = "100%";
+  document.getElementById("docLightbox").classList.add("open");
+}
+
+document.querySelectorAll(".tab-btn[data-view]").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".tab-btn[data-view]").forEach(b => b.classList.remove("active"));
+    document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
+    btn.classList.add("active");
+    activeView = btn.dataset.view;
+    document.getElementById(`view-${activeView}`).classList.add("active");
+  });
+});
+
+document.querySelectorAll("#roadmapFilters .pill").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#roadmapFilters .pill").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    roadmapFilter = btn.dataset.filter;
+    renderTimeline();
+  });
+});
+
+document.querySelectorAll("#archiveFilters .pill").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#archiveFilters .pill").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    archiveCat = btn.dataset.cat;
+    renderArchive();
+  });
+});
+
+document.getElementById("globalSearch").addEventListener("input", e => {
+  searchQuery = e.target.value.trim();
+  renderTimeline();
+  renderTree();
+  renderArchive();
+  renderGeo();
+});
+
+document.getElementById("pmClose").addEventListener("click", () => document.getElementById("personModal").classList.remove("open"));
+document.getElementById("personModal").addEventListener("click", e => { if (e.target.id === "personModal") e.target.classList.remove("open"); });
+document.getElementById("lbClose").addEventListener("click", () => document.getElementById("docLightbox").classList.remove("open"));
+document.getElementById("docLightbox").addEventListener("click", e => { if (e.target.id === "docLightbox") e.target.classList.remove("open"); });
+document.getElementById("lbZoomIn").addEventListener("click", () => { lbZoom = Math.min(3, lbZoom + 0.35); applyZoom(); });
+document.getElementById("lbZoomOut").addEventListener("click", () => { lbZoom = Math.max(0.5, lbZoom - 0.35); applyZoom(); });
+document.getElementById("lbZoomReset").addEventListener("click", () => { lbZoom = 1; applyZoom(); });
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape") {
+    document.getElementById("personModal").classList.remove("open");
+    document.getElementById("docLightbox").classList.remove("open");
+  }
+});
+
+renderTimeline();
+renderTree();
+renderArchive();
+renderGeo();
+renderCandidates();
+renderPlan();
+</script>
+</body>
+</html>

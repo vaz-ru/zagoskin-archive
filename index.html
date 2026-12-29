@@ -904,6 +904,19 @@
     font-weight: 500;
     color: var(--muted);
   }
+  .tab-btn.nav-link-out {
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    color: var(--navy);
+    background: var(--navy-soft);
+    border: 1px solid #d1dfef;
+  }
+  .tab-btn.nav-link-out:hover {
+    background: #d8e5f3;
+    color: #16304d;
+  }
 </style>
 </head>
 <body>
@@ -945,6 +958,7 @@
       <button class="tab-btn" data-view="archive">Архив документов</button>
       <button class="tab-btn" data-view="letters">Письма 1928–1954</button>
       <button class="tab-btn" data-view="plan">План поисков</button>
+      <a class="tab-btn nav-link-out" href="kryzhanov.html">Крыжановы →</a>
     </nav>
     <div class="search-box">
       <input type="search" id="globalSearch" placeholder="Поиск по имени, году, городу...">
@@ -1096,6 +1110,7 @@
         <button class="pill" data-cat="kp_case">Дело К.П. Загоскина (17)</button>
         <button class="pill" data-cat="vm_case">Дело В.М. Крыжанова (7)</button>
         <button class="pill" data-cat="am_case">Дело А.М. Загоскина (1)</button>
+        <a class="doc-chip" href="kryzhanov.html">Страница Крыжановых →</a>
       </div>
     </div>
     <div class="archive-grid" id="archiveContainer"></div>
@@ -1151,7 +1166,7 @@
 </main>
 
 <footer>
-  <div>Хронология семьи Загоскиных · Обновлено 25 декабря 2026 г.</div>
+  <div>Хронология семьи Загоскиных · Обновлено 29 декабря 2026 г.</div>
   <div>Источники: <code>vaz_27_11_2026.ged</code>, ГАВО ф. 301, оп. 5 (с. Ряполово, 1811–1850), ГАСО ф. 637 (оп. 7), ЦГАСО ф. 150, ОГАОО ф. 173 / ф. 389, ГИА ЧР ф. 225, Сенатские ведомости, ОГАЧО ф. 1492 / ф. 288 / ф. 1613, ИЦ ГУ МВД по Челяб. обл. (ф. 3, д. 94846)</div>
 </footer>
 
@@ -2963,9 +2978,9 @@ function applyZoom() {
 }
 
 /* EVENTS */
-document.querySelectorAll(".tab-btn").forEach(btn => {
+document.querySelectorAll(".tab-btn[data-view]").forEach(btn => {
   btn.addEventListener("click", () => {
-    document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+    document.querySelectorAll(".tab-btn[data-view]").forEach(b => b.classList.remove("active"));
     document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
     btn.classList.add("active");
     activeView = btn.dataset.view;
